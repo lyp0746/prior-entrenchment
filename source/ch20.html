@@ -8,7 +8,7 @@
 
 <p class="lead">把这本书的档案摊开看：六十行、二十二列。二十二列看上去很齐——每一行都有人名、年代、学科、<code>be</code>、<code>seal</code>、<code>force</code>、<code>harm</code>、<code>cap</code>、<code>exo</code>、等级、注记。<b>（等级 A：<code>data/cases_all.csv</code> 表头与逐列有值计数可核。）</b></p>
 
-<p>可这二十二列不是一样齐的。有七列只填了一部分：<code>exit</code> 四十二行有值（那十八行空着，第 10 章已交代）、<code>exo_type</code> 十行有值（只有 <code>exo</code>=1 的行才需要它）、<code>quote_self</code>、<code>quote_other</code>（两栏的实数见表 20.1），以及 2026-12-14 新补的三栏——<code>A_out</code>、<code>be_years</code>、<code>n_successor</code>。<b>而 <code>cap</code> 那一列很特殊：六十行全部有值，而全部的值都是 0。</b></p>
+<p>可这二十二列不是一样齐的。有七列只填了一部分：<code>exit</code> 四十二行有值（那十八行空着，第 10 章已交代）、<code>exo_type</code> 十行有值（只有 <code>exo</code>=1 的行才需要它）、<code>quote_self</code>、<code>quote_other</code>（两栏的实数见表 20.1；2026-12-14 补引后一条一条都标了等级与出处），以及 2026-12-14 新补的三栏——<code>A_out</code>、<code>be_years</code>、<code>n_successor</code>。<b>而 <code>cap</code> 那一列很特殊：六十行全部有值，而全部的值都是 0。</b></p>
 
 <p>这一章要做的就是把这些「空」与「零」分开，并且把<b>那些这本书里根本没有的栏</b>也列出来。</p>
 
@@ -24,13 +24,13 @@
 <tr><td class="l"><code>exit</code></td><td class="l"><b>42/60</b></td><td class="l">18 行：在世 6、边界 12</td><td class="l"><b>两种不同：不能判／不该入类</b></td></tr>
 <tr><td class="l"><code>exo_type</code></td><td class="l"><b>10/60</b></td><td class="l">50 行：<code>exo</code>=0（本来不需要这一栏）</td><td class="l">结构性空（条件栏）</td></tr>
 <tr><td class="l"><code>cap</code></td><td class="l">60/60（全为 0）</td><td class="l">—</td><td class="l"><b>一格零值：不是空，是「没有一行是这一格」</b></td></tr>
-<tr><td class="l"><code>quote_self</code></td><td class="l">15/60</td><td class="l">45 行：自述待核或没有</td><td class="l">史料缺（缺一手话）</td></tr>
-<tr><td class="l"><code>quote_other</code></td><td class="l">35/60</td><td class="l">25 行：第三方评价待核</td><td class="l">史料缺</td></tr>
+<tr><td class="l"><code>quote_self</code></td><td class="l">41/60</td><td class="l">19 行：自述未得一手原话，或档案无此栏</td><td class="l">史料缺（缺一手话）</td></tr>
+<tr><td class="l"><code>quote_other</code></td><td class="l">60/60</td><td class="l">—（每条都标了等级与出处）</td><td class="l">—</td></tr>
 <tr><td class="l"><code>A_out</code>（新，C）</td><td class="l">24/60</td><td class="l">36 行记「无」：两份计量集（108／784）里都匹配不到</td><td class="l"><b>未入集，不是零浏览</b></td></tr>
 <tr><td class="l"><code>be_years</code>（新，C）</td><td class="l">53/60</td><td class="l">3 行「未定」；4 行「—」（<code>be</code>=0，条件性不适用）</td><td class="l">史料缺／条件栏</td></tr>
 <tr><td class="l"><code>n_successor</code>（新，C）</td><td class="l">7/60</td><td class="l">53 行「未计」</td><td class="l">史料缺（未挑）</td></tr>
 </tbody></table>
-<div class="datasrc"><b>数据来源：</b><code>data/cases_all.csv</code> 逐列有值计数（60 行 × 22 列，「待核」按空计）；等级 <b>A</b>（计数可复算，<code>analysis/cases_summary.py</code>）。后三栏的成绩一律 <b>C</b>：<b>人工填，可复核（<code>analysis/add_columns.py</code>），不许当读数用</b>。<b>四个值要分清：「有值」「条件性不适用」「零值」「史料缺」——它们在图上的样子都是「看起来没有东西」，而性质完全不同。</b></div>
+<div class="datasrc"><b>数据来源：</b><code>data/cases_all.csv</code> 逐列有值计数（60 行 × 22 列；未得一手原话者按空计）；等级 <b>A</b>（计数可复算，<code>analysis/cases_summary.py</code>）。后三栏的成绩一律 <b>C</b>：<b>人工填，可复核（<code>analysis/add_columns.py</code>），不许当读数用</b>。<b>四个值要分清：「有值」「条件性不适用」「零值」「史料缺」——它们在图上的样子都是「看起来没有东西」，而性质完全不同。</b></div>
 
 <p>这张表里最容易被误读的一行是 <code>cap</code>。<b>六十行全部有值，而值全是 0。</b>它就长得像一个「齐了」的列——而第 11 章说过：<b>这个 0 是一个空栏，不是好消息。</b></p>
 
@@ -74,7 +74,7 @@
 
 <figure>
 <img src="assets/charts/fig20_1.png" alt="图 20-1　左：六十行二十二列的有值计数；右：本仓仍没有的六栏（缺栏清单）" style="width:100%;">
-<div class="cap"><b>图 20-1　空格的两类：有栏而空，与根本没有栏</b>　左：<code>cases_all.csv</code> 二十二列逐列有值计数（<code>exit</code> 42、<code>exo_type</code> 10、<code>quote_self</code> 15、<code>quote_other</code> 35、<code>A_out</code> 24、<code>be_years</code> 53、<code>n_successor</code> 7、<code>cap</code> 60 全为 0）；右：本书需要而本仓<b>一栏也没有</b>的六项（学区、学派开放度、异常次数、独立复现、代价承担方、跨年代教科书位置）。<b>看图要点：左幅的空格是「有栏而空」，右幅的空格是「根本没有栏」——两者的填法与代价完全不同。</b>数据 <code>data/cases_all.csv</code>（等级 A／C）。</div>
+<div class="cap"><b>图 20-1　空格的两类：有栏而空，与根本没有栏</b>　左：<code>cases_all.csv</code> 二十二列逐列有值计数（<code>exit</code> 42、<code>exo_type</code> 10、<code>quote_self</code> 41、<code>quote_other</code> 60、<code>A_out</code> 24、<code>be_years</code> 53、<code>n_successor</code> 7、<code>cap</code> 60 全为 0）；右：本书需要而本仓<b>一栏也没有</b>的六项（学区、学派开放度、异常次数、独立复现、代价承担方、跨年代教科书位置）。<b>看图要点：左幅的空格是「有栏而空」，右幅的空格是「根本没有栏」——两者的填法与代价完全不同。</b>数据 <code>data/cases_all.csv</code>（等级 A／C）。</div>
 </figure>
 
 <h3 id="sec20-3">20.3　为什么不入六类：三条理由</h3>
@@ -169,7 +169,7 @@
 <table class="nat">
 <caption class="cap"><b>表 20.5　若这一章对，应当看到什么</b></caption>
 <thead><tr><th class="l">应当看到</th><th class="l">在哪儿看</th><th class="l">看不到的时候</th><th class="l">等级</th></tr></thead><tbody>
-<tr><td class="l">二十二列里有七列不满（另有一列全零）</td><td class="l">表 20.1（<code>exit</code> 42、<code>exo_type</code> 10、<code>quote_self</code> 15、<code>quote_other</code> 35、<code>A_out</code> 24、<code>be_years</code> 53、<code>n_successor</code> 7；<code>cap</code> 60 全 0）</td><td class="l">若各列都满，本章「三种空格」这一层不成立</td><td class="l">A</td></tr>
+<tr><td class="l">二十二列里有七列不满（另有一列全零）</td><td class="l">表 20.1（<code>exit</code> 42、<code>exo_type</code> 10、<code>quote_self</code> 41、<code>quote_other</code> 60、<code>A_out</code> 24、<code>be_years</code> 53、<code>n_successor</code> 7；<code>cap</code> 60 全 0）</td><td class="l">若各列都满，本章「三种空格」这一层不成立</td><td class="l">A</td></tr>
 <tr><td class="l">边界十二行可落在五条理由里</td><td class="l">表 20.2</td><td class="l">若出现第五条之外的空白，见 20-B</td><td class="l">C</td></tr>
 <tr><td class="l">缺栏六项分别卡住各章的否证线</td><td class="l">表 20.3（第三列逐条对回）</td><td class="l">若某一缺栏不对应任何否证线，它不是本书的需要</td><td class="l">C</td></tr>
 <tr><td class="l"><code>cap</code> 零值是空栏，不是好消息</td><td class="l">表 20.4 第三行</td><td class="l">若出现 <code>cap</code>≥1 的行，这一格就不空了</td><td class="l">C</td></tr>
@@ -196,9 +196,23 @@
 <p><b>落到表上</b>：表 20.2 合计 18；表 20.3 六项缺栏；表 20.4 三种性质。</p>
 </div>
 
+<h3 id="sec20-9">20.9　合看：第五部分的四个尺度与六项缺栏</h3>
+
+<p>五章给的是同一件东西的五次读数：两个成分（第 16 章）、四个尺度（第 17 章）、图谱与作者（第 18 章）、禁区（第 19 章）、空格（第 20 章）。<b>合看时先把「读数」与「空格」分两堆。</b></p>
+
+<p><b>其一，读数的三句能互相校验。</b><code>force</code>=1 九行，且<code>force</code>与<code>harm</code> 9/9 同现；<code>seal</code>×<code>force</code> 的 2×2 是 7／7／2／44；边界十二、留白六、入类四十二。<b>三句数的是同一张六十行的表：权力这一栏在个人尺度上有读数，而它在群体尺度上只有读法。</b></p>
+
+<p><b>其二，禁区的读数要按「差多少」读，不按「是不是」。 </b>去重七百二十八人里硬国家奖二十五个，其中同行奖=0 的十四个（56%），全样本同行奖=0 占 43.7%：<b>方向与假设一致，差约十二个百分点，不能作禁区的独立证据。</b>这一句是本部分唯一靠得住的禁区读数，其余只进名录。</p>
+
+<p><b>其三，空格是三样，不是一样。</b>缺栏（本仓没有那一栏，现有六项：学区、学派开放度、异常次数、独立复现、代价承担方、跨年代教科书位置）、不在世（留白六行）、不该量（<code>cap</code>=2，本样本零行）。<b>2026-12-14 补的三栏把缺栏表由九项减到六项，那三栏也是 C：人工填，可复核，不许当读数用。</b></p>
+
+<p><b>其四，作者在图上，这不是修辞。</b>唯一裁决者与编辑权本身就是边界 3 的一个事实点；手册 §9.2 那条「作者不能作为本型证据」的条款，是这一部分最硬的一格自陈。<b>把作者放进去，图谱才有第五个位置；不放进去，前四格都可以读成「别人的事」。</b></p>
+
+<p><b>合看之后交给第六部分一句话。</b>权力是封边之后仍能看上去在产出的原因；<b>而能交出去的不是这句判断，是那张写着哪一格空着的表。</b></p>
+
 <h3>本章小结</h3>
 
-<p>本章把「空格」分成两类、三种性质：<b>有栏而空</b>（<code>exit</code> 18 行、<code>exo_type</code> 50 行条件栏、<code>quote_self</code> 45 行、<code>quote_other</code> 25 行）与<b>根本没有栏</b>（六项）；三种性质是缺栏、不在世、不该量。六十行里，入类 42、留白 6、边界 12（A 截断 8 ＝ 早夭或早逝 4 ＋ 外生 4，另 <code>force</code>=1 而 <code>seal</code>=0 2、权力型俗务顶掉研究 1、被拒 1）。</p>
+<p>本章把「空格」分成两类、三种性质：<b>有栏而空</b>（<code>exit</code> 18 行、<code>exo_type</code> 50 行条件栏、<code>quote_self</code> 19 行、<code>quote_other</code> 0 行（两栏 2026-12-14 补引））与<b>根本没有栏</b>（六项）；三种性质是缺栏、不在世、不该量。六十行里，入类 42、留白 6、边界 12（A 截断 8 ＝ 早夭或早逝 4 ＋ 外生 4，另 <code>force</code>=1 而 <code>seal</code>=0 2、权力型俗务顶掉研究 1、被拒 1）。</p>
 
 <p>六项缺栏（学区、学派开放度、异常次数、独立复现、代价承担方、跨年代教科书位置）逐项对回各章的否证线；六项全要人判或人翻；四项是「整章缺口径」。另三项（<code>A_out</code>、后继出发人数、边的时点）于 2026-12-14 补上，一律 <b>C</b>：人工填，可复核，不许当读数用——缺栏表因此由九项减到六项。</p>
 

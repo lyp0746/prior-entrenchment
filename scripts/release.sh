@@ -41,11 +41,24 @@ copy versions/CHANGELOG.md "$REL/CHANGELOG.md"
 
 # 页数：从 PDF 里数（不手抄）
 PAGES="$("$PY" - <<'PY'
-import re
 try:
-    d = open("output/book.pdf", "rb").read()
-    print(len(re.findall(rb"/Type\s*/Page[^s]", d)))
-except FileNotFoundError:
+    import pypdf
+    print(len(pypdf.PdfReader("output/book.pdf").pages))
+except Exception:
+    import re
+    try:
+        d = open("output/book.pdf", "rb").read()
+        c = [int(x) for x in re.findall(rb"/Count\s+(\d+)", d)]
+        print(max(c) if c else "?")
+    except FileNotFoundError:
+        print("?")
+PY
+)"
+PAGES_B5="$("$PY" - <<'PY'
+try:
+    import pypdf
+    print(len(pypdf.PdfReader("output/book-ereader.pdf").pages))
+except Exception:
     print("?")
 PY
 )"
@@ -54,7 +67,7 @@ cat > "$REL/MANIFEST.txt" <<EOF
 守墓 —— 发布包清单（${BASE}）
 ========================================
 $BASE-print.pdf     印刷版 PDF（页数 $PAGES）
-$BASE-ereader.pdf   电子阅读版 PDF（B5）
+$BASE-ereader.pdf   电子阅读版 PDF（B5，页数 $PAGES_B5）
 $BASE.epub          EPUB 3（24 张 PNG，无 SVG／无内联）
 $BASE.html          网页版（单文件，图已 base64 内联）
 $BASE.md            合并 Markdown

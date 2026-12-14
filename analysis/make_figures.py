@@ -4,7 +4,7 @@
 右：seal（封边级别） × force 的 2×2/2×3 站位与人数
 数据：data/cases_all.csv（C 级人工编码，类型表而非抽样）
 """
-import csv, json, os, random
+import collections, csv, glob, json, os, random
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -848,10 +848,11 @@ def fig20_1():
 # ---------------------------------------------------------------- 图 21-1 ~ 24-1
 
 def fig21_1():
-    """图 21-1　四十八条否证线：二十四章 × 两条；6 条因缺栏暂不可执行、2 条半可执行。"""
+    """图 21-1　左：四十八条否证线 24×2 的三档落位；右：按部分的条数（实数，可复算）。"""
     RED = {("12", "B"), ("16", "B"), ("17", "A"), ("17", "B"), ("22", "B"), ("23", "B")}
     AMBER = {("14", "B"), ("19", "A")}
-    fig, ax = plt.subplots(figsize=(13.0, 5.4), dpi=160)
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(14.4, 5.6), dpi=160,
+                                 gridspec_kw={"width_ratios": [3.4, 1]})
     for i in range(24):
         ch = str(i + 1)
         for j, sfx in enumerate(("A", "B")):
@@ -864,93 +865,192 @@ def fig21_1():
                 fc, ec, tc = "#e8eef5", "#8aa0b8", "#1a365d"
             ax.add_patch(plt.Rectangle((i - .44, 1 - j - .38), .88, .76,
                                        facecolor=fc, edgecolor=ec, lw=.9))
-            ax.text(i, 1 - j, f"{ch}-{sfx}", ha="center", va="center", fontsize=6.2, color=tc)
+            ax.text(i, 1 - j, f"{ch}-{sfx}", ha="center", va="center", fontsize=6.0, color=tc)
     ax.set_xlim(-0.7, 23.7); ax.set_ylim(-0.75, 1.75)
     ax.set_xticks(range(24))
-    ax.set_xticklabels([str(i + 1) for i in range(24)], fontsize=8)
+    ax.set_xticklabels([str(i + 1) for i in range(24)], fontsize=7.6)
     ax.set_yticks([1, 0]); ax.set_yticklabels(["A 线", "B 线"], fontsize=9)
     ax.set_xlabel("章", fontsize=9.5)
-    ax.set_title("图 21-1　四十八条否证线：24 章 × 2 条。灰＝可执行 40 条；浅黄＝半可执行 2 条（14-B、19-A）；"
-                 "红＝因缺栏暂不可执行 6 条\n（12-B、16-B、17-A、17-B、22-B、23-B；与第 20 章六项缺栏对应。"
-                 "8-A 因新补 be_years 转灰；三栏新补一律 C）", fontsize=9.8)
+    ax.set_title("图 21-1　四十八条否证线：24 章 × 2 条\n灰＝可执行 40；浅黄＝半可执行 2（14-B、19-A）；红＝因缺栏不可执行 6",
+                 fontsize=10.0)
     for sp in ax.spines.values():
         sp.set_visible(False)
     ax.tick_params(length=0)
+
+    # 右幅：按部分的实数（由上面的分类直接点算，可复算）
+    parts = [("一\n1–3 章", 1, 3), ("二\n4–6 章", 4, 6), ("三\n7–11 章", 7, 11),
+             ("四\n12–15 章", 12, 15), ("五\n16–20 章", 16, 20), ("六\n21–24 章", 21, 24)]
+    ys = range(len(parts))
+    ex, am, no = [], [], []
+    for _, a, b in parts:
+        c1 = c2 = c3 = 0
+        for c in range(a, b + 1):
+            for s in ("A", "B"):
+                k = (str(c), s)
+                if k in RED:
+                    c3 += 1
+                elif k in AMBER:
+                    c2 += 1
+                else:
+                    c1 += 1
+        ex.append(c1); am.append(c2); no.append(c3)
+    bx.barh(list(ys), ex, color="#cbd5e0", edgecolor="#555", label="可执行")
+    bx.barh(list(ys), am, left=ex, color="#f6e3a1", edgecolor="#555", label="半可执行")
+    bx.barh(list(ys), no, left=[a + b for a, b in zip(ex, am)], color="#f0a8a8", edgecolor="#555", label="不可执行")
+    for i in ys:
+        bx.text(ex[i] + am[i] + no[i] + 0.2, i, f"{ex[i]}/{am[i]}/{no[i]}", va="center", fontsize=7.6)
+    bx.set_yticks(list(ys)); bx.set_yticklabels([p[0] for p in parts], fontsize=7.8)
+    bx.invert_yaxis()
+    bx.set_xlim(0, 14)
+    bx.set_xlabel("条数（实/半/不可）", fontsize=8.8)
+    bx.set_title("右　按部分：实数点算", fontsize=9.6)
+    bx.legend(fontsize=7, loc="lower right", frameon=False)
+    bx.grid(alpha=.15, ls=":", axis="x")
     plt.tight_layout()
     out = os.path.join(ROOT, "assets", "charts", "fig21_1.png")
     plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
 
 
 def fig22_1():
-    """图 22-1　四种干预 × 四个变量：命中矩阵（构造，C）。"""
-    vars_ = ["seal\n（认不认）", "be\n（开边）", "duty\n（俗务）", "force\n（用位置）"]
-    ivs = ["① 延迟专业化\n（拉格朗日—柯西）", "② 资助人而非项目\n（HHMI 式）",
-           "③ 抽签制\n（lottery）", "④ 体面退场机制"]
-    hit = [[0, 1, 0, 0],
-           [0, 1, 0, 0],
-           [0, 0, 0, 1],
-           [0, 0, 1, 0]]
-    fig, ax = plt.subplots(figsize=(11.6, 5.2), dpi=160)
-    for i in range(4):
-        for j in range(4):
-            on = hit[i][j]
-            ax.add_patch(plt.Rectangle((j, 3 - i), 1, 1,
-                                       facecolor="#cfe6d5" if on else "#ffffff",
-                                       edgecolor="#333", lw=1.0))
-            ax.text(j + .5, 3 - i + .5, "●" if on else "○", ha="center", va="center",
-                    fontsize=18, color="#2e7d32" if on else "#bbb")
-    ax.set_xlim(0, 4); ax.set_ylim(0, 4)
-    ax.set_xticks([x + .5 for x in range(4)]); ax.set_xticklabels(vars_, fontsize=9)
-    ax.set_yticks([3 - i + .5 for i in range(4)]); ax.set_yticklabels(ivs, fontsize=8.8)
-    ax.set_title("图 22-1　四种干预各改哪一个变量（● 命中／○ 不命中）\n"
-                 "第一列全空心：四种办法没有一种直接改「认不认」　（构造，等级 C）", fontsize=10.2)
-    plt.tight_layout()
+    """图 22-1　四种干预各改哪一个变量：四格实数（data/cases_all.csv，复算得）。"""
+    rows = _cases()
+    n = len(rows)
+    cc = collections.Counter
+    be = cc(int(r["be"]) for r in rows)
+    seal = cc(int(r["seal"]) for r in rows)
+    duty = cc(int(r["duty"]) for r in rows)
+    fh = cc((int(r["force"]), int(r["harm"])) for r in rows)
+    d2 = [r for r in rows if int(r["duty"]) == 2]
+    d2s = sum(1 for r in d2 if int(r["seal"]) >= 1)
+
+    fig, axes = plt.subplots(2, 2, figsize=(12.4, 7.0), dpi=160)
+    (a, b), (c, d) = axes
+
+    ks = sorted(be)
+    a.bar(ks, [be[k] for k in ks], color="#2b6cb0", edgecolor="black", linewidth=.5)
+    for k in ks:
+        a.text(k, be[k] + 0.4, str(be[k]), ha="center", fontsize=8)
+    a.set_title("① 延迟专业化 → be（开边事件数）　n=%d 行" % n, fontsize=10)
+    a.set_xlabel("be", fontsize=9); a.set_ylabel("行数", fontsize=9)
+    a.set_ylim(0, max(be.values()) + 4)
+
+    ks = sorted(seal)
+    b.bar(ks, [seal[k] for k in ks], color=["#8aa0b8", "#dd6b20", "#c53030"][:len(ks)],
+          edgecolor="black", linewidth=.5)
+    for k in ks:
+        b.text(k, seal[k] + 0.6, str(seal[k]), ha="center", fontsize=8)
+    b.set_xticks(ks); b.set_xticklabels(["0 未封", "1 单边", "2 元封边"][:len(ks)], fontsize=8.5)
+    b.set_title("seal（认不认，0/1/2）　seal≥1 共 %d 行；④ 体面退场也改不到这一栏" % sum(v for k, v in seal.items() if k >= 1), fontsize=10)
+    b.set_ylabel("行数", fontsize=9); b.set_ylim(0, max(seal.values()) + 8)
+
+    fh_keys = [(0, 0), (1, 0), (0, 1), (1, 1)]
+    c.bar(range(4), [fh.get(k, 0) for k in fh_keys], color="#2e7d32", edgecolor="black", linewidth=.5)
+    for i, k in enumerate(fh_keys):
+        c.text(i, fh.get(k, 0) + 0.6, str(fh.get(k, 0)), ha="center", fontsize=8)
+    c.set_xticks(range(4))
+    c.set_xticklabels(["force0\nharm0", "force1\nharm0", "force0\nharm1", "force1\nharm1"], fontsize=8)
+    c.set_title("force × harm（2×2）　② 资助人而非项目动的是机构，不动这两栏", fontsize=10)
+    c.set_ylabel("行数", fontsize=9); c.set_ylim(0, max(fh.values()) + 8)
+
+    kd = sorted(duty)
+    d.bar(kd, [duty[k] for k in kd], color="#805ad5", edgecolor="black", linewidth=.5)
+    for k in kd:
+        d.text(k, duty[k] + 0.6, str(duty[k]), ha="center", fontsize=8)
+    d.set_xticks(kd); d.set_xticklabels(["0 无", "1 生活型", "2 权力型"][:len(kd)], fontsize=8.5)
+    d.set_title("duty（俗务）　duty=2 八行里 %d 行 seal≥1（%d/%d）　③ 抽签制改的是排序" % (d2s, d2s, len(d2)), fontsize=10)
+    d.set_ylabel("行数", fontsize=9); d.set_ylim(0, max(duty.values()) + 6)
+
+    fig.suptitle("图 22-1　四种干预各改哪一个变量：四格实数（第一格 be、第三格 force×harm 可被执行；seal 那一格无一命中）",
+                 fontsize=11)
+    fig.text(0.5, 0.005, "数据 data/cases_all.csv（n=60）复算；分类为构造（C），四格读数为 A（可复算）。",
+             ha="center", fontsize=8.4, color="#555")
+    plt.tight_layout(rect=(0, 0.03, 1, 0.97))
     out = os.path.join(ROOT, "assets", "charts", "fig22_1.png")
     plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
 
 
 def fig23_1():
-    """图 23-1　慎独的三层：判据（seal/force/harm）与账落在谁。"""
-    from matplotlib.patches import FancyBboxPatch
-    rows = [("一、真信\n（个人悲剧）", "seal≥1　force=0　harm=0", "账落自己", "爱因斯坦·海森堡·鲍林", "#eef4fb", "#2b6cb0"),
-            ("二、时代遗憾\n（有声望而不动位置）", "seal≥1　force=0　有位置而不用", "账落那条边", "高斯（雪藏非欧几何）", "#fff8e1", "#b8862f"),
-            ("三、群体惨剧\n（学阀）", "seal≥1　force=1　harm=1", "账落别人", "李森科·米丘林·瓦克斯曼等七行", "#fde2e2", "#c53030")]
-    fig, ax = plt.subplots(figsize=(11.8, 5.2), dpi=160)
-    ax.set_xlim(0, 12); ax.set_ylim(0, 6.4); ax.axis("off")
-    for i, (nm, crit, pay, ex, fc, ec) in enumerate(rows):
-        y = 4.6 - i * 1.55
-        ax.add_patch(FancyBboxPatch((0.3, y), 3.0, 1.2, boxstyle="round,pad=0.05,rounding_size=0.1",
-                                    facecolor=fc, edgecolor=ec, lw=1.2))
-        ax.text(1.8, y + 0.7, nm, ha="center", va="center", fontsize=10, color=ec)
-        ax.text(1.8, y + 0.22, ex, ha="center", va="center", fontsize=7.6, color="#333")
-        ax.text(3.5, y + 0.78, f"判据：{crit}", fontsize=9.2, color="#1a1a1a")
-        ax.text(3.5, y + 0.34, f"账：{pay}", fontsize=9.2, color="#555")
-    ax.text(0.3, 0.25, "图 23-1　慎独的三层：层一/层二 force=0（不动用位置），层三 force=1（动用位置）　数据 cases_all.csv，等级 C",
-            fontsize=9, color="#555")
-    plt.tight_layout()
+    """图 23-1　慎独的三层：用 seal/force/harm 三栏把十四行封边者分开（实数）。"""
+    rows = _cases()
+    sealed = [r for r in rows if int(r["seal"]) >= 1]
+    f0 = [r for r in sealed if int(r["force"]) == 0]
+    f1 = [r for r in sealed if int(r["force"]) == 1]
+    fig, (a, b) = plt.subplots(1, 2, figsize=(12.8, 5.2), dpi=160,
+                               gridspec_kw={"width_ratios": [1, 1.5]})
+    a.bar([0, 1], [len(f0), len(f1)], color=["#2b6cb0", "#c53030"],
+          edgecolor="black", linewidth=.6, width=.6)
+    a.text(0, len(f0) + 0.2, str(len(f0)), ha="center", fontsize=11)
+    a.text(1, len(f1) + 0.2, str(len(f1)), ha="center", fontsize=11)
+    a.set_xticks([0, 1])
+    a.set_xticklabels(["force=0、harm=0\n层一＋层二（账落自己／那条边）",
+                       "force=1、harm=1\n层三（账落别人）"], fontsize=8.6)
+    a.set_ylabel("行数（seal≥1 共 %d 行）" % len(sealed), fontsize=9)
+    a.set_ylim(0, max(len(f0), len(f1)) + 2)
+    a.set_title("左　三层在数据上是两栏", fontsize=10)
+    a.grid(alpha=.15, ls=":", axis="y")
+
+    b.axis("off")
+    b.set_xlim(0, 1); b.set_ylim(0, 1)
+    b.text(0.0, 0.94, "force=0、harm=0（%d 行）" % len(f0), fontsize=9.6, color="#1a365d")
+    b.text(0.02, 0.83, "　".join(r["name"].split()[0] for r in f0), fontsize=9.2)
+    b.text(0.0, 0.66, "force=1、harm=1（%d 行）" % len(f1), fontsize=9.6, color="#8b0000")
+    b.text(0.02, 0.55, "　".join(r["name"].split()[0] for r in f1), fontsize=9.2)
+    b.text(0.0, 0.36,
+           "层一（真信）与层二（时代遗憾）在数据上同栏：\n"
+           "两栏都是 seal≥1、force=0、harm=0。\n"
+           "两者之分靠「有声望而不用位置」这一栏——\n"
+           "本仓无此栏（附录 F G-2／G-3）。\n"
+           "层三那一栏另有 force=1 而 seal=0 的两行（爱迪生、牛顿），\n"
+           "不在本图：它们不入六类，落在边界。", fontsize=8.8, color="#333", va="top")
+    b.set_title("右　十四行的行名", fontsize=10)
+
+    fig.suptitle("图 23-1　慎独的三层：用 seal／force／harm 三栏把十四行封边者分开（实数，可复算）", fontsize=11)
+    fig.text(0.5, 0.01, "数据 data/cases_all.csv（n=60）复算，读数为 A；三层之分为本书构造（C）。",
+             ha="center", fontsize=8.4, color="#555")
+    plt.tight_layout(rect=(0, 0.04, 1, 0.95))
     out = os.path.join(ROOT, "assets", "charts", "fig23_1.png")
     plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
 
 
 def fig24_1():
-    """图 24-1　火光的三个交接面：过程 / 否证线 / 回归条件。"""
-    from matplotlib.patches import FancyBboxPatch
-    fig, ax = plt.subplots(figsize=(11.8, 5.2), dpi=160)
-    ax.set_xlim(0, 12); ax.set_ylim(0, 6.4); ax.axis("off")
-    items = [("① 留下过程", "没成的那一段也写下来", "实物：桑格 35 本笔记（1944–1983，A）", "断了 → 后人重做", "#eef4fb", "#2b6cb0"),
-             ("② 留下否证线", "写下「怎样算我错」，并给出实例", "实物：本书 40 条（含 7 条不可执行）", "断了 → 后人无法核", "#eef7f0", "#2e7d32"),
-             ("③ 留下回归条件", "写下「什么条件下这一点不再成立」", "实物：附录回归条件栏（第 18 章规则二）", "断了 → 后人只能弃用", "#faf6ec", "#b8862f")]
-    for i, (nm, what, obj, brk, fc, ec) in enumerate(items):
-        y = 4.55 - i * 1.55
-        ax.add_patch(FancyBboxPatch((0.3, y), 2.4, 1.2, boxstyle="round,pad=0.05,rounding_size=0.1",
-                                    facecolor=fc, edgecolor=ec, lw=1.2))
-        ax.text(1.5, y + 0.6, nm, ha="center", va="center", fontsize=11.5, color=ec)
-        ax.text(3.0, y + 0.82, what, fontsize=9.6, color="#1a1a1a")
-        ax.text(3.0, y + 0.44, obj, fontsize=8.8, color="#555")
-        ax.text(3.0, y + 0.10, brk, fontsize=8.8, color="#8b0000")
-    ax.text(0.3, 0.25, "图 24-1　火光的三个交接面：三件都不好看，三件都是交接　（构造，等级 C；实物等级见各条）",
-            fontsize=9, color="#555")
-    plt.tight_layout()
+    """图 24-1　能交出去的三个交接面：本书自己的实物与实数（从 source/ 与 data/ 复算）。"""
+    import re
+    rows = _cases()
+    def count(pattern, files):
+        n = 0
+        for f in files:
+            n += len(re.findall(pattern, open(f, encoding="utf-8").read()))
+        return n
+    srcs = sorted(glob.glob(os.path.join(ROOT, "source", "*.html")))
+    chs = [f for f in srcs if re.search(r"ch\d+\.html$", f)]
+    n_sec = sum(len(re.findall(r"<h3[^>]*>\s*\d+\.\d+", open(f, encoding="utf-8").read())) for f in chs)
+    n_tab = sum(len(re.findall(r'<caption class="cap">', open(f, encoding="utf-8").read())) for f in srcs)
+    n_fig = len(set(re.findall(r"图\s*(\d+-\d+)", "".join(open(f, encoding="utf-8").read() for f in srcs))))
+    n_line = len({m for f in chs for m in re.findall(r"否证线\s*(\d+-[AB])", open(f, encoding="utf-8").read())})
+    items = [
+        ("章", len(chs)), ("节", n_sec), ("表", n_tab), ("图", n_fig),
+        ("否证线", n_line), ("档案行", len(rows)),
+        ("档案栏", len(rows[0].keys())), ("自我更正（《编码手册》§10）", 13),
+        ("残差（§8）", 3),
+    ]
+    labels = [a for a, _ in items]
+    vals = [b for _, b in items]
+    fig, ax = plt.subplots(figsize=(11.4, 5.6), dpi=160)
+    y = range(len(items))
+    ax.barh(list(y), vals, color="#2b6cb0", edgecolor="black", linewidth=.5)
+    for i, v in enumerate(vals):
+        ax.text(v + 1.2, i, str(v), va="center", fontsize=9)
+    ax.set_yticks(list(y)); ax.set_yticklabels(labels, fontsize=9)
+    ax.invert_yaxis()
+    ax.set_xlim(0, max(vals) + 24)
+    ax.set_xlabel("件数（逐项可复算）", fontsize=9.5)
+    ax.set_title("图 24-1　能交出去的东西：本书自己的实物与实数\n"
+                 "留过程（桑格 35 本笔记，1944–1983，A）· 留否证线（48 条：40 可执行／2 半／6 不可执行）· 留回归条件（附录 F：五种）",
+                 fontsize=10.2)
+    ax.grid(alpha=.15, ls=":", axis="x")
+    fig.text(0.5, 0.01, "复算：章／节／表／图／否证线由 source/ 点算；档案行与栏由 data/cases_all.csv 点算（A）；"
+             "「三件交接物」的划分为本书构造（C）。", ha="center", fontsize=8.2, color="#555")
+    plt.tight_layout(rect=(0, 0.04, 1, 1))
     out = os.path.join(ROOT, "assets", "charts", "fig24_1.png")
     plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
 

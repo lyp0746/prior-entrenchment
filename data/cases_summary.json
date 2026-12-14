@@ -17,8 +17,8 @@
   "exit": 42,
   "status": 60,
   "grade": 60,
-  "quote_self": 41,
-  "quote_other": 42,
+  "quote_self": 52,
+  "quote_other": 60,
   "note": 60,
   "source": 60,
   "A_out": 60,
@@ -159,8 +159,8 @@
   "6": 3
  },
  "quotes": {
-  "self": 13,
-  "other": 31
+  "self": 41,
+  "other": 60
  },
  "new_cols": {
   "A_out": {

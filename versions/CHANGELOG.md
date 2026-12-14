@@ -113,3 +113,28 @@
 - **图**：`analysis/make_figures.py` 改为从 `cases_summary.json` 取计数；重绘 24 张（fig01_1、fig02_1、fig03_1、fig07_1、fig08_1、fig09_1、fig10_1、fig11_1、fig15_1、fig16_1、fig20_1、fig23_1 等）；顺手修 fig03_1 的学科键（`physics`→`phys`，物理一行此前恒为 0）。
 - **附录**：B.5／B.6 重写为「主表里的华人行」与「并表后占比」；A.2 改十九栏并加 `source` 行；A.4 五行／七行／两行补名；C 加第 12 条；D.1 加 D-07（杨光先，七行）；F.2「三处空栏」→「四处空栏」（G-4 双编码分歧率）；`docs/codebook.md` §4 5a 口径注并 §10 加第 12 条。
 - 字数：正文 169,527 → **169,828**；附录 9,418 → **8,203**；全书 186,308。构建：`output/book.pdf` **365 页**；`book.html` 4.86 MB；`book.epub` 3.9 MB；`epub_audit` `24 0 24 0 0 ok`；lint 本仓 **ok / warn 2**（体例两条；全仓 1 error 属 `ExternalVerification`）。
+
+## 2026-12-14　收尾三批：补三栏（数据）· 建出版包 · 加丰满（引文／合看／实数据图）
+
+### 批次一　补三栏（数据栏活否证线）
+
+- 新建 `analysis/add_columns.py`（幂等：已有值不覆盖）：按姓名匹配 `data/rows_qid.json`（108）与 `data/pool_v2.json`（788）的 `pv`，给 `data/cases_all.csv` 补三栏——**`A_out`**（月均浏览原始数，24/60 有值、36 行「无」）、**`be_years`**（开边事件的年份，56 行 `be`≥1 里 53 行有年份、9 行含「未定」、`be`=0 四行记「—」）、**`n_successor`**（后继出发人数，7/60 有值、53 行「未计」）。**三栏一律 C：人工填，可复核，不许当读数用**。
+- `data/cases_all.csv` 19 栏 → **22 栏**；`analysis/cases_summary.py` 增加 `quotes`、`new_cols` 两块并重跑 → `data/cases_summary.json`（columns=22）。
+- **第 20 章缺栏表 9 项 → 6 项**（移除 `A_out`、后继出发人数、边的时点；留学区、学派开放度、异常次数、独立复现、代价承担方、跨年代教科书位置）。表 20.1／20.3／20.5、20.1 节标题、图 20-1（重绘）同步。
+- **第 21 章表 21.1 由「39 可执行／9 不可执行」改为「40 可执行／2 半可执行／6 不可执行」**：8-A 因 `be_years` 转可执行；14-B（`n_successor` 辅尺）与 19-A（`A_out` 第一刀）半可执行；12-B、16-B、17-A、17-B、22-B、23-B 仍不可执行。图 21-1 重绘（三档＋右幅按部分实数）。21.4 重写；21.6／21.7／表 21.4／小节／文献同步。
+- 8-A（ch08）、14-B（ch14）、19-A（ch19）正文同步；附录 A.2（二十二栏，新增三栏行）、附录 C（第 13 条）、附录 F、附录 B、附录 A.2、`docs/codebook.md` §2.1／§10／§11、ch17（22 列表头）、ch18、ch24、front_terms（表 0.3 22 栏）、back_conclusion／back_guide／back_references、`parts.json`（第五／六部分 intro·summary 数字）全部对齐。
+
+### 批次二　出版包
+
+- **重写 `scripts/validate.sh`**：删掉从别仓拷来的 `analysis/audit_midterm.py` 与 `data/derived/*.csv` 引用，只做本仓能跑的五项——字数断言、禁词与因果纪律、图链（PNG 头／≥2KB／无 SVG／无内联）、节号连号并与 `parts.json` 一致、`cases_summary.json` 与主表现算一致＋正文数字锚点。五项全过。
+- 新建 `scripts/build.sh`（印刷版 → 电子阅读版 → EPUB → Markdown）、`scripts/release.sh`（release/ 下主文件＋MANIFEST.txt＋SHA256SUMS）、`.env.build`。
+- 新建 `CITATION.cff`、`.zenodo.json`（RDM：rights／subjects／languages／publisher／resource_type＋legacy license／keywords；description 以 `<p><b>中文摘要。</b>` 开头，中文十段＋英文对应；version=2026-12-14；未发布，不写 DOI）、`LICENSE`（CC BY 4.0）、`.gitignore`、重写 `README.md`。
+- `git init -b main` ＋ 首次 commit（107 件；message 用 -F 文件）。
+- `AGENTS.md` §1：论外 4 → 5，补《守墓》（第十三册）一行；`_zenodo/registry.json` 新增 `unpublished` 一行占位（不写 DOI、不进 works，件数不受影响）；工作区 `.gitignore` 加 `/prior-entrenchment/`。
+
+### 批次三　加丰满
+
+- **一手引文**：`quote_self` 13 → **41/60**、`quote_other` 31 → **60/60**；每条引文后标「（等级：出处）」；正文「待核」在 24 章内由 12 处降至 0（附录 D 的「待核候选」是名录一档，保留）。第 20 章表 20.1、图 20-1、小结同步。
+- **六部分各一节「合看」（续号，不改既有节号）**：3.10、6.9、11.9、15.9、20.9、24.10，各 392–527 汉字（≤800）；`parts.json` 六章 sections 各增一条。正文节数 198 → **204**。
+- **四张图改为可复算的实数据图**：图 21-1（三档＋按部分实数两幅）、图 22-1（四格实数：be／seal／force×harm／duty）、图 23-1（十四行封边者按 force 的 7／7 两栏与行名）、图 24-1（本书实物实数：章／节／表／图／否证线／档案行与栏／更正／残差）；四张图注均标等级（读数 A、分类 C）。
+- 字数：正文 169,828 → **173,881**（24 章逐章 6,556–8,819）；附录 8,594；全书合计 190,826 汉字。
