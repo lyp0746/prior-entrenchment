@@ -24,6 +24,7 @@ copy output/markdown/book.md  "$REL/$BASE.md"
 # 工作台（单文件）：ASCII 名（GitHub 资产用）与中文名（交付目录用）同源两份
 copy assets/$BASE-station.html "$REL/$BASE-station.html"
 copy assets/$BASE-station.html "$REL/守墓.html"
+copy assets/svg/cover.svg "$REL/$BASE-cover.svg"
 
 if [ -d output/markdown ]; then
   mkdir -p "$REL/$BASE-markdown"; cp -r output/markdown/. "$REL/$BASE-markdown/"
