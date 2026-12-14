@@ -151,3 +151,10 @@
 - **Zenodo 元信息（本地，不发布）**：`creators` 改 `person_or_org` 格式；补 RDM 字段 `rights`（cc-by-4.0）、`languages`（zho／eng）、`resource_type`（publication-book）；`related_identifiers` 2 → 5 条（isSupplementedBy GitHub／isPartOf series-workspace／isVersionOf 概念 DOI 占位 `10.5281/zenodo.PENDING`／references `PROGRAM.md`／references 真空球 10.5281/zenodo.24977558）；`keywords` 38 → **68**；`subjects` 10 → **12**。`CITATION.cff` 补 `preferred-citation` 与两条 `references`（真空球＋PROGRAM.md）。
 - `scripts/release.sh`：release/ 增 `prior-entrenchment-station.html`（ASCII，GitHub 资产用）与 `守墓.html`（中文名，交付目录同源），并入 MANIFEST 与 SHA256SUMS。
 - 重建与校验：`release.sh` → 印刷版 372 页、电阅版 557 页；`validate.sh` 五项全过；`lint --item prior-entrenchment` ok / warn 2（体例两条）。
+
+## 2026-12-14　补封面与摘要（重建 373 页；release 重发）
+
+- 新增 `assets/svg/cover.svg`（此前缺该文件，`bookkit.build_cover()` 静默返回空 → 封面整页缺失，epub 亦无 cover）。
+- `source/book.json` 的 `abstract` 195 → 520 字。
+- `scripts/release.sh` 加 `assets/svg/cover.svg → release/prior-entrenchment-cover.svg`。
+- 重建：印刷版 373 页（+1 封面页）／电子阅读版；release 重发 12 件（含 cover.svg）；GitHub tag `2026-12-14` 重打（旧 release 与 tag 已删）。
