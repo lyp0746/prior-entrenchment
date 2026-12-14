@@ -1,0 +1,118 @@
+<h2 class="chapter">附录 A　判据与编码手册摘要</h2>
+
+<p class="lead">本附录是《编码手册》（<code>docs/codebook.md</code>，v0.1）的一页摘要，不重复正文的论证，只把判据、取值与执行顺序抽成可查的表。<b>摘要与手册原文冲突时，以手册为准。</b>本附录各节正文不超过一千二百字；论证书在正文各章。</p>
+
+<h3 id="secA-1">A.1　三条边界判据</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 A.1　边界判据：行动集扩张、封边级别、能力档</b></caption>
+<thead><tr><th class="l">判据</th><th class="l">定义</th><th class="l">取值</th><th class="l">手册节</th></tr></thead><tbody>
+<tr><td class="l">边界 vs 内部</td><td class="l">该工作扩张了同行的可行动集合（别人能否做以前做不到的事）；四类对象一个标准四用：工匠排除／临床纳入／基础设施豁免／机制发现</td><td class="l">是／否</td><td class="l">§3.1</td></tr>
+<tr><td class="l">封边级别</td><td class="l">面对已独立复现的结果，是否承认其局部事实有效性</td><td class="l">0 未封／1 单边／2 元封边</td><td class="l">§3.2</td></tr>
+<tr><td class="l">强制力</td><td class="l">动用评审／经费／期刊／行政压制反证（与 <code>harm</code> 分列）</td><td class="l">0／1</td><td class="l">§3.3</td></tr>
+<tr><td class="l">能力档</td><td class="l">判据落在「领会」（Appreciation），不落在「理解」；按时间点判，不按一生判</td><td class="l">0 在／1 受限而尝试／2 领会缺失→出编码</td><td class="l">§3.4</td></tr>
+<tr><td class="l">俗务</td><td class="l">生活型压码率但开边；权力型抬封边风险；<code>abs</code> 记是否被配偶或他人吸收</td><td class="l"><code>duty</code> 0／1／2／3；<code>abs</code> 0／1</td><td class="l">§3.5</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§3.1–§3.5（<b>B</b>：手册原文可核）；四类对象的实例见第 3 章 3.9（<b>B／C</b>）。<b>本表是判据表，不是读数表。</b></div>
+
+<p>三条准入闸（《编码手册》§0）在前：<b>在边界上工作过；有可核记录（至少一项一手文献）；领域边界明确。</b>三条不过者不进正文，按《编码手册》§8.1 进关怀轨，以类型写，不以个案写。</p>
+
+<p>两处最容易被读错，写在这里：<b>其一，<code>cap</code>=2 不是豁免而是出编码</b>——豁免是判了但放过，出编码是此格不该由这把尺子量；<b>其二，基础设施豁免不是放过而是算上</b>——用同一把尺子量了，量出来是正的（第 3 章 3.9）。</p>
+
+<h3 id="secA-2">A.2　变量与档案二十二栏</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 A.2　<code>cases_all.csv</code> 的二十二栏与派生量</b></caption>
+<thead><tr><th class="l">栏</th><th class="l">含义与取值</th><th class="l">取法</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l">name／years／disc</td><td class="l">姓名／生卒年／学科层 <code>D</code></td><td class="l">手工，公开记录</td><td class="l">A／B</td></tr>
+<tr><td class="l">duty／abs</td><td class="l">俗务类型 0–3／俗务被吸收 0／1</td><td class="l">传记、自述、讣告</td><td class="l">C</td></tr>
+<tr><td class="l">be／seal</td><td class="l">开边事件数／封边级别 0–2</td><td class="l">人工，逐条判</td><td class="l">C</td></tr>
+<tr><td class="l">force／harm</td><td class="l">动用强制力／加诸人身</td><td class="l">人工，分列</td><td class="l">C</td></tr>
+<tr><td class="l">cap</td><td class="l">能力档 0／1／2（按时间点）</td><td class="l">人工</td><td class="l">C</td></tr>
+<tr><td class="l">exo／exo_type</td><td class="l">外生干预 0／1；类型 A 截断／B 障碍</td><td class="l">人工</td><td class="l">C</td></tr>
+<tr><td class="l">exit</td><td class="l">退场方式 1／2／3／4／5a／5b；空＝不入六类或在世</td><td class="l">由前四项合成</td><td class="l">C</td></tr>
+<tr><td class="l">status</td><td class="l">闭环／OPEN（在世者留白）</td><td class="l">手工</td><td class="l">A</td></tr>
+<tr><td class="l">quote_self／quote_other</td><td class="l">本人原话／第三方评语（两栏分开）</td><td class="l">公开文本</td><td class="l">A／B</td></tr>
+<tr><td class="l">grade／note</td><td class="l">该行证据等级／档案注</td><td class="l">人工</td><td class="l">C</td></tr>
+<tr><td class="l">source</td><td class="l">该行的可核来源（一手著述、公开年表或档案行；并表时新增的第 19 栏）</td><td class="l">公开记录</td><td class="l">B／C</td></tr>
+<tr><td class="l">A_out／be_years／n_successor（第 20–22 栏，2026-12-14 补）</td><td class="l">外行注意力（月均浏览，原始数；36 行记「无」）／开边事件的年份（<code>be</code>≥1 的 56 行里 53 行有年份，9 行含「未定」，<code>be</code>=0 四行记「—」）／后继出发人数（7 行有值，53 行「未计」）</td><td class="l">第一栏按姓名匹配 108／784 两份计量集；后两栏人工填（<code>analysis/add_columns.py</code>）</td><td class="l">C</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b><code>data/cases_all.csv</code>（60 行，逐行等级见 <code>grade</code> 栏，<b>C</b> 为主）；变量定义取《编码手册》§2.1–§2.2。派生量 <code>A_in</code>、<code>A_out</code>、<code>mis</code>、<code>rho_D</code>、<code>P̄</code> 见《编码手册》§2.3。<b>第 20–22 栏一律 C：人工填，可复核，不许当读数用——「无」「未定」「未计」都是没填到，不是零。</b></div>
+
+<p><b>二十二栏里没有一栏叫「慎独」，也没有一栏叫「复核时点」。</b>第 23 章的三层（真信、时代遗憾、群体惨剧）与 23.9 的言行之辨，都是用现有的 <code>seal</code>、<code>force</code>、<code>harm</code> 三栏去读一个新问题——<b>慎独是一种读法，不是一个新栏</b>（第 23 章 23.3）。缺栏清单在附录 F。</p>
+
+<h3 id="secA-3">A.3　编码六步与两道闸</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 A.3　编码顺序：六步，不可并行</b></caption>
+<thead><tr><th class="l">步</th><th class="l">做什么</th><th class="l">不过时怎么办</th></tr></thead><tbody>
+<tr><td class="l">1</td><td class="l">前置核查：<code>exo_type</code>=A 截断型 → 停机；再看 <code>cap</code>（能力档）</td><td class="l">第 1 步不过，后续全停；A 型不入六类，不进封边判定</td></tr>
+<tr><td class="l">1′</td><td class="l"><code>exo_type</code>=B 障碍型（性别、降职、无经费）不停</td><td class="l">可继续编码，附注</td></tr>
+<tr><td class="l">2</td><td class="l"><code>be</code>／<code>K</code>：行动集扩张计数</td><td class="l">记 0，不记「无关」</td></tr>
+<tr><td class="l">3</td><td class="l"><code>seal</code>：封边级别</td><td class="l">记 0 须有「仍在开边」的实例</td></tr>
+<tr><td class="l">4</td><td class="l"><code>force</code>／<code>harm</code></td><td class="l">两栏分列，不合并</td></tr>
+<tr><td class="l">5</td><td class="l"><code>exit</code>：由前四项组合判定（六类）</td><td class="l">落在六类之外者写边界，不入类</td></tr>
+<tr><td class="l">6</td><td class="l"><code>L</code>／<code>Δt</code>：仅概念级任务执行</td><td class="l">层级差本身是数据</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§6（<b>B</b>，手册原文）；两道闸（<code>exo</code> 与 <code>cap</code>）的处置见第 10、11、15 三章。<b>顺序本身就是防错装置：先排除外部截断，再判内部关机。</b></div>
+
+<p>顺序不可换的理由只有一句：<b>一个被强权截断的人，不得进入封边判定。</b>把第 1 步挪到后面，就会把受难者写进一张关于选择的分类表——第 15 章 15.4 整节讲这一条。</p>
+
+<h3 id="secA-4">A.4　退场方式六类的判定条件</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 A.4　六类：条件组合与已核的形态</b></caption>
+<thead><tr><th class="l">码</th><th class="l">形态</th><th class="l">条件</th><th class="l">样本行</th></tr></thead><tbody>
+<tr><td class="l">1</td><td class="l">开边 · 终身</td><td class="l"><code>seal</code>=0，产出至死亡或 ≥80 岁</td><td class="l">欧拉、埃利昂、法拉第等</td></tr>
+<tr><td class="l">2</td><td class="l">开边 · 收尾</td><td class="l"><code>seal</code>=0，主动停止且不再发表</td><td class="l">桑格、萨根、拉格朗日</td></tr>
+<tr><td class="l">3</td><td class="l">越界 · 孤立</td><td class="l"><code>seal</code>=0，<code>A_in</code> 低，<code>force</code>=0</td><td class="l">塞麦尔维斯、王清任等</td></tr>
+<tr><td class="l">4</td><td class="l">封边 · 沉默</td><td class="l"><code>seal</code>≥1，<code>force</code>=0</td><td class="l">鲍林、海森堡、高斯、爱因斯坦、钱学森</td></tr>
+<tr><td class="l">5a</td><td class="l">单边封边 · 假性高原</td><td class="l"><code>seal</code>≥1，<code>force</code>=1</td><td class="l">七行：克罗内克、瓦克斯曼、安维萨、李森科、米丘林、列佩申斯卡娅、杨光先</td></tr>
+<tr><td class="l">5b</td><td class="l">元封边 · 长尾</td><td class="l"><code>seal</code>=2，<code>force</code>=0</td><td class="l">谢尔德雷克、张颖清</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§4（<b>B</b>：判据原文；5a 一行的 <code>seal</code>≥1 为 2026-12-14 改造后的口径）；样本行为 <code>data/cases_all.csv</code>（<b>C</b>，人工编码）。<b>合计：入类 42、留白 6、边界 12。</b></div>
+
+<p>六类分的是走法，不是好坏。入类的 60 行里，<b><code>seal</code>≥1 共十四行（4 类 5 行、5a 类 7 行、5b 类 2 行）；<code>be</code>≥4 的十一人无一封边；<code>seal</code>≥1 者 <code>be</code> 上界为 3。</b>三条读数同属一格形状（<code>seal</code> 与 <code>be</code> 反向排列），等级 C。</p>
+
+<h3 id="secA-5">A.5　三个 Δt 与建制化层级 L</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 A.5　层级 L、三个时间差与口径纪律</b></caption>
+<thead><tr><th class="l">记号</th><th class="l">定义</th><th class="l">量级基线</th><th class="l">纪律</th></tr></thead><tbody>
+<tr><td class="l"><code>L</code></td><td class="l">0 未收录／1 节级条目／2 章级条目／3 篇级（独立成编）</td><td class="l">层级差本身是数据</td><td class="l">语言无关，故中英可同口径比；年份不可</td></tr>
+<tr><td class="l"><code>Δt₁</code></td><td class="l">突破性专著或论文 − 原创提出</td><td class="l">3–14 年</td><td class="l">与后两个不可混算</td></tr>
+<tr><td class="l"><code>Δt₂</code></td><td class="l">主流教材 L≥2 − 突破专著</td><td class="l">5–32 年（中位约 30）</td><td class="l">计时从 L 首次达到 2 起，不用首次提及</td></tr>
+<tr><td class="l"><code>Δt₃</code></td><td class="l">甲学区 L≥2 − 乙学区 L≥2（区内滞后口径）</td><td class="l">75–121 年</td><td class="l">测量窗内教材出版链未中断；中断者移入 <code>exo</code></td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§5、§5.2（<b>B</b>：已核基准为流数法一案，英国区内 75 年／跨区 121 年，两口径相差 46 年）；<b>教材正文与索引必须一手</b>（《编码手册》§7：二手目录首版年有错、目录覆盖 3.0%）。</div>
+
+<h3 id="secA-6">A.6　理论禁区的可测指纹</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 A.6　禁区：定义、两轴方向与归档方式</b></caption>
+<thead><tr><th class="l">栏</th><th class="l">内容</th><th class="l">已弃的方向</th></tr></thead><tbody>
+<tr><td class="l">定义</td><td class="l">低真·低善·高美，而高美由权力授予</td><td class="l">把「大众误读出来的美」当禁区（那是权力缺席下的长尾）</td></tr>
+<tr><td class="l">高美来源</td><td class="l">权力授予的荣光</td><td class="l">修辞魅力、公众误读</td></tr>
+<tr><td class="l">可测痕迹</td><td class="l">国家奖数、勋章、官方宣传、官定教科书人物</td><td class="l">母语维基浏览（那是外行注意力，属另一栏）</td></tr>
+<tr><td class="l">指纹</td><td class="l">同一个指标的反向剪刀：生前占最高荣誉位；权力退潮后同行系统性抹除其教科书位置</td><td class="l">单一成立不算</td></tr>
+<tr><td class="l">归档</td><td class="l">不进正文为判决，只进越界图谱名录（每条带 <code>force</code>／<code>harm</code>／回归条件）</td><td class="l">把人写成标签</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§12.1–§12.3（<b>B</b>：手册原文）；归档名录见附录 D；与「误认」（5b、<code>force</code>=0）的分辨见第 19 章 19.5。</div>
+
+<p><b>本节最短的一句：单一成立不算。</b>生前荣誉高而同行不抹除，不是禁区；同行不认而荣誉也不高，是越界或误认，也不是禁区。两条同时成立，才归入名录，且进名录的不是「判决」，是一条带回归条件的记录。</p>
+
+<h3 id="secA-7">A.7　对抗性文本与同行投票：人工编码的两道防错</h3>
+
+<p>《编码手册》§2.2 在编码变量表上写了一句「人工，须双盲」；那一句一直没有落成可执行的条文。<b>本节把它写成两道可执行的办法，并诚实交代现状：六十行实际是单人编码，两道办法都未在本仓执行（已记入附录 F G-4）。</b></p>
+
+<table class="nat">
+<caption class="cap"><b>表 A.7　两道编码防错：做法、判据、现状</b></caption>
+<thead><tr><th class="l">法</th><th class="l">做法</th><th class="l">判据（可执行）</th><th class="l">现状</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l">对抗性文本</td><td class="l">对每一行写两段判词：支持方一段，反对方一段（假设最刻薄的反方评审来判同一行）</td><td class="l">反方判词必须能引一段可核文本；若两段都站得住，该行记「分歧」并写明两方判据，<b>不改数</b></td><td class="l">未执行</td><td class="l">C</td></tr>
+<tr><td class="l">同行投票</td><td class="l">两名以上编码员独立编同一行，先各自落笔再看对方</td><td class="l">分歧项<b>不取平均、不按多数即定</b>，记「未决」；只有第三位编码员能指出一方违反手册条文时，那一方才被改</td><td class="l">未执行（60 行为单人编码）</td><td class="l">C</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§2.2（「人工，须双盲」，<b>B</b>：手册原文）；两法的条文为本书构造（<b>C</b>）；「未执行」为逐行对照 <code>data/cases_all.csv</code> 的现状（<b>A</b>：本仓无第二个编码员表）。<b>两法都不产生新读数，只让旧读数可被第二个人追。</b></div>
+
+<p><b>为什么这两道办法要写在「判据」的附录里，而不是写在正文。</b>因为它们是编码的防错，不是结论的一部分。正文只写结论；<b>谁判的、判的时候两方说了什么、分歧有没有留档——那是附录的事</b>（《编码手册》§0.1）。</p>
+
+<p><b>两法各挡一种错。</b>对抗性文本挡的是「编码员只找支持结论的那段文本」；同行投票挡的是「同一个人两次判都有同一个盲区」。<b>两法都不挡「取人时就已经挑好了」——那一条归残差（附录 F R-1）。</b></p>

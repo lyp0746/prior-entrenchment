@@ -1,0 +1,789 @@
+﻿title,qid,disc,stratum,pv,n_top,n_state,n_peer,n_hard,hard_items,peer_items
+Alan_Turing,Q7251,math,elite,266995.1785714286,0,1,1,0,,fellow of the royal society
+Bertrand_Russell,Q33760,math,elite,80018.0,2,1,2,0,,fellow of the royal society; nobel prize in literature
+David_Hilbert,Q41585,math,elite,19563.97619047619,0,0,1,0,,foreign member of the royal society
+Werner_Heisenberg,Q40904,math,elite,86574.84523809524,2,3,3,0,,foreign member of the royal society; max planck medal; nobel prize in physics
+Henri_Poincaré,Q81082,math,elite,14850.17857142857,0,1,1,0,,foreign member of the royal society
+Paul_Dirac,Q47480,math,elite,27228.20238095238,3,1,5,0,,copley medal; fellow of the royal society; max planck medal; nobel prize in physics; royal society bakerian medal
+John_von_Neumann,Q17455,math,elite,70540.09523809524,0,0,0,0,,
+Kurt_Gödel,Q41390,math,elite,31382.0,3,0,2,0,,foreign member of the royal society; national medal of science
+John_Forbes_Nash_Jr.,Q128736,math,elite,114104.52380952382,4,0,2,0,,abel prize; prize in economic sciences in memory of alfred nobel
+William_Henry_Bragg,Q133747,math,elite,2651.8571428571427,12,1,7,0,,copley medal; fellow of the royal society; franklin medal; honorary fellow of the royal society te apārangi; nobel prize in physics; royal society bakerian medal; rumford medal
+Alfred_North_Whitehead,Q183372,math,elite,11977.511904761905,0,1,1,0,,fellow of the royal society
+Emmy_Noether,Q7099,math,elite,15893.630952380952,0,0,0,0,,
+Subrahmanyan_Chandrasekhar,Q148109,math,elite,22283.583333333332,8,0,5,0,,copley medal; fellow of the royal society; national medal of science; nobel prize in physics; rumford prize
+Sofya_Kovalevskaya,Q184535,math,elite,2880.6785714285716,0,1,0,0,,
+Roger_Penrose,Q193803,math,elite,38086.04761904762,10,2,7,0,,copley medal; dirac medal for the advancement of physics; fellow of the royal society; iop dirac medal; nobel prize in physics; royal society science books prize; wolf prize in phy
+Emanuel_Lasker,Q57095,math,elite,10940.190476190477,0,0,0,0,,
+Edsger_W._Dijkstra,Q8556,math,elite,15208.27380952381,1,0,1,0,,turing award
+G._H._Hardy,Q184337,math,elite,17939.083333333332,1,0,2,0,,copley medal; fellow of the royal society
+Paul_Erdős,Q173746,math,elite,21296.285714285714,1,0,3,0,,foreign member of the royal society; guggenheim fellowship; wolf prize in mathematics
+Katherine_Johnson,Q11740,math,elite,100752.19047619047,0,1,0,0,,
+Grigori_Perelman,Q117346,math,elite,35920.32142857143,1,0,1,0,,fields medal
+Stefan_Banach,Q180217,math,elite,7557.464285714285,0,1,0,0,,
+Hermann_Weyl,Q71029,math,elite,4913.928571428572,0,0,1,0,,foreign member of the royal society
+Andrey_Kolmogorov,Q153224,math,elite,7902.988095238095,2,9,3,4,"hero of socialist labour; lenin prize; stalin prize; stalin prize, 2nd degree",balzan prize; foreign member of the royal society; wolf prize in mathematics
+Hermann_Minkowski,Q57246,math,elite,6227.809523809524,0,0,0,0,,
+Freeman_Dyson,Q153717,math,elite,25937.75,3,0,4,0,,fellow of the royal society; max planck medal; templeton prize; wolf prize in physics
+Norbert_Wiener,Q178577,math,elite,10565.666666666666,2,0,2,0,,guggenheim fellowship; national medal of science
+Andrea_M._Ghez,Q493956,math,elite,5679.809523809524,2,0,4,0,,crafoord prize in astronomy; macarthur fellows program; nobel prize in physics; royal society bakerian medal
+Leonid_Kantorovich,Q107441,math,elite,2613.940476190476,2,6,1,2,"lenin prize; stalin prize, 2nd degree",prize in economic sciences in memory of alfred nobel
+John_Hasbrouck_Van_Vleck,Q193655,math,elite,1009.6309523809524,2,0,4,0,,foreign member of the royal society; guggenheim fellowship; national medal of science; nobel prize in physics
+Giuseppe_Peano,Q191029,math,elite,2806.6428571428573,0,4,0,0,,
+Josep_Borrell,Q312901,math,elite,11531.02380952381,2,9,1,0,,grand cross of the order of isabella the catholic
+Charles_Richter,Q184014,math,elite,417.4404761904762,0,0,1,0,,honorary fellow of the royal society te apārangi
+Percival_Lowell,Q218575,math,elite,4328.321428571428,0,0,1,0,,fellow of the american academy of arts and sciences
+Robert_Aumann,Q157235,math,elite,2848.6309523809523,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Vladimir_Arnold,Q157642,math,elite,3217.535714285714,5,2,7,2,lenin prize; state prize of the russian federation,crafoord prize; crafoord prize in mathematics; fellow of the american academy of arts and sciences; foreign member of the royal society; shaw prize; the shaw prize in mathematical 
+Stanisław_Ulam,Q234357,math,elite,2732.0,0,1,0,0,,
+Alexander_Grothendieck,Q77141,math,elite,13563.583333333334,2,0,2,0,,crafoord prize in mathematics; fields medal
+Kurt_Wüthrich,Q110957,math,elite,863.7619047619048,4,0,3,0,,foreign member of the royal society; kyoto prize in advanced technology; nobel prize in chemistry
+James_Jeans,Q315545,math,elite,1597.9404761904761,2,1,4,0,,fellow of the royal society; franklin medal; honorary fellow of the royal society te apārangi; royal society bakerian medal
+Alonzo_Church,Q92741,math,mid,6093.380952380952,0,0,0,0,,
+William_James_Sidis,Q313603,math,mid,46071.97619047619,0,0,0,0,,
+Otto_Schmidt,Q167997,math,mid,1128.547619047619,0,5,0,0,,
+Michael_Atiyah,Q208356,math,mid,7935.071428571428,4,2,12,0,,abel prize; benjamin franklin medal; copley medal; corresponding member of the australian academy of science; fellow of the academy of medical sciences; fellow of the american acad
+Herbert_A._Hauptman,Q107422,math,mid,489.5833333333333,2,0,2,0,,dirac medal for the advancement of physics; nobel prize in chemistry
+Lloyd_Shapley,Q244739,math,mid,2136.2619047619046,2,0,1,0,,prize in economic sciences in memory of alfred nobel
+Alfred_Tarski,Q207534,math,mid,4296.9047619047615,0,0,1,0,,guggenheim fellowship
+Anatoly_Fomenko,Q158465,math,mid,2669.6785714285716,0,2,0,1,state prize of the russian federation,
+Frank_P._Ramsey,Q315387,math,mid,2743.1785714285716,0,0,0,0,,
+Shing-Tung_Yau,Q334760,math,mid,6948.416666666667,6,0,8,0,,crafoord prize; crafoord prize in mathematics; fields medal; guggenheim fellowship; macarthur fellows program; national medal of science; shaw prize; wolf prize in mathematics
+Johan_Galtung,Q326830,math,mid,3824.25,0,0,0,0,,
+Émile_Borel,Q154356,math,mid,1944.7142857142858,0,0,0,0,,
+Enrico_Bombieri,Q333538,math,mid,1061.3690476190477,3,0,3,0,,balzan prize; crafoord prize in mathematics; fields medal
+Cédric_Villani,Q334065,math,mid,6712.702380952381,1,0,1,0,,fields medal
+Alexander_Friedmann,Q205981,math,mid,3267.535714285714,0,5,0,1,lenin prize,
+Maryna_Viazovska,Q23721911,math,mid,4615.142857142857,1,1,1,0,,fields medal
+Stephen_Wolfram,Q310798,math,mid,14907.047619047618,0,0,2,0,,fellow of the american academy of arts and sciences; macarthur fellows program
+Laurent_Schwartz,Q212081,math,mid,1936.404761904762,1,0,1,0,,fields medal
+Ingrid_Daubechies,Q275604,math,mid,1841.357142857143,3,0,6,0,,benjamin franklin medal; fellow of the royal society; guggenheim fellowship; macarthur fellows program; national medal of science; wolf prize in mathematics
+Maurice_Wilkes,Q62857,math,mid,1362.8333333333333,4,0,4,0,,fellow of the royal academy of engineering; fellow of the royal society; kyoto prize in advanced technology; turing award
+John_G._Thompson,Q313168,math,mid,1050.5357142857142,4,0,5,0,,abel prize; fellow of the royal society; fields medal; national medal of science; wolf prize in mathematics
+Aleksandr_Lyapunov,Q310788,math,mid,2260.4523809523807,0,0,0,0,,
+Ferdinand_von_Lindemann,Q77203,math,mid,1313.7380952380952,0,1,0,0,,
+George_Pólya,Q296259,math,mid,4432.178571428572,0,0,0,0,,
+Hugo_Steinhaus,Q226072,math,mid,1152.2857142857142,0,2,0,0,,
+Alan_Baker_(mathematician),Q310769,math,mid,994.0595238095239,1,0,2,0,,fellow of the royal society; fields medal
+Georg_Wittig,Q77171,math,mid,613.9285714285714,2,1,1,0,,nobel prize in chemistry
+Alain_Connes,Q313590,math,mid,1527.0714285714287,2,0,2,0,,crafoord prize in mathematics; fields medal
+Tullio_Levi-Civita,Q353438,math,mid,1634.202380952381,0,0,2,0,,foreign member of the royal society; mathematical prize of the italian academy of sciences
+Jim_Simons,Q560847,math,mid,6266.357142857143,0,0,0,0,,
+Samuel_Eilenberg,Q535833,math,edge,1106.4166666666667,1,0,2,0,,guggenheim fellowship; wolf prize in mathematics
+John_Edensor_Littlewood,Q353426,math,edge,5127.857142857143,1,0,2,0,,copley medal; fellow of the royal society
+Curtis_T._McMullen,Q333959,math,edge,1437.107142857143,1,0,2,0,,fields medal; guggenheim fellowship
+Marcel_Grossmann,Q115769,math,edge,1564.1190476190477,0,0,0,0,,
+Daina_Taimiņa,Q4449893,math,edge,318.3452380952381,0,0,0,0,,
+Annie_S._D._Maunder,Q539093,math,edge,244.47826086956522,0,0,0,0,,
+Claire_Voisin,Q468049,math,edge,646.0357142857143,3,1,5,0,,crafoord prize in mathematics; fellow of the american academy of arts and sciences; foreign member of the royal society; shaw prize; the shaw prize in mathematical sciences
+Adolf_Hurwitz,Q58809,math,edge,851.0119047619048,0,0,0,0,,
+C._R._Rao,Q711237,math,edge,13553.785714285714,1,0,2,0,,fellow of the royal society; national medal of science
+Joseph_Larmor,Q536500,math,edge,1264.3809523809523,1,0,3,0,,copley medal; fellow of the royal society; royal society bakerian medal
+Abraham_Wald,Q240772,math,edge,5277.666666666667,0,0,0,0,,
+Agathe_Uwilingiyimana,Q243047,math,edge,4169.119047619048,0,0,0,0,,
+Rolf_Nevanlinna,Q540981,math,edge,660.8452380952381,0,7,0,0,,
+Carl_Ludwig_Siegel,Q61721,math,edge,740.6071428571429,1,1,1,0,,wolf prize in mathematics
+Oscar_Zariski,Q381307,math,edge,1237.892857142857,2,0,3,0,,guggenheim fellowship; national medal of science; wolf prize in mathematics
+Ivan_Vinogradov,Q451330,math,edge,302.3095238095238,0,8,1,5,"hero of socialist labour; lenin prize; stalin prize; state stalin prize, 1st degree; ussr state prize",foreign member of the royal society
+Tatyana_Afanasyeva-Ehrenfest,Q463530,math,edge,,0,0,0,0,,
+Efim_Zelmanov,Q334054,math,edge,821.297619047619,1,0,1,0,,fields medal
+Yakov_Sinai,Q950897,math,edge,1030.8214285714287,3,1,4,0,,abel prize; foreign member of the royal society; ictp dirac medal; wolf prize in mathematics
+Olga_Taussky-Todd,Q113741,math,edge,441.2857142857143,0,0,0,0,,
+Prasanta_Chandra_Mahalanobis,Q561478,math,edge,21784.89285714286,0,1,1,0,,fellow of the royal society
+Michael_O._Rabin,Q357965,math,edge,1333.607142857143,2,0,2,0,,foreign member of the royal society; turing award
+Louis_Nirenberg,Q596590,math,edge,1589.7738095238096,4,0,5,0,,abel prize; chern medal; crafoord prize in mathematics; guggenheim fellowship; national medal of science
+Jacques_Tits,Q451331,math,edge,2483.8809523809523,2,3,2,0,,abel prize; wolf prize in mathematics
+Pierre-Louis_Lions,Q334030,math,edge,1202.9166666666667,1,0,1,0,,fields medal
+Kiyosi_Itô,Q455616,math,edge,1489.4880952380952,2,2,3,0,,imperial prize of japan academy; kyoto prize in basic sciences; wolf prize in mathematics
+Alfréd_Rényi,Q465715,math,edge,1103.892857142857,0,0,0,0,,
+Stanislav_Smirnov,Q333948,math,edge,1469.6785714285713,1,0,1,0,,fields medal
+Gene_Amdahl,Q62890,math,edge,1512.654761904762,0,0,0,0,,
+Nina_Bari,Q32399,math,edge,245.39285714285714,0,0,0,0,,
+Marie_Curie,Q7186,physics,elite,252220.9642857143,6,1,4,0,,benjamin franklin medal; honorary fellow of the royal society te apārangi; nobel prize in chemistry; nobel prize in physics
+Angela_Merkel,Q567,physics,elite,164121.94047619047,0,26,0,1,state prize of north rhine-westphalia,
+Max_Planck,Q9021,physics,elite,33672.083333333336,8,0,5,0,,copley medal; foreign member of the royal society; franklin medal; max planck medal; nobel prize in physics
+Ernest_Rutherford,Q9123,physics,elite,37895.07142857143,8,1,8,0,,copley medal; fellow of the royal society; franklin medal; honorary fellow of the royal society of edinburgh; honorary fellow of the royal society te apārangi; nobel prize in chemi
+Enrico_Fermi,Q8753,physics,elite,41646.0,4,0,5,0,,foreign member of the royal society; franklin medal; max planck medal; nobel prize in physics; rumford prize
+Richard_Feynman,Q39246,physics,elite,111774.95238095238,2,0,3,0,,foreign member of the royal society; national medal of science; nobel prize in physics
+Pierre_Curie,Q37463,physics,elite,35344.95238095238,4,0,3,0,,benjamin franklin medal; la caze prize of the academy of sciences; nobel prize in physics
+John_von_Neumann,Q17455,physics,elite,70540.09523809524,0,0,0,0,,
+J._J._Thomson,Q47285,physics,elite,28100.178571428572,3,0,3,0,,copley medal; franklin medal; nobel prize in physics
+Max_Born,Q58978,physics,elite,29497.511904761905,2,1,4,0,,fellow of the royal society; fellow of the royal society of edinburgh; max planck medal; nobel prize in physics
+C._V._Raman,Q60429,physics,elite,79165.51190476191,2,0,4,0,,fellow of the royal society; franklin medal; honorary fellow of the royal society te apārangi; nobel prize in physics
+Kurt_Gödel,Q41390,physics,elite,31382.0,3,0,2,0,,foreign member of the royal society; national medal of science
+Andrei_Sakharov,Q997,physics,elite,15885.511904761905,1,10,1,4,"hero of socialist labour; lenin prize; stalin prize; state stalin prize, 1st degree",nobel peace prize
+Heinrich_Hertz,Q41257,physics,elite,15595.547619047618,1,0,2,0,,la caze prize of the academy of sciences; rumford medal
+Henri_Becquerel,Q41269,physics,elite,7786.6547619047615,4,0,4,0,,foreign member of the royal society; la caze prize of the academy of sciences; nobel prize in physics; rumford medal
+Albert_A._Michelson,Q127234,physics,elite,4893.821428571428,4,0,5,0,,copley medal; foreign member of the royal society; franklin medal; nobel prize in physics; rumford prize
+Robert_Millikan,Q130975,physics,elite,526.3571428571429,2,0,4,0,,fellow of the american academy of arts and sciences; franklin medal; honorary fellow of the royal society te apārangi; nobel prize in physics
+Svante_Arrhenius,Q80956,physics,elite,8498.452380952382,16,0,4,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; franklin medal; nobel prize in chemistry
+Svante_Arrhenius,Q80956,physics,elite,8498.452380952382,16,0,4,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; franklin medal; nobel prize in chemistry
+Maria_Goeppert_Mayer,Q57100,physics,elite,3163.9761904761904,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in physics
+Pieter_Zeeman,Q79000,physics,elite,1474.9880952380952,3,0,4,0,,foreign member of the royal society; franklin medal; nobel prize in physics; rumford medal
+William_Henry_Bragg,Q133747,physics,elite,2651.8571428571427,12,1,7,0,,copley medal; fellow of the royal society; franklin medal; honorary fellow of the royal society te apārangi; nobel prize in physics; royal society bakerian medal; rumford medal
+Lise_Meitner,Q56189,physics,elite,14991.27380952381,1,0,3,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; max planck medal
+James_Chadwick,Q80884,physics,elite,11099.32142857143,3,0,5,0,,copley medal; fellow of the royal society; franklin medal; nobel prize in physics; royal society bakerian medal
+Philipp_Lenard,Q57063,physics,elite,5402.916666666667,3,0,3,0,,franklin medal; nobel prize in physics; rumford medal
+Eugene_Wigner,Q155790,physics,elite,7172.75,4,0,5,0,,foreign member of the royal society; franklin medal; max planck medal; national medal of science; nobel prize in physics
+Francis_Crick,Q123280,physics,elite,20439.27380952381,4,1,5,0,,albert lasker award for basic medical research; canada gairdner international award; copley medal; fellow of the royal society; nobel prize in physiology or medicine
+K._Ferdinand_Braun,Q57077,physics,elite,,1,0,1,0,,nobel prize in physics
+Steven_Weinberg,Q179282,physics,elite,9771.738095238095,3,0,4,0,,foreign member of the royal society; national medal of science; nobel prize in physics; special breakthrough prize in fundamental physics
+Wilhelm_Wien,Q57068,physics,elite,1863.5595238095239,1,0,1,0,,nobel prize in physics
+John_Bardeen,Q949,physics,elite,11501.57142857143,12,1,4,0,,foreign member of the royal society; franklin medal; national medal of science; nobel prize in physics
+John_Bardeen,Q949,physics,elite,11501.57142857143,12,1,4,0,,foreign member of the royal society; franklin medal; national medal of science; nobel prize in physics
+Hideki_Yukawa,Q155777,physics,elite,3078.7976190476193,1,2,4,0,,fellow of the royal society of edinburgh; foreign member of the royal society; imperial prize of japan academy; nobel prize in physics
+Subrahmanyan_Chandrasekhar,Q148109,physics,elite,22283.583333333332,8,0,5,0,,copley medal; fellow of the royal society; national medal of science; nobel prize in physics; rumford prize
+Ernest_Lawrence,Q169577,physics,elite,20049.190476190477,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in physics
+Max_von_Laue,Q57067,physics,elite,3073.8690476190477,2,1,3,0,,foreign member of the royal society; max planck medal; nobel prize in physics
+Roger_Penrose,Q193803,physics,elite,38086.04761904762,10,2,7,0,,copley medal; dirac medal for the advancement of physics; fellow of the royal society; iop dirac medal; nobel prize in physics; royal society science books prize; wolf prize in phy
+Murray_Gell-Mann,Q172840,physics,elite,9392.392857142857,2,0,6,0,,fellow of the american academy of arts and sciences; fellow of the pakistan academy of sciences; foreign member of the royal society; franklin medal; guggenheim fellowship; nobel p
+Heike_Kamerlingh_Onnes,Q62891,physics,elite,2700.714285714286,3,0,4,0,,foreign member of the royal society; franklin medal; nobel prize in physics; rumford medal
+Lawrence_Bragg,Q131729,physics,elite,3280.3809523809523,2,1,6,0,,copley medal; fellow of the royal society; honorary fellow of the royal society of edinburgh; honorary fellow of the royal society te apārangi; nobel prize in physics; royal societ
+Felix_Bloch,Q123022,physics,mid,3326.0476190476193,1,0,2,0,,guggenheim fellowship; nobel prize in physics
+Tsung-Dao_Lee,Q183679,physics,mid,4886.119047619048,1,0,2,0,,guggenheim fellowship; nobel prize in physics
+Simon_van_der_Meer,Q104779,physics,mid,888.7142857142857,1,0,1,0,,nobel prize in physics
+Harold_Urey,Q179777,physics,mid,3249.7976190476193,4,0,5,0,,foreign member of the royal society; franklin medal; national medal of science; nobel prize in chemistry; priestley medal
+Charles-Édouard_Guillaume,Q123026,physics,mid,0.0,1,0,1,0,,nobel prize in physics
+Donald_Glaser,Q80905,physics,mid,50.357142857142854,1,0,2,0,,guggenheim fellowship; nobel prize in physics
+Charles_H._Townes,Q184566,physics,mid,2387.3571428571427,4,0,7,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; guggenheim fellowship; national medal of science; nobel prize in physics; rumford prize; t
+J._Hans_D._Jensen,Q76797,physics,mid,556.0,1,1,1,0,,nobel prize in physics
+Jean_Perrin,Q134085,physics,mid,271.23809523809524,1,1,3,0,,foreign member of the royal society; la caze prize of the academy of sciences; nobel prize in physics
+Arno_Allan_Penzias,Q172877,physics,mid,2508.2976190476193,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in physics
+Luis_Walter_Alvarez,Q178344,physics,mid,10760.130952380952,2,0,3,0,,fellow of the american academy of arts and sciences; national medal of science; nobel prize in physics
+Alexander_Prokhorov,Q83552,physics,mid,914.2738095238095,1,13,1,4,hero of socialist labour; lenin prize; state prize of the russian federation; ussr state prize,nobel prize in physics
+Ilya_Prigogine,Q183509,physics,mid,4212.642857142857,4,1,2,0,,nobel prize in chemistry; rumford medal
+Jack_Kilby,Q182031,physics,mid,5592.797619047619,3,0,3,0,,kyoto prize in advanced technology; national medal of science; nobel prize in physics
+Otto_Stern,Q57072,physics,mid,1624.7261904761904,1,0,1,0,,nobel prize in physics
+Walter_Brattain,Q184577,physics,mid,681.1309523809524,1,0,1,0,,nobel prize in physics
+Carl_David_Anderson,Q169366,physics,mid,1536.6904761904761,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in physics
+Hermann_Minkowski,Q57246,physics,mid,6227.809523809524,0,0,0,0,,
+Robert_Woodrow_Wilson,Q171034,physics,mid,2118.1785714285716,1,0,1,0,,nobel prize in physics
+Edward_Victor_Appleton,Q153194,physics,mid,1006.6309523809524,1,2,5,0,,fellow of the american academy of arts and sciences; fellow of the royal society; honorary fellow of the royal society of edinburgh; nobel prize in physics; royal society bakerian 
+Martin_Lewis_Perl,Q107416,physics,mid,639.0595238095239,2,0,3,0,,guggenheim fellowship; nobel prize in physics; wolf prize in physics
+James_Franck,Q57066,physics,mid,2611.3928571428573,3,0,4,0,,foreign member of the royal society; max planck medal; nobel prize in physics; rumford prize
+David_Gross,Q40262,physics,mid,4182.880952380952,3,0,6,0,,grand prize of the french academy of science; honorary doctor of the chinese academy of sciences; ictp dirac medal; macarthur fellows program; nobel prize in physics; special break
+Pyotr_Kapitsa,Q172844,physics,mid,2338.5833333333335,2,6,2,2,"hero of socialist labour; state stalin prize, 1st degree",franklin medal; nobel prize in physics
+Peter_Debye,Q103835,physics,mid,2601.9523809523807,6,2,7,0,,foreign member of the royal society; franklin medal; max planck medal; national medal of science; nobel prize in chemistry; priestley medal; rumford medal
+Katherine_Johnson,Q11740,physics,mid,100752.19047619047,0,1,0,0,,
+Nikolay_Basov,Q83557,physics,mid,845.1785714285714,1,7,1,3,hero of socialist labour; lenin prize; ussr state prize,nobel prize in physics
+Shin'ichirō_Tomonaga,Q184563,physics,mid,2555.4166666666665,1,2,1,0,,nobel prize in physics
+Frédéric_Joliot-Curie,Q150989,physics,mid,7956.166666666667,2,3,2,1,international stalin prize for peace,foreign member of the royal society; nobel prize in chemistry
+Gustaf_Dalén,Q160518,physics,mid,1111.2142857142858,1,0,1,0,,nobel prize in physics
+Chien-Shiung_Wu,Q450317,physics,edge,8736.67857142857,2,0,2,0,,national medal of science; wolf prize in physics
+Bertram_Brockhouse,Q192689,physics,edge,641.8095238095239,1,1,4,0,,fellow of the royal society; fellow of the royal society of canada; guggenheim fellowship; nobel prize in physics
+Melvin_Schwartz,Q189741,physics,edge,642.4761904761905,1,0,2,0,,guggenheim fellowship; nobel prize in physics
+Theodor_W._Hänsch,Q71013,physics,edge,853.4047619047619,1,3,1,0,,nobel prize in physics
+Anne_L'Huillier,Q565544,physics,edge,2476.464285714286,2,1,2,0,,nobel prize in physics; wolf prize in physics
+Jack_Steinberger,Q153210,physics,edge,1914.75,2,0,3,0,,guggenheim fellowship; national medal of science; nobel prize in physics
+Henry_Way_Kendall,Q190495,physics,edge,921.9285714285714,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in physics
+Javier_Solana,Q154855,physics,edge,4120.726190476191,1,15,1,0,,grand cross of the order of isabella the catholic
+James_Jeans,Q315545,physics,edge,1597.9404761904761,2,1,4,0,,fellow of the royal society; franklin medal; honorary fellow of the royal society te apārangi; royal society bakerian medal
+Leo_Szilard,Q153238,physics,edge,13229.42857142857,0,0,0,0,,
+Arthur_B._McDonald,Q710597,physics,edge,1476.202380952381,3,3,5,0,,benjamin franklin medal; breakthrough prize in fundamental physics; fellow of the royal society; fellow of the royal society of canada; nobel prize in physics
+Alfonso_García_Robles,Q203843,physics,edge,746.5119047619048,1,1,1,0,,nobel peace prize
+Stanisław_Ulam,Q234357,physics,edge,2732.0,0,1,0,0,,
+Edwin_McMillan,Q19009,physics,edge,1279.9880952380952,2,0,2,0,,national medal of science; nobel prize in chemistry
+Aleksandr_Popov_(physicist),Q191799,physics,edge,1254.2380952380952,0,3,0,0,,
+Daniel_C._Tsui,Q202138,physics,edge,1093.8690476190477,2,0,2,0,,benjamin franklin medal in physics; nobel prize in physics
+Henry_Moseley,Q310759,physics,edge,8679.535714285714,0,0,0,0,,
+Henry_Moseley,Q310759,physics,edge,8679.535714285714,0,0,0,0,,
+Giorgio_Parisi,Q1235614,physics,edge,4012.404761904762,4,0,4,0,,ictp dirac medal; max planck medal; nobel prize in physics; wolf prize in physics
+Jerome_Isaac_Friedman,Q187822,physics,edge,1068.2380952380952,1,1,1,0,,nobel prize in physics
+Yakov_Zeldovich,Q366471,physics,edge,1444.25,1,10,2,5,"hero of socialist labour; lenin prize; stalin prize; stalin prize, 2nd degree; state stalin prize, 1st degree",foreign member of the royal society; ictp dirac medal
+John_L._Hall,Q206390,physics,edge,770.3333333333334,1,0,1,0,,nobel prize in physics
+Nevill_Mott,Q189485,physics,edge,275.1190476190476,2,0,4,0,,copley medal; fellow of the royal society; nobel prize in physics; royal society bakerian medal
+Horst_Ludwig_Störmer,Q71015,physics,edge,430.9761904761905,2,1,2,0,,benjamin franklin medal in physics; nobel prize in physics
+John_Robert_Schrieffer,Q153201,physics,edge,1715.3095238095239,2,0,3,0,,guggenheim fellowship; national medal of science; nobel prize in physics
+Kai_Siegbahn,Q192712,physics,edge,678.952380952381,1,0,1,0,,nobel prize in physics
+George_E._Smith,Q76373,physics,edge,971.5833333333334,1,0,1,0,,nobel prize in physics
+William_Daniel_Phillips,Q190756,physics,edge,1312.547619047619,1,0,1,0,,nobel prize in physics
+Allan_MacLeod_Cormack,Q223542,physics,edge,819.2738095238095,2,1,2,0,,national medal of science; nobel prize in physiology or medicine
+Leo_Szilard,Q153238,physics,edge,13229.42857142857,0,0,0,0,,
+Marie_Curie,Q7186,chem,elite,252220.9642857143,6,1,4,0,,benjamin franklin medal; honorary fellow of the royal society te apārangi; nobel prize in chemistry; nobel prize in physics
+Margaret_Thatcher,Q7416,chem,elite,384541.04761904763,0,12,1,0,,fellow of the royal society
+Ernest_Rutherford,Q9123,chem,elite,37895.07142857143,8,1,8,0,,copley medal; fellow of the royal society; franklin medal; honorary fellow of the royal society of edinburgh; honorary fellow of the royal society te apārangi; nobel prize in chemi
+Pierre_Curie,Q37463,chem,elite,35344.95238095238,4,0,3,0,,benjamin franklin medal; la caze prize of the academy of sciences; nobel prize in physics
+Irène_Joliot-Curie,Q7504,chem,elite,33063.32142857143,1,2,1,0,,nobel prize in chemistry
+Henri_Becquerel,Q41269,chem,elite,7786.6547619047615,4,0,4,0,,foreign member of the royal society; la caze prize of the academy of sciences; nobel prize in physics; rumford medal
+Dorothy_Hodgkin,Q7487,chem,elite,7713.1547619047615,2,1,6,0,,copley medal; fellow of the american academy of arts and sciences; fellow of the royal society; honorary fellow of the royal society of chemistry; nobel prize in chemistry; royal s
+Svante_Arrhenius,Q80956,chem,elite,8498.452380952382,16,0,4,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; franklin medal; nobel prize in chemistry
+Svante_Arrhenius,Q80956,chem,elite,8498.452380952382,16,0,4,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; franklin medal; nobel prize in chemistry
+William_Henry_Bragg,Q133747,chem,elite,2651.8571428571427,12,1,7,0,,copley medal; fellow of the royal society; franklin medal; honorary fellow of the royal society te apārangi; nobel prize in physics; royal society bakerian medal; rumford medal
+Fritz_Haber,Q57075,chem,elite,31123.059523809523,2,0,2,0,,nobel prize in chemistry; rumford medal
+William_Ramsay,Q950726,chem,elite,4639.5,1,1,3,0,,fellow of the royal society; honorary fellow of the royal society of edinburgh; nobel prize in chemistry
+Emil_Fischer,Q70554,chem,elite,1559.047619047619,1,0,2,0,,foreign member of the royal society; nobel prize in chemistry
+Karl_Landsteiner,Q84405,chem,elite,5807.571428571428,2,0,3,0,,foreign member of the royal society; lasker-debakey clinical medical research award; nobel prize in physiology or medicine
+Paul_Ehrlich,Q57089,chem,elite,11413.57142857143,1,0,2,0,,foreign member of the royal society; nobel prize in physiology or medicine
+Eduard_Buchner,Q43917,chem,elite,1157.797619047619,1,0,1,0,,nobel prize in chemistry
+Frédéric_Joliot-Curie,Q150989,chem,elite,7956.166666666667,2,3,2,1,international stalin prize for peace,foreign member of the royal society; nobel prize in chemistry
+Henri_Moissan,Q102804,chem,elite,1533.1309523809523,1,0,2,0,,foreign member of the royal society; nobel prize in chemistry
+Victor_Grignard,Q104582,chem,elite,1407.9166666666667,1,0,1,0,,nobel prize in chemistry
+Francis_William_Aston,Q102291,chem,elite,1189.7261904761904,1,0,3,0,,fellow of the royal society; nobel prize in chemistry; royal society bakerian medal
+Albert_Hofmann,Q122338,chem,elite,23221.130952380954,0,0,0,0,,
+Ilya_Prigogine,Q183509,chem,elite,4212.642857142857,4,1,2,0,,nobel prize in chemistry; rumford medal
+Ahmed_Zewail,Q106624,chem,elite,7395.178571428572,5,8,8,0,,benjamin franklin medal in chemistry; fellow of the african academy of sciences; foreign member of the royal society; guggenheim fellowship; nobel prize in chemistry; priestley med
+Irving_Langmuir,Q184286,chem,elite,4097.726190476191,12,0,5,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; franklin medal; nobel prize in chemistry; rumford prize
+Irving_Langmuir,Q184286,chem,elite,4097.726190476191,12,0,5,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; franklin medal; nobel prize in chemistry; rumford prize
+Kurt_Alder,Q76595,chem,elite,637.4047619047619,1,0,1,0,,nobel prize in chemistry
+Carl_Bosch,Q76606,chem,elite,4253.928571428572,1,0,1,0,,nobel prize in chemistry
+Alfred_Werner,Q123014,chem,elite,1358.7619047619048,1,0,1,0,,nobel prize in chemistry
+Paul_Sabatier_(chemist),Q104575,chem,elite,835.0714285714286,2,0,4,0,,foreign member of the royal society; franklin medal; la caze prize of the academy of sciences; nobel prize in chemistry
+Mario_Molina,Q19045,chem,elite,17251.47619047619,2,2,2,0,,grand cross of the order of isabella the catholic; nobel prize in chemistry
+Otto_Diels,Q76616,chem,elite,557.3571428571429,1,1,1,0,,nobel prize in chemistry
+Carolyn_Bertozzi,Q7442,chem,elite,2880.0119047619046,3,1,6,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; macarthur fellows program; nobel prize in chemistry; welch award in chemistry; wolf prize 
+Kary_Mullis,Q157224,chem,elite,23037.678571428572,2,0,2,0,,canada gairdner international award; nobel prize in chemistry
+George_Washington_Carver,Q296898,chem,elite,62161.75,0,0,0,0,,
+George_de_Hevesy,Q76951,chem,elite,2004.892857142857,2,0,3,0,,copley medal; foreign member of the royal society; nobel prize in chemistry
+Akira_Suzuki,Q105949,chem,elite,128.66666666666666,1,1,2,0,,japan academy prize; nobel prize in chemistry
+Karl_Barry_Sharpless,Q110925,chem,elite,5330.535714285715,4,0,5,0,,benjamin franklin medal; guggenheim fellowship; nobel prize in chemistry; priestley medal; wolf prize in chemistry
+Ryōji_Noyori,Q157210,chem,elite,903.9404761904761,2,1,3,0,,foreign member of the royal society; nobel prize in chemistry; wolf prize in chemistry
+Friedrich_Bergius,Q76614,chem,elite,547.9761904761905,1,0,1,0,,nobel prize in chemistry
+Gerhard_Ertl,Q60066,chem,elite,934.4642857142857,3,2,3,0,,medard w. welch award; nobel prize in chemistry; wolf prize in chemistry
+Georg_Wittig,Q77171,chem,mid,613.9285714285714,2,1,1,0,,nobel prize in chemistry
+Hans_von_Euler-Chelpin,Q76613,chem,mid,481.98809523809524,1,1,1,0,,nobel prize in chemistry
+Akira_Yoshino,Q4701206,chem,mid,3023.3809523809523,1,1,1,0,,nobel prize in chemistry
+Henry_Taube,Q235983,chem,mid,866.4047619047619,4,1,8,0,,fellow of the australian academy of science; fellow of the royal society of canada; foreign member of the royal society; guggenheim fellowship; national medal of science; nobel pri
+Robert_W._Holley,Q108891,chem,mid,842.702380952381,2,0,3,0,,albert lasker award for basic medical research; guggenheim fellowship; nobel prize in physiology or medicine
+Alan_J._Heeger,Q106751,chem,mid,762.0595238095239,2,0,3,0,,balzan prize; guggenheim fellowship; nobel prize in chemistry
+Yuan_T._Lee,Q243190,chem,mid,1564.607142857143,2,1,4,0,,guggenheim fellowship; honorary doctor of the chinese academy of sciences; national medal of science; nobel prize in chemistry
+Robert_H._Grubbs,Q202140,chem,mid,1904.2619047619048,2,0,4,0,,benjamin franklin medal; fellow of the royal society of chemistry; foreign member of the royal society; nobel prize in chemistry
+Donald_J._Cram,Q135151,chem,mid,693.0,2,0,3,0,,guggenheim fellowship; national medal of science; nobel prize in chemistry
+Elias_James_Corey,Q135171,chem,mid,2622.6309523809523,5,0,7,0,,foreign member of the royal society; franklin medal; guggenheim fellowship; national medal of science; nobel prize in chemistry; priestley medal; wolf prize in chemistry
+Alan_MacDiarmid,Q110942,chem,mid,872.5952380952381,1,1,3,0,,fellow of the royal society; honorary fellow of the royal society te apārangi; nobel prize in chemistry
+William_Lipscomb,Q110935,chem,mid,744.3928571428571,1,0,3,0,,fellow of the american academy of arts and sciences; guggenheim fellowship; nobel prize in chemistry
+F._Sherwood_Rowland,Q111190,chem,mid,662.5357142857143,1,0,3,0,,foreign member of the royal society; guggenheim fellowship; nobel prize in chemistry
+John_Sulston,Q271532,chem,mid,1334.0833333333333,10,0,2,0,,canada gairdner international award; nobel prize in physiology or medicine
+Ernst_Otto_Fischer,Q44594,chem,mid,501.14285714285717,1,2,1,0,,nobel prize in chemistry
+George_Andrew_Olah,Q192603,chem,mid,981.3809523809524,2,2,4,0,,foreign member of the royal society; guggenheim fellowship; nobel prize in chemistry; priestley medal
+Richard_R._Ernst,Q122272,chem,mid,1155.7619047619048,2,1,4,0,,fellow of the bangladesh academy of science; foreign member of the royal society; nobel prize in chemistry; wolf prize in chemistry
+John_B._Fenn,Q106738,chem,mid,316.45238095238096,1,0,1,0,,nobel prize in chemistry
+Kurt_Wüthrich,Q110957,chem,mid,863.7619047619048,4,0,3,0,,foreign member of the royal society; kyoto prize in advanced technology; nobel prize in chemistry
+Gerhard_Herzberg,Q76602,chem,mid,913.0952380952381,1,1,4,0,,fellow of the royal society; fellow of the royal society of canada; nobel prize in chemistry; royal society bakerian medal
+William_Standish_Knowles,Q110947,chem,mid,607.1071428571429,1,0,1,0,,nobel prize in chemistry
+Alexander_Oparin,Q44483,chem,mid,1993.845238095238,0,7,0,2,hero of socialist labour; lenin prize,
+Paul_Lauterbur,Q106547,chem,mid,1880.8690476190477,5,0,5,0,,canada gairdner international award; kyoto prize in advanced technology; lasker-debakey clinical medical research award; national medal of science; nobel prize in physiology or med
+Paul_L._Modrich,Q7151888,chem,mid,711.6071428571429,1,0,3,0,,fellow of the aacr academy; fellow of the american academy of arts and sciences; nobel prize in chemistry
+Richard_F._Heck,Q106471,chem,mid,1056.2380952380952,1,0,1,0,,nobel prize in chemistry
+George_Porter,Q106762,chem,mid,772.7738095238095,3,1,5,0,,copley medal; fellow of the royal society; nobel prize in chemistry; royal society bakerian medal; rumford medal
+Aaron_Klug,Q190626,chem,mid,2079.2380952380954,2,2,4,0,,copley medal; fellow of the academy of medical sciences; fellow of the royal society; nobel prize in chemistry
+Harry_Kroto,Q157250,chem,mid,1198.392857142857,2,0,2,0,,copley medal; nobel prize in chemistry
+John_Pople,Q233973,chem,mid,1074.5119047619048,3,1,5,0,,copley medal; fellow of the australian academy of science; fellow of the royal society; nobel prize in chemistry; wolf prize in chemistry
+Roald_Hoffmann,Q273279,chem,mid,2590.0238095238096,3,0,5,0,,foreign member of the royal society; guggenheim fellowship; national medal of science; nobel prize in chemistry; priestley medal
+Kenneth_Pitzer,Q608387,chem,edge,445.10714285714283,3,0,4,0,,guggenheim fellowship; national medal of science; priestley medal; welch award in chemistry
+Ivan_Horbachevsky,Q683558,chem,edge,73.14285714285714,0,0,0,0,,
+Nikolai_Kurnakov,Q4248622,chem,edge,42.875,0,13,0,3,"honoured worker of science and technology of the rsfsr; lenin prize; stalin prize, 2nd degree",
+Hans_Goldschmidt,Q77748,chem,edge,391.7738095238095,0,0,0,0,,
+Archibald_Reiss,Q77782,chem,edge,799.9047619047619,0,0,0,0,,
+Constantin_Fahlberg,Q470968,chem,edge,398.85714285714283,0,0,0,0,,
+Ruth_R._Benerito,Q7440,chem,edge,534.2738095238095,0,0,0,0,,
+Bruno_Tesch,Q92105,chem,edge,2427.7380952380954,0,0,0,0,,
+Percy_Lavon_Julian,Q705852,chem,edge,7844.178571428572,0,0,0,0,,
+Robert_Havemann,Q76625,chem,edge,383.0,0,2,0,1,national prize of east germany,
+Hans_Tropsch,Q65742,chem,edge,197.96428571428572,0,0,0,0,,
+Joseph_W._Kennedy,Q1708246,chem,edge,583.0119047619048,0,0,0,0,,
+Kyriacos_Costa_Nicolaou,Q355096,chem,edge,34.476190476190474,2,0,5,0,,benjamin franklin medal; fellow of the american academy of arts and sciences; foreign member of the royal society; guggenheim fellowship; wolf prize in chemistry
+Aleksei_Chichibabin,Q725528,chem,edge,177.02380952380952,0,1,0,1,lenin prize,
+Allene_Jeanes,Q7493,chem,edge,217.67857142857142,0,0,0,0,,
+Shanti_Swarup_Bhatnagar,Q3595877,chem,edge,1246.2857142857142,0,1,1,0,,fellow of the royal society
+Harry_B._Gray,Q369975,chem,edge,815.3214285714286,5,0,7,0,,benjamin franklin medal; foreign member of the royal society; guggenheim fellowship; national medal of science; priestley medal; welch award in chemistry; wolf prize in chemistry
+Lilli_Hornig,Q18631876,chem,edge,3397.5833333333335,0,0,0,0,,
+Walter_Kaufmann_(physicist),Q64978,chem,edge,199.0952380952381,0,0,0,0,,
+Gustav_Heinrich_Tammann,Q76593,chem,edge,54.1,0,1,0,0,,
+Patsy_O'Connell_Sherman,Q7306,chem,edge,198.07142857142858,0,0,0,0,,
+Henry_Tizard,Q901295,chem,edge,1008.297619047619,1,3,2,0,,fellow of the royal society; franklin medal
+Barbara_Askins,Q17301270,chem,edge,316.4166666666667,0,0,0,0,,
+Jürgen_Hennig,Q869207,chem,edge,70.4047619047619,0,1,0,0,,
+Ana_Mayer_Kansky,Q12784483,chem,edge,0.625,0,0,0,0,,
+Willis_R._Whitney,Q554890,chem,edge,172.39285714285714,1,0,1,0,,franklin medal
+Paul_Vieille,Q765691,chem,edge,213.75,0,0,0,0,,
+Christian_Møller,Q1081197,chem,edge,223.16666666666666,0,1,0,0,,
+Herbert_Henry_Dow,Q908544,chem,edge,2022.142857142857,0,0,0,0,,
+Jan_Czochralski,Q465759,chem,edge,854.297619047619,0,0,0,0,,
+Richard_Dawkins,Q44461,life,elite,72510.44047619047,0,0,2,0,,fellow of the royal society; fellow of the royal society of literature
+Rachel_Carson,Q100948,life,elite,24078.380952380954,0,1,1,0,,guggenheim fellowship
+Jean_Piaget,Q123190,life,elite,36135.01190476191,2,0,1,0,,balzan prize
+Ada_Yonath,Q7426,life,elite,2512.559523809524,2,0,3,0,,foreign member of the royal society; nobel prize in chemistry; wolf prize in chemistry
+Alexis_Carrel,Q185777,life,elite,4329.833333333333,1,1,1,0,,nobel prize in physiology or medicine
+Linda_B._Buck,Q200136,life,elite,1420.0357142857142,2,0,4,0,,canada gairdner international award; fellow of the american academy of arts and sciences; foreign member of the royal society; nobel prize in physiology or medicine
+Elizabeth_Blackburn,Q26321,life,elite,4612.8452380952385,4,1,7,0,,albert lasker award for basic medical research; benjamin franklin medal; canada gairdner international award; corresponding member of the australian academy of science; distinguish
+Carol_W._Greider,Q26322,life,elite,2304.2619047619046,3,0,4,0,,albert lasker award for basic medical research; canada gairdner international award; fellow of the american academy of arts and sciences; nobel prize in physiology or medicine
+Jacques_Monod,Q231402,life,elite,2227.7261904761904,1,1,2,0,,foreign member of the royal society; nobel prize in physiology or medicine
+Christiane_Nüsslein-Volhard,Q77174,life,elite,1747.142857142857,2,4,5,0,,albert lasker award for basic medical research; fellow of the aacr academy; fellow of the american academy of arts and sciences; foreign member of the royal society; nobel prize in
+Sydney_Brenner,Q234463,life,elite,4285.678571428572,6,3,8,0,,albert lasker award for basic medical research; canada gairdner international award; copley medal; fellow of the academy of medical sciences; fellow of the royal society; kyoto pri
+Vladimir_Vernadsky,Q316371,life,elite,2944.7619047619046,0,7,0,2,"state stalin prize, 1st degree; ussr state prize",
+David_Baltimore,Q234949,life,elite,4990.75,4,0,6,0,,canada gairdner international award; fellow of the american academy of arts and sciences; foreign member of the royal society; lasker-koshland special achievement award in medical 
+Osamu_Shimomura,Q205345,life,elite,1465.654761904762,1,1,1,0,,nobel prize in chemistry
+Aaron_Ciechanover,Q233205,life,elite,1190.1904761904761,2,0,2,0,,albert lasker award for basic medical research; nobel prize in chemistry
+Alexander_Oparin,Q44483,life,elite,1993.845238095238,0,7,0,2,hero of socialist labour; lenin prize,
+Nikolai_Vavilov,Q214926,life,elite,5739.773809523809,0,1,1,1,lenin prize,foreign member of the royal society
+J._B._S._Haldane,Q156333,life,elite,7570.761904761905,0,1,1,0,,fellow of the royal society
+Günter_Blobel,Q60108,life,elite,1097.1904761904761,3,1,4,0,,albert lasker award for basic medical research; canada gairdner international award; fellow of the aacr academy; nobel prize in physiology or medicine
+Alfred_Kinsey,Q186561,life,elite,23865.738095238095,0,0,0,0,,
+Jack_W._Szostak,Q104600,life,elite,2151.3809523809523,2,0,3,0,,albert lasker award for basic medical research; fellow of the royal society; nobel prize in physiology or medicine
+Ralph_M._Steinman,Q105494,life,elite,1604.3809523809523,3,0,3,0,,albert lasker award for basic medical research; canada gairdner international award; nobel prize in physiology or medicine
+Irwin_Rose,Q230652,life,elite,505.6904761904762,1,0,2,0,,guggenheim fellowship; nobel prize in chemistry
+Jules_A._Hoffmann,Q105605,life,elite,987.1309523809524,4,3,4,0,,balzan prize; canada gairdner international award; nobel prize in physiology or medicine; shaw prize in life science and medicine
+John_Franklin_Enders,Q312961,life,elite,1131.2380952380952,4,1,4,0,,albert lasker award for basic medical research; fellow of the american academy of arts and sciences; foreign member of the royal society; nobel prize in physiology or medicine
+John_Hopfield,Q391237,life,elite,5092.464285714285,3,0,6,0,,benjamin franklin medal; fellow of the american academy of arts and sciences; guggenheim fellowship; ictp dirac medal; macarthur fellows program; nobel prize in physics
+Gerald_Edelman,Q271766,life,elite,1784.3809523809523,1,0,1,0,,nobel prize in physiology or medicine
+Martin_Evans,Q207719,life,elite,1102.7142857142858,3,0,5,0,,albert lasker award for basic medical research; copley medal; fellow of the academy of medical sciences; fellow of the royal society; nobel prize in physiology or medicine
+Karl_Pearson,Q310794,life,elite,7691.619047619048,0,0,1,0,,fellow of the royal society
+Julian_Huxley,Q243419,life,elite,7767.214285714285,2,0,3,0,,albert lasker award for basic medical research; anisfield-wolf book awards; fellow of the royal society
+John_Sulston,Q271532,life,elite,1334.0833333333333,10,0,2,0,,canada gairdner international award; nobel prize in physiology or medicine
+John_Sulston,Q271532,life,elite,1334.0833333333333,10,0,2,0,,canada gairdner international award; nobel prize in physiology or medicine
+Robert_F._Furchgott,Q108880,life,elite,714.047619047619,3,0,3,0,,albert lasker award for basic medical research; canada gairdner international award; nobel prize in physiology or medicine
+Georges_J._F._Köhler,Q77160,life,elite,646.2619047619048,3,0,3,0,,albert lasker award for basic medical research; canada gairdner international award; nobel prize in physiology or medicine
+Howard_Martin_Temin,Q243536,life,elite,1317.7380952380952,4,0,5,0,,albert lasker award for basic medical research; canada gairdner international award; foreign member of the royal society; national medal of science; nobel prize in physiology or me
+Trofim_Lysenko,Q294234,life,elite,11898.392857142857,0,6,0,3,"hero of socialist labour; stalin prize; state stalin prize, 1st degree",
+John_Boyd_Orr,Q315143,life,elite,879.9166666666666,2,0,1,0,,nobel peace prize
+Leland_H._Hartwell,Q295869,life,elite,799.6547619047619,3,0,3,0,,albert lasker award for basic medical research; canada gairdner international award; nobel prize in physiology or medicine
+Haldan_Keffer_Hartline,Q309879,life,elite,349.10714285714283,2,0,2,0,,foreign member of the royal society; nobel prize in physiology or medicine
+Ivan_Michurin_(biologist),Q311499,life,elite,698.6470588235294,0,4,0,1,honoured worker of science and technology of the rsfsr,
+D'Arcy_Wentworth_Thompson,Q739438,life,mid,1136.8333333333333,0,1,2,0,,fellow of the royal society; fellow of the royal society of edinburgh
+Patrick_Geddes,Q381848,life,mid,3362.5476190476193,0,0,0,0,,
+Segenet_Kelemu,Q20710976,life,mid,274.92857142857144,0,0,2,0,,fellow of the african academy of sciences; fellow of the royal society
+Jean_Théodore_Delacour,Q1685853,life,mid,122.71428571428571,0,0,0,0,,
+Luigi_Luca_Cavalli-Sforza,Q315454,life,mid,1313.8690476190477,1,1,3,0,,balzan prize; foreign member of the royal society; guggenheim fellowship
+Ephraim_Katzir,Q110330,life,mid,2867.1666666666665,1,0,2,0,,foreign member of the royal society; tchernichowsky prize
+Simona_Kossak,Q9337065,life,mid,3251.075,0,0,0,0,,
+Karl_Patterson_Schmidt,Q1397402,life,mid,3274.535714285714,0,0,1,0,,guggenheim fellowship
+Stuart_Kauffman,Q516009,life,mid,1987.4404761904761,0,0,1,0,,macarthur fellows program
+Tomoko_Ohta,Q275103,life,mid,294.5833333333333,1,1,2,0,,crafoord prize in biosciences; fellow of the american academy of arts and sciences
+Nettie_Stevens,Q433487,life,mid,2071.6190476190477,0,0,0,0,,
+Ludwig_von_Bertalanffy,Q84345,life,mid,3176.285714285714,0,0,0,0,,
+Anne_Fausto-Sterling,Q272852,life,mid,2473.1428571428573,0,0,0,0,,
+Herbert_Copeland_(biologist),Q2933703,life,mid,212.75,0,0,0,0,,
+Jean-Pierre_Changeux,Q910163,life,mid,630.547619047619,3,1,3,0,,balzan prize; canada gairdner international award; wolf prize in medicine
+Herbert_Kenneth_Airy_Shaw,Q939981,life,mid,36.904761904761905,0,0,0,0,,
+Gaston_Bonnier,Q724379,life,mid,60.94047619047619,0,0,0,0,,
+Nikolai_Koltsov,Q2394127,life,mid,452.32142857142856,0,1,0,1,honoured scientist of the rsfsr,
+W._D._Hamilton,Q15451,life,mid,2502.2261904761904,2,1,2,0,,crafoord prize in biosciences; kyoto prize in basic sciences
+Francis_Maitland_Balfour,Q1348857,life,mid,234.89285714285714,0,0,1,0,,fellow of the royal society
+Neil_Campbell_(scientist),Q963012,life,mid,582.7380952380952,0,0,0,0,,
+Michael_Sela,Q512627,life,mid,228.6904761904762,2,3,2,0,,canada gairdner international award; wolf prize in medicine
+Eva_Klein,Q249978,life,mid,241.70238095238096,0,0,0,0,,
+Humberto_Maturana,Q376452,life,mid,2192.6071428571427,0,0,1,0,,guggenheim fellowship
+Vladimir_Sukachev,Q386698,life,mid,80.53571428571429,0,7,0,3,hero of socialist labour; honoured scientist of the rsfsr; honoured worker of science and technology of the rsfsr,
+Frederick_W._True,Q1379880,life,mid,59.523809523809526,0,0,0,0,,
+Peter_Duesberg,Q65913,life,mid,3704.154761904762,0,0,0,0,,
+Robert_Sapolsky,Q3118802,life,mid,18263.464285714286,0,1,1,0,,macarthur fellows program
+Carl_Correns,Q62096,life,mid,928.7261904761905,0,0,0,0,,
+Gregory_Chaitin,Q930837,life,mid,1483.297619047619,0,0,0,0,,
+Minakata_Kumagusu,Q6862791,life,edge,546.3095238095239,0,0,0,0,,
+Jillian_Banfield,Q6193127,life,edge,523.5,1,0,5,0,,benjamin franklin medal; corresponding member of the australian academy of science; fellow of the royal society; guggenheim fellowship; macarthur fellows program
+Tim_D._White,Q955500,life,edge,995.6904761904761,0,0,0,0,,
+Barton_Warren_Evermann,Q614801,life,edge,135.8095238095238,0,0,0,0,,
+Kenneth_R._Miller,Q1386157,life,edge,1308.1309523809523,0,0,0,0,,
+Joachim_Mrugowsky,Q63441,life,edge,820.1785714285714,0,0,0,0,,
+Brigitte_Baptiste,Q18417417,life,edge,766.6785714285714,0,0,0,0,,
+Bianca_Maria_Piccinino,Q3639386,life,edge,63.082191780821915,0,0,0,0,,
+Ramon_Margalef,Q1366988,life,edge,142.33333333333334,0,1,0,0,,
+Joseph_Grinnell,Q927582,life,edge,402.0952380952381,0,0,0,0,,
+Naomi_Feinbrun-Dothan,Q2901389,life,edge,33.55952380952381,0,0,0,0,,
+Alister_Hardy,Q1557763,life,edge,546.4047619047619,1,0,2,0,,fellow of the royal society; templeton prize
+Sergey_Ognev,Q3305928,life,edge,37.5,0,3,0,2,honoured scientist of the rsfsr; stalin prize,
+Walter_Sutton,Q964571,life,edge,754.047619047619,0,0,0,0,,
+Herbert_William_Conn,Q14946759,life,edge,64.75,0,0,0,0,,
+Charles_Davenport,Q982237,life,edge,2467.8928571428573,0,0,0,0,,
+Beth_Shapiro,Q831152,life,edge,1161.9285714285713,0,0,2,0,,fellow of the american academy of arts and sciences; macarthur fellows program
+Jerzy_Vetulani,Q908363,life,edge,350.26190476190476,0,0,0,0,,
+Anton_Chekhov,Q5685,clinical,elite,53666.666666666664,0,1,0,0,,
+Mahathir_Mohamad,Q181383,clinical,elite,72372.73809523809,0,35,0,0,,
+W._Somerset_Maugham,Q134942,clinical,elite,26466.083333333332,0,0,0,0,,
+Louis-Ferdinand_Céline,Q151820,clinical,elite,11550.52380952381,0,0,0,0,,
+José_Rizal,Q1500,clinical,elite,91775.53571428571,0,0,0,0,,
+Gerty_Cori,Q204733,clinical,elite,3405.3214285714284,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in physiology or medicine
+Emil_von_Behring,Q76425,clinical,elite,4201.440476190476,1,3,2,0,,fellow of the american academy of arts and sciences; nobel prize in physiology or medicine
+Arthur_Schnitzler,Q44331,clinical,elite,5072.726190476191,0,0,0,0,,
+Nawal_El_Saadawi,Q238514,clinical,elite,5979.428571428572,0,0,0,0,,
+Charles_Richet,Q214851,clinical,elite,1193.0595238095239,1,0,1,0,,nobel prize in physiology or medicine
+Jules_Bordet,Q211787,clinical,elite,740.0,1,0,2,0,,foreign member of the royal society; nobel prize in physiology or medicine
+John_Macleod_(physiologist),Q232024,clinical,elite,1420.702380952381,1,0,3,0,,fellow of the royal society; fellow of the royal society of edinburgh; nobel prize in physiology or medicine
+Hans_Fischer,Q76604,clinical,elite,939.6309523809524,1,0,1,0,,nobel prize in chemistry
+Fritz_Pregl,Q78482,clinical,elite,486.92857142857144,1,0,1,0,,nobel prize in chemistry
+Shinya_Yamanaka,Q80917,clinical,elite,6091.321428571428,8,1,9,0,,albert lasker award for basic medical research; balzan prize; breakthrough prize in life sciences; canada gairdner international award; imperial prize of japan academy; kyoto prize
+Julius_Wagner-Jauregg,Q78479,clinical,elite,1745.357142857143,1,0,1,0,,nobel prize in physiology or medicine
+Roger_Guillemin,Q242169,clinical,elite,834.8928571428571,4,0,5,0,,albert lasker award for basic medical research; canada gairdner international award; fellow of the american academy of arts and sciences; national medal of science; nobel prize in 
+Bernard_Katz,Q4517,clinical,elite,843.1071428571429,2,0,4,0,,copley medal; fellow of the australian academy of science; fellow of the royal society; nobel prize in physiology or medicine
+Robin_Warren,Q208670,clinical,elite,1568.2142857142858,1,1,2,0,,fellow of the australian academy of science; nobel prize in physiology or medicine
+John_Franklin_Enders,Q312961,clinical,elite,1131.2380952380952,4,1,4,0,,albert lasker award for basic medical research; fellow of the american academy of arts and sciences; foreign member of the royal society; nobel prize in physiology or medicine
+Harvey_J._Alter,Q5677307,clinical,elite,2099.6190476190477,3,0,3,0,,canada gairdner international award; lasker-debakey clinical medical research award; nobel prize in physiology or medicine
+Georges_Duhamel_(author),Q20733,clinical,elite,,0,0,0,0,,
+George_Minot,Q245000,clinical,elite,435.1190476190476,1,0,1,0,,nobel prize in physiology or medicine
+Philip_Showalter_Hench,Q235651,clinical,elite,632.4285714285714,2,0,2,0,,lasker-debakey clinical medical research award; nobel prize in physiology or medicine
+André_Frédéric_Cournand,Q271757,clinical,elite,352.3333333333333,2,0,2,0,,albert lasker award for basic medical research; nobel prize in physiology or medicine
+George_Whipple,Q273238,clinical,elite,951.4880952380952,1,0,1,0,,nobel prize in physiology or medicine
+Daniel_Nathans,Q295706,clinical,elite,812.2619047619048,2,0,2,0,,national medal of science; nobel prize in physiology or medicine
+Ferid_Murad,Q295999,clinical,elite,2758.0833333333335,2,0,2,0,,albert lasker award for basic medical research; nobel prize in physiology or medicine
+Bert_Sakmann,Q77081,clinical,elite,540.8333333333334,2,1,3,0,,canada gairdner international award; foreign member of the royal society; nobel prize in physiology or medicine
+John_Boyd_Orr,Q315143,clinical,elite,879.9166666666666,2,0,1,0,,nobel peace prize
+E._Donnall_Thomas,Q310485,clinical,elite,819.6428571428571,3,0,3,0,,canada gairdner international award; national medal of science; nobel prize in physiology or medicine
+Rolf_M._Zinkernagel,Q116064,clinical,elite,706.5952380952381,3,1,4,0,,albert lasker award for basic medical research; canada gairdner international award; foreign member of the royal society; nobel prize in physiology or medicine
+Haldan_Keffer_Hartline,Q309879,clinical,elite,349.10714285714283,2,0,2,0,,foreign member of the royal society; nobel prize in physiology or medicine
+Bengt_I._Samuelsson,Q295768,clinical,elite,422.39285714285717,3,0,4,0,,albert lasker award for basic medical research; canada gairdner international award; foreign member of the royal society; nobel prize in physiology or medicine
+Bernard_Kouchner,Q206327,clinical,elite,3039.2619047619046,0,4,0,0,,
+Hertha_Ayrton,Q17522,clinical,elite,1484.3214285714287,0,0,0,0,,
+Hans_Christian_Gram,Q310005,clinical,elite,7188.702380952381,0,1,0,0,,
+Alexander_Bogdanov,Q335142,clinical,elite,6998.452380952381,0,0,0,0,,
+Karl_Brandt,Q77094,clinical,elite,6897.119047619048,0,0,0,0,,
+Haing_S._Ngor,Q312364,clinical,elite,14545.702380952382,0,0,0,0,,
+Jonas_Basanavičius,Q363949,clinical,mid,885.2261904761905,0,0,0,0,,
+Uğur_Şahin,Q2505089,clinical,mid,24689.48,0,1,0,0,,
+Denton_Cooley,Q724164,clinical,mid,3054.2619047619046,0,3,0,0,,
+Frederick_Cook,Q350190,clinical,mid,3371.8571428571427,0,1,0,0,,
+Constantin_von_Economo,Q113667,clinical,mid,714.9047619047619,0,0,0,0,,
+John_Harvey_Kellogg,Q380036,clinical,mid,31381.654761904763,0,0,0,0,,
+Ludwig_von_Bertalanffy,Q84345,clinical,mid,3176.285714285714,0,0,0,0,,
+Karl_Gebhardt,Q58626,clinical,mid,5201.678571428572,0,0,0,0,,
+Kálmán_Kalocsay,Q12628,clinical,mid,96.67857142857143,0,0,0,0,,
+Waldemar_Hoven,Q61183,clinical,mid,1251.0,0,0,0,0,,
+Carlo_Urbani,Q525262,clinical,mid,6718.571428571428,0,0,0,0,,
+Ludwig_Stumpfegger,Q77101,clinical,mid,5260.666666666667,0,0,0,0,,
+Özlem_Türeci,Q92379963,clinical,mid,12826.44,0,1,0,0,,
+J._Slauerhoff,Q561650,clinical,mid,298.5238095238095,0,0,0,0,,
+Ryke_Geerd_Hamer,Q1514187,clinical,mid,5438.511904761905,0,0,0,0,,
+Gavriil_Ilizarov,Q370260,clinical,mid,1358.4166666666667,0,14,0,3,hero of socialist labour; honoured scientist of the rsfsr; lenin prize,
+Peter_Piot,Q493567,clinical,mid,67578.75,1,2,1,0,,canada gairdner global health award
+Eugene_Botkin,Q951539,clinical,mid,3722.9523809523807,0,6,0,0,,
+Robert_Gallo,Q469904,clinical,mid,8533.738095238095,3,0,4,0,,albert lasker award for basic medical research; canada gairdner international award; fellow of the aacr academy; lasker-debakey clinical medical research award
+Hans_Rosling,Q588259,clinical,mid,11172.035714285714,0,0,0,0,,
+William_Stewart_Halsted,Q962960,clinical,mid,7708.952380952381,0,0,0,0,,
+Ernst-Robert_Grawitz,Q60374,clinical,mid,4723.178571428572,0,0,0,0,,
+Patch_Adams,Q721885,clinical,mid,37389.19047619047,0,0,0,0,,
+Jean-Christophe_Rufin,Q713222,clinical,mid,641.1547619047619,0,1,0,0,,
+Alexander_Schmorell,Q465207,clinical,mid,2769.0119047619046,0,0,0,0,,
+Michael_Verhoeven,Q67641,clinical,mid,1903.8214285714287,0,2,0,0,,
+Hideyo_Noguchi,Q356114,clinical,mid,3371.0,1,3,2,0,,grand cross of the order of isabella the catholic; imperial prize of japan academy
+Hans_Selye,Q89394,clinical,mid,3810.285714285714,0,1,0,0,,
+Teresa_Forcades,Q371648,clinical,mid,563.5238095238095,0,0,0,0,,
+Sigmund_Rascher,Q62169,clinical,mid,4304.571428571428,0,0,0,0,,
+František_Kriegel,Q362919,clinical,edge,421.10714285714283,0,5,0,0,,
+Yurii_Voronyi,Q8885805,clinical,edge,,0,0,0,0,,
+Pim_van_Lommel,Q598131,clinical,edge,842.4880952380952,0,0,0,0,,
+Jeffrey_I._Gordon,Q6176064,clinical,edge,527.047619047619,2,0,2,0,,balzan prize; copley medal
+Kyusaku_Ogino,Q510550,clinical,edge,172.11904761904762,0,1,0,0,,
+Wanda_Półtawska,Q535621,clinical,edge,670.7738095238095,0,3,0,0,,
+Halfdan_T._Mahler,Q722224,clinical,edge,553.2619047619048,0,4,0,0,,
+Anthony_Epstein,Q329107,clinical,edge,892.1428571428571,1,1,3,0,,canada gairdner international award; fellow of the academy of medical sciences; fellow of the royal society
+Augusta_Dejerine-Klumpke,Q2870950,clinical,edge,3.7976190476190474,0,0,0,0,,
+Hiroshi_Nakajima,Q903049,clinical,edge,545.1547619047619,0,1,0,0,,
+Walter_Sutton,Q964571,clinical,edge,754.047619047619,0,0,0,0,,
+Daniel_Alcides_Carrión,Q2574651,clinical,edge,556.5952380952381,0,0,0,0,,
+Scipione_Riva-Rocci,Q944427,clinical,edge,580.3095238095239,0,0,0,0,,
+Bernard_Lown,Q723263,clinical,edge,1434.142857142857,0,1,0,0,,
+Karl_Bonhoeffer,Q106829,clinical,edge,792.6428571428571,0,0,0,0,,
+Karl_Bonhoeffer,Q106829,clinical,edge,792.6428571428571,0,0,0,0,,
+Nikolay_Anichkov,Q655048,clinical,edge,168.53571428571428,0,6,0,1,"state stalin prize, 1st degree",
+Themistocles_Zammit,Q911040,clinical,edge,433.6547619047619,0,1,0,0,,
+R._Austin_Freeman,Q2065950,clinical,edge,1194.3690476190477,0,0,0,0,,
+Bea_Uusma,Q4977696,clinical,edge,266.7261904761905,0,0,0,0,,
+Mikito_Takayasu,Q2095927,clinical,edge,118.77380952380952,0,2,0,0,,
+Tomisaku_Kawasaki,Q468380,clinical,edge,988.9285714285714,0,0,0,0,,
+Nikolai_Semashko_(medicine),Q2361443,clinical,edge,586.5714285714286,0,3,0,0,,
+Howard_Atwood_Kelly,Q1631728,clinical,edge,1742.095238095238,0,0,0,0,,
+Eugène_Olivier,Q676824,clinical,edge,23.80952380952381,0,1,0,0,,
+Henrik_Sjögren,Q949531,clinical,edge,566.4404761904761,0,0,0,0,,
+Aziz_Aliyev,Q4062274,clinical,edge,474.29761904761904,0,6,0,0,,
+Lewis_Thomas,Q3124100,clinical,edge,1140.6190476190477,1,0,1,0,,lasker-bloomberg public service award
+Endre_Czeizel,Q899922,clinical,edge,109.88095238095238,0,1,0,0,,
+Horst_Fischer,Q75098,clinical,edge,1359.154761904762,0,0,0,0,,
+Mahatma_Gandhi,Q1001,phil,elite,552416.8571428572,0,1,0,0,,
+Mao_Zedong,Q5816,phil,elite,227474.25,0,0,0,0,,
+Albert_Camus,Q34670,phil,elite,89298.42857142857,1,0,1,0,,nobel prize in literature
+Jean-Paul_Sartre,Q9364,phil,elite,69411.88095238095,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in literature
+Simone_de_Beauvoir,Q7197,phil,elite,52052.47619047619,0,1,0,1,austrian state prize for european literature,
+Bertrand_Russell,Q33760,phil,elite,80018.0,2,1,2,0,,fellow of the royal society; nobel prize in literature
+Max_Planck,Q9021,phil,elite,33672.083333333336,8,0,5,0,,copley medal; foreign member of the royal society; franklin medal; max planck medal; nobel prize in physics
+Sung_Jae-gi,Q4688112,phil,elite,490.6666666666667,0,0,0,0,,
+Ludwig_Wittgenstein,Q9391,phil,elite,51432.107142857145,0,0,0,0,,
+Narendra_Modi,Q1058,phil,elite,447664.35714285716,1,27,1,0,,ig nobel prize
+Carl_Jung,Q41532,phil,elite,128101.64285714286,0,0,0,0,,
+Martin_Heidegger,Q48301,phil,elite,45060.880952380954,0,0,0,0,,
+B._R._Ambedkar,Q231690,phil,elite,283746.8214285714,0,0,0,0,,
+Swami_Vivekananda,Q47478,phil,elite,160931.57142857142,0,0,0,0,,
+Henri_Bergson,Q42156,phil,elite,13227.083333333334,1,0,2,0,,fellow of the american academy of arts and sciences; nobel prize in literature
+Maurice_Maeterlinck,Q49747,phil,elite,4059.3214285714284,1,1,1,0,,nobel prize in literature
+Henri_Poincaré,Q81082,phil,elite,14850.17857142857,0,1,1,0,,foreign member of the royal society
+Karl_Popper,Q81244,phil,elite,33849.23809523809,1,1,3,0,,fellow of the british academy; honorary fellow of the royal society te apārangi; kyoto prize in arts and philosophy
+Shimon_Peres,Q57410,phil,elite,35789.40476190476,1,6,1,0,,nobel peace prize
+Michel_Foucault,Q44272,phil,elite,82566.51190476191,0,0,0,0,,
+Hannah_Arendt,Q60025,phil,elite,54138.857142857145,0,0,2,0,,fellow of the american academy of arts and sciences; guggenheim fellowship
+Emma_Goldman,Q79969,phil,elite,33091.392857142855,0,0,0,0,,
+Antonio_Gramsci,Q83003,phil,elite,36655.05952380953,0,0,0,0,,
+Albert_Schweitzer,Q49325,phil,elite,22680.988095238095,1,1,1,0,,nobel peace prize
+Larry_Sanger,Q185,phil,elite,16923.97619047619,0,0,0,0,,
+Kurt_Gödel,Q41390,phil,elite,31382.0,3,0,2,0,,foreign member of the royal society; national medal of science
+Friedrich_Hayek,Q1325,phil,elite,33981.15476190476,4,2,3,0,,fellow of the british academy; guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+John_Dewey,Q131805,phil,elite,36102.15476190476,0,0,0,0,,
+Muhammad_Iqbal,Q484141,phil,elite,55317.04761904762,0,0,0,0,,
+Erich_Fromm,Q57085,phil,elite,17313.761904761905,0,0,0,0,,
+Chinua_Achebe,Q155845,phil,elite,30865.535714285714,0,1,2,0,,fellow of the american academy of arts and sciences; fellow of the royal society of literature
+Jean_Piaget,Q123190,phil,elite,36135.01190476191,2,0,1,0,,balzan prize
+Jiddu_Krishnamurti,Q179266,phil,elite,52900.45238095238,0,0,0,0,,
+Jürgen_Habermas,Q76357,phil,elite,21241.0,3,1,5,1,state prize of north rhine-westphalia,fellow of the american academy of arts and sciences; fellow of the british academy; holberg international memorial prize; kluge prize; kyoto prize in arts and philosophy
+Theodor_W._Adorno,Q152388,phil,elite,19133.428571428572,0,0,0,0,,
+Stanisław_Lem,Q6530,phil,elite,15428.714285714286,0,4,0,1,austrian state prize for european literature,
+Jacques_Derrida,Q130631,phil,elite,33861.96428571428,0,0,0,0,,
+Edmund_Husserl,Q58586,phil,elite,15884.27380952381,0,0,0,0,,
+Sri_Aurobindo,Q192207,phil,elite,35226.55952380953,0,0,0,0,,
+Jane_Addams,Q180989,phil,elite,18761.869047619046,1,0,1,0,,nobel peace prize
+Rudolf_Steiner,Q78484,phil,mid,32001.404761904763,0,0,0,0,,
+Paul_Valéry,Q200639,phil,mid,4869.8452380952385,0,1,0,0,,
+Carlos_Castaneda,Q158878,phil,mid,21035.89285714286,0,0,0,0,,
+Vladimir_Vernadsky,Q316371,phil,mid,2944.7619047619046,0,7,0,2,"state stalin prize, 1st degree; ussr state prize",
+Mikhail_Bakhtin,Q185375,phil,mid,9215.214285714286,0,0,0,0,,
+Georgi_Plekhanov,Q182905,phil,mid,3869.785714285714,0,0,0,0,,
+Tomáš_Masaryk,Q78492,phil,mid,3801.9285714285716,0,15,0,0,,
+Nicholas_Roerich,Q208993,phil,mid,8798.404761904761,0,5,0,0,,
+Edith_Stein,Q76749,phil,mid,13810.190476190477,0,0,0,0,,
+Giuseppe_Peano,Q191029,phil,mid,2806.6428571428573,0,4,0,0,,
+Emil_Cioran,Q193405,phil,mid,14503.464285714286,0,0,0,0,,
+Herbert_Marcuse,Q60030,phil,mid,18505.571428571428,0,0,0,0,,
+Georges_Bataille,Q207359,phil,mid,14486.416666666666,0,0,0,0,,
+Jean_Jaurès,Q12688,phil,mid,5721.047619047619,0,0,0,0,,
+Rudolf_Carnap,Q76519,phil,mid,4437.952380952381,0,0,1,0,,guggenheim fellowship
+Karl_Kautsky,Q76586,phil,mid,6520.702380952381,0,0,0,0,,
+Benedetto_Croce,Q192348,phil,mid,4468.8452380952385,0,3,0,0,,
+Gilles_Deleuze,Q184226,phil,mid,24834.464285714286,0,0,0,0,,
+Susan_Sontag,Q152824,phil,mid,34714.73809523809,0,0,2,0,,guggenheim fellowship; macarthur fellows program
+Miguel_de_Unamuno,Q185085,phil,mid,8441.47619047619,0,0,0,0,,
+Ngũgĩ_wa_Thiong'o,Q302910,phil,mid,9851.047619047618,0,0,0,0,,
+Jean_Baudrillard,Q182847,phil,mid,21271.35714285714,0,0,0,0,,
+György_Lukács,Q151523,phil,mid,8813.380952380952,0,1,0,0,,
+Max_Horkheimer,Q76826,phil,mid,6406.119047619048,0,0,0,0,,
+A._C._Bhaktivedanta_Swami_Prabhupada,Q234898,phil,mid,29519.714285714286,0,0,0,0,,
+Walter_Benjamin,Q61078,phil,mid,23779.380952380954,0,0,0,0,,
+Isaiah_Berlin,Q205162,phil,mid,11936.488095238095,0,2,2,0,,fellow of the american academy of arts and sciences; fellow of the british academy
+Hermann_Weyl,Q71029,phil,mid,4913.928571428572,0,0,1,0,,foreign member of the royal society
+Ernst_Jünger,Q76727,phil,mid,17141.47619047619,0,3,0,0,,
+Norbert_Wiener,Q178577,phil,mid,10565.666666666666,2,0,2,0,,guggenheim fellowship; national medal of science
+Kang_Youwei,Q360135,phil,edge,3167.9880952380954,0,0,0,0,,
+Nick_Bostrom,Q460475,phil,edge,13090.17857142857,0,0,0,0,,
+Peter_Sloterdijk,Q44845,phil,edge,4831.059523809524,0,0,0,0,,
+Lucien_Lévy-Bruhl,Q324932,phil,edge,815.9880952380952,0,0,0,0,,
+Saul_Kripke,Q298521,phil,edge,7993.702380952381,1,0,2,0,,guggenheim fellowship; rolf schock prize in logic and philosophy
+Yan_Fu,Q559957,phil,edge,928.2619047619048,0,0,0,0,,
+Charles_Taze_Russell,Q313456,phil,edge,18099.809523809523,0,0,0,0,,
+Alan_Watts,Q354867,phil,edge,81932.89285714286,0,0,0,0,,
+Silvia_Federici,Q597248,phil,edge,4415.261904761905,0,0,0,0,,
+Ivan_Ilyin,Q1282198,phil,edge,6996.202380952381,0,0,0,0,,
+Robert_M._Pirsig,Q366575,phil,edge,7767.892857142857,0,0,1,0,,guggenheim fellowship
+Abu_al-A'la_Mawdudi,Q369907,phil,edge,,0,0,0,0,,
+Olaf_Stapledon,Q337373,phil,edge,3857.3690476190477,0,0,0,0,,
+Charles_Taylor_(philosopher),Q311757,phil,edge,10027.940476190477,4,2,7,0,,berggruen prize; fellow of the american academy of arts and sciences; fellow of the british academy; fellow of the royal society of canada; kluge prize; kyoto prize in arts and phi
+Jacques_Rancière,Q467470,phil,edge,4100.785714285715,0,0,0,0,,
+Hu_Shih,Q47667,phil,edge,4086.4761904761904,0,0,0,0,,
+Dmitry_Merezhkovsky,Q326459,phil,edge,1224.5119047619048,0,0,0,0,,
+Norbert_Elias,Q75812,phil,edge,2763.9523809523807,0,3,0,0,,
+Lev_Shestov,Q314189,phil,edge,2865.5476190476193,0,0,0,0,,
+Alvin_Plantinga,Q355201,phil,edge,6724.333333333333,1,0,3,0,,fellow of the american academy of arts and sciences; guggenheim fellowship; templeton prize
+Aldo_Leopold,Q971382,phil,edge,8029.107142857143,0,0,0,0,,
+Silvia_Federici,Q597248,phil,edge,4415.261904761905,0,0,0,0,,
+Jean-Marie_Guyau,Q707490,phil,edge,365.6190476190476,0,0,0,0,,
+Meher_Baba,Q312701,phil,edge,17041.77380952381,0,0,0,0,,
+Agnes_Arber,Q394451,phil,edge,410.92857142857144,0,0,1,0,,fellow of the royal society
+G._E._M._Anscombe,Q229646,phil,edge,5133.571428571428,0,0,2,0,,fellow of the american academy of arts and sciences; fellow of the british academy
+Alasdair_MacIntyre,Q310178,phil,edge,8139.464285714285,0,0,1,0,,guggenheim fellowship
+Gerhard_Ludwig_Müller,Q45158,phil,edge,2944.9285714285716,0,1,0,0,,
+Gianni_Vattimo,Q159648,phil,edge,1719.1785714285713,0,0,0,0,,
+William_Stern_(psychologist),Q57347,phil,edge,1793.7142857142858,0,0,0,0,,
+Kofi_Annan,Q1254,soc,elite,53056.642857142855,2,20,4,0,,fellow of the american academy of arts and sciences; fellow of the ghana academy of arts and sciences; grand cross of the order of isabella the catholic; nobel peace prize
+Max_Weber,Q9387,soc,elite,50208.28571428572,0,0,0,0,,
+B._R._Ambedkar,Q231690,soc,elite,283746.8214285714,0,0,0,0,,
+Milton_Friedman,Q47426,soc,elite,61360.392857142855,2,1,2,0,,national medal of science; prize in economic sciences in memory of alfred nobel
+Antonio_Gramsci,Q83003,soc,elite,36655.05952380953,0,0,0,0,,
+Friedrich_Hayek,Q1325,soc,elite,33981.15476190476,4,2,3,0,,fellow of the british academy; guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+Dani_Rodrik,Q559838,soc,elite,2242.714285714286,0,0,0,0,,
+John_Forbes_Nash_Jr.,Q128736,soc,elite,114104.52380952382,4,0,2,0,,abel prize; prize in economic sciences in memory of alfred nobel
+Sergey_Brin,Q92764,soc,elite,120936.52380952382,1,0,1,0,,national medal of science
+Elinor_Ostrom,Q153761,soc,elite,9347.845238095239,4,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Elinor_Ostrom,Q153761,soc,elite,9347.845238095239,4,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Sebastián_Piñera,Q306,soc,elite,19344.988095238095,1,5,1,0,,collar of the order of isabella the catholic
+Horst_Köhler,Q2542,soc,elite,5166.035714285715,0,19,0,0,,
+Mario_Draghi,Q294460,soc,elite,32413.654761904763,0,4,0,0,,
+Javier_Milei,Q52395487,soc,elite,66645.93975903615,0,1,0,0,,
+Dalia_Grybauskaitė,Q57379,soc,elite,5871.714285714285,0,13,0,0,,
+Joseph_Stiglitz,Q18430,soc,elite,18273.011904761905,1,0,3,0,,foreign member of the royal society; guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+Emily_Greene_Balch,Q215139,soc,elite,960.6666666666666,1,0,1,0,,nobel peace prize
+Peter_Drucker,Q84238,soc,elite,23396.166666666668,0,1,0,0,,
+Daniel_Kahneman,Q233950,soc,elite,32499.535714285714,1,1,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Francis_Fukuyama,Q186123,soc,elite,24965.35714285714,0,0,0,0,,
+Gunnar_Myrdal,Q152452,soc,elite,4542.0952380952385,2,0,2,0,,anisfield-wolf book awards; prize in economic sciences in memory of alfred nobel
+Ludwig_von_Mises,Q84233,soc,elite,18578.714285714286,0,0,0,0,,
+John_Kenneth_Galbraith,Q186042,soc,elite,12035.345238095239,0,2,1,0,,guggenheim fellowship
+Joseph_Schumpeter,Q78477,soc,elite,16243.964285714286,0,0,0,0,,
+Kenneth_Arrow,Q192592,soc,elite,5720.238095238095,2,0,5,0,,fellow of the american academy of arts and sciences; foreign member of the royal society; guggenheim fellowship; national medal of science; prize in economic sciences in memory of 
+Jan_Tinbergen,Q183181,soc,elite,2118.285714285714,1,0,1,0,,prize in economic sciences in memory of alfred nobel
+Karl_Kautsky,Q76586,soc,elite,6520.702380952381,0,0,0,0,,
+Leonid_Kantorovich,Q107441,soc,elite,2613.940476190476,2,6,1,2,"lenin prize; stalin prize, 2nd degree",prize in economic sciences in memory of alfred nobel
+Mateusz_Morawiecki,Q11771436,soc,elite,16322.988095238095,0,2,0,0,,
+Gary_Becker,Q191020,soc,elite,6217.357142857143,2,1,3,0,,fellow of the american academy of arts and sciences; national medal of science; prize in economic sciences in memory of alfred nobel
+Wassily_Leontief,Q44061,soc,elite,3158.5833333333335,1,0,2,0,,guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+Ngozi_Okonjo-Iweala,Q289350,soc,elite,17721.714285714286,0,2,0,0,,
+Alan_Greenspan,Q193635,soc,elite,41086.642857142855,0,2,0,0,,
+Jean_Tirole,Q173994,soc,elite,2362.2619047619046,1,1,4,0,,fellow of the american academy of arts and sciences; fellow of the royal society of edinburgh; guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+Leonid_Hurwicz,Q157262,soc,elite,1740.3214285714287,8,0,4,0,,fellow of the american academy of arts and sciences; guggenheim fellowship; national medal of science; prize in economic sciences in memory of alfred nobel
+Leonid_Hurwicz,Q157262,soc,elite,1740.3214285714287,8,0,4,0,,fellow of the american academy of arts and sciences; guggenheim fellowship; national medal of science; prize in economic sciences in memory of alfred nobel
+Robert_Solow,Q157268,soc,elite,7126.523809523809,2,1,3,0,,fellow of the american academy of arts and sciences; national medal of science; prize in economic sciences in memory of alfred nobel
+Josep_Borrell,Q312901,soc,elite,11531.02380952381,2,9,1,0,,grand cross of the order of isabella the catholic
+Abolhassan_Banisadr,Q273866,soc,elite,7673.380952380952,0,0,0,0,,
+James_Tobin,Q211776,soc,mid,2943.6785714285716,4,1,1,0,,prize in economic sciences in memory of alfred nobel
+Alvin_E._Roth,Q28542,soc,mid,2302.2261904761904,1,0,3,0,,fellow of the american academy of arts and sciences; guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+Thomas_J._Sargent,Q107964,soc,mid,1614.202380952381,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Thomas_Piketty,Q984448,soc,mid,15310.07142857143,0,0,1,0,,british academy medal
+Merton_Miller,Q157255,soc,mid,1371.3095238095239,1,0,1,0,,prize in economic sciences in memory of alfred nobel
+William_Nordhaus,Q562481,soc,mid,4861.690476190476,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+John_Hicks,Q184862,soc,mid,2945.809523809524,1,0,1,0,,prize in economic sciences in memory of alfred nobel
+Susan_Wojcicki,Q55183,soc,mid,299486.90476190473,0,0,0,0,,
+Thomas_Schelling,Q206460,soc,mid,4174.559523809524,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Richard_Stone,Q219733,soc,mid,853.4047619047619,1,1,2,0,,fellow of the british academy; prize in economic sciences in memory of alfred nobel
+John_Harsanyi,Q272510,soc,mid,2346.25,1,0,1,0,,prize in economic sciences in memory of alfred nobel
+Robert_J._Shiller,Q338151,soc,mid,7266.369047619048,1,0,3,0,,fellow of the american academy of arts and sciences; guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+James_Tobin,Q211776,soc,mid,2943.6785714285716,4,1,1,0,,prize in economic sciences in memory of alfred nobel
+Richard_Thaler,Q371212,soc,mid,12100.25,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Nikola_Gruevski,Q57766,soc,mid,2799.6190476190477,0,0,0,0,,
+Christopher_A._Sims,Q109737,soc,mid,1088.7380952380952,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+George_Shultz,Q313411,soc,mid,35923.69047619047,1,3,1,0,,rumford prize
+P._V._Narasimha_Rao,Q275146,soc,mid,68352.52380952382,0,0,0,0,,
+Lloyd_Shapley,Q244739,soc,mid,2136.2619047619046,2,0,1,0,,prize in economic sciences in memory of alfred nobel
+Daron_Acemoglu,Q718581,soc,mid,11235.857142857143,1,1,3,0,,corresponding fellow of the british academy; fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Lucas_Papademos,Q164281,soc,mid,1370.4404761904761,0,0,0,0,,
+Myron_Scholes,Q295647,soc,mid,4303.583333333333,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Angus_Deaton,Q204078,soc,mid,4141.380952380952,1,0,2,0,,fellow of the british academy; prize in economic sciences in memory of alfred nobel
+Franco_Modigliani,Q205850,soc,mid,3014.8809523809523,1,0,1,0,,prize in economic sciences in memory of alfred nobel
+Bengt_Holmström,Q354897,soc,mid,1088.297619047619,1,1,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+Gérard_Debreu,Q210960,soc,mid,1034.0833333333333,1,1,2,0,,guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+Werner_Sombart,Q58031,soc,mid,2765.1071428571427,0,0,0,0,,
+Harry_Markowitz,Q272508,soc,mid,5564.119047619048,1,0,2,0,,fellow of the american academy of arts and sciences; prize in economic sciences in memory of alfred nobel
+William_Vickrey,Q295673,soc,mid,1162.7380952380952,1,0,2,0,,guggenheim fellowship; prize in economic sciences in memory of alfred nobel
+Reinhard_Selten,Q12830,soc,mid,1200.8095238095239,1,3,1,1,state prize of north rhine-westphalia,prize in economic sciences in memory of alfred nobel
+Wilhelm_Röpke,Q62444,soc,edge,1168.1190476190477,0,1,0,0,,
+Philip_H._Dybvig,Q24565948,soc,edge,2129.6071428571427,1,0,1,0,,prize in economic sciences in memory of alfred nobel
+John_C._Bogle,Q504824,soc,edge,26052.70238095238,0,0,0,0,,
+Alvin_Hansen,Q449105,soc,edge,706.1904761904761,0,0,1,0,,guggenheim fellowship
+Borisav_Jović,Q893817,soc,edge,1920.4761904761904,0,1,0,0,,
+Ha-Joon_Chang,Q32729,soc,edge,5260.059523809524,0,0,0,0,,
+Oskar_Morgenstern,Q94028,soc,edge,2052.6071428571427,0,0,0,0,,
+Bernard_Maris,Q2898292,soc,edge,675.4642857142857,0,0,0,0,,
+Arthur_Melvin_Okun,Q279721,soc,edge,803.0833333333334,0,0,0,0,,
+Tony_Atkinson,Q564905,soc,edge,967.2619047619048,0,1,2,0,,fellow of the american academy of arts and sciences; fellow of the british academy
+Leszek_Balcerowicz,Q55932,soc,edge,1203.0833333333333,0,3,0,0,,
+Edward_Chamberlin,Q1292495,soc,edge,882.7857142857143,0,0,1,0,,guggenheim fellowship
+Lionel_Robbins,Q335199,soc,edge,3863.0,0,1,1,0,,fellow of the british academy
+Gustav_Cassel,Q1555719,soc,edge,424.6666666666667,0,0,0,0,,
+János_Kornai,Q179735,soc,edge,911.0833333333334,0,3,1,0,,fellow of the american academy of arts and sciences
+Silvio_Gesell,Q22755,soc,edge,1586.7857142857142,0,0,0,0,,
+Robert_E._Hall,Q2156948,soc,edge,514.5357142857143,1,0,1,0,,prize in economic sciences in memory of alfred nobel
+Kate_Raworth,Q37424557,soc,edge,3622.625,0,0,0,0,,
+Corrado_Gini,Q379771,soc,edge,1959.3333333333333,0,0,0,0,,
+Larry_Summers,Q317953,soc,edge,1887.547619047619,0,0,1,0,,fellow of the american academy of arts and sciences
+Francesco_Saverio_Nitti,Q367132,soc,edge,872.2619047619048,0,1,0,0,,
+Kenneth_E._Boulding,Q505520,soc,edge,1758.797619047619,0,0,0,0,,
+Nicholas_Kaldor,Q335153,soc,edge,1799.6785714285713,0,0,0,0,,
+Péter_Márki-Zay,Q50143644,soc,edge,4022.126984126984,0,0,0,0,,
+Oskar_R._Lange,Q455664,soc,edge,1255.845238095238,0,2,0,0,,
+Anna_Schwartz,Q446574,soc,edge,1421.5357142857142,0,0,1,0,,fellow of the american academy of arts and sciences
+Jim_Rogers,Q552215,soc,edge,9279.690476190477,0,0,0,0,,
+"Sidney_Webb,_1st_Baron_Passfield",Q332442,soc,edge,1455.1309523809523,0,1,0,0,,
+Knut_Wicksell,Q365858,soc,edge,1274.4285714285713,0,0,0,0,,
+William_Baumol,Q520631,soc,edge,1184.202380952381,0,0,2,0,,fellow of the american academy of arts and sciences; guggenheim fellowship
+Alan_Turing,Q7251,cs,elite,266995.1785714286,0,1,1,0,,fellow of the royal society
+Tim_Berners-Lee,Q80,cs,elite,83661.67857142857,1,3,5,0,,fellow of the royal academy of engineering; fellow of the royal society; fellow of the royal society of arts; macarthur fellows program; turing award
+Donald_Knuth,Q17457,cs,elite,21112.035714285714,5,0,7,0,,foreign member of the royal society; franklin medal; guggenheim fellowship; kyoto prize in advanced technology; national medal of science; turing award; turing talk
+Dennis_Ritchie,Q45575,cs,elite,30293.154761904763,1,0,1,0,,turing award
+Grace_Hopper,Q11641,cs,elite,37740.59523809524,0,1,1,0,,fellow of the american academy of arts and sciences
+Konrad_Zuse,Q60093,cs,elite,9252.714285714286,0,1,0,0,,
+Bjarne_Stroustrup,Q92620,cs,elite,15760.630952380952,0,0,0,0,,
+Marvin_Minsky,Q204815,cs,elite,16901.190476190477,2,0,2,0,,benjamin franklin medal; turing award
+Margaret_Hamilton_(software_engineer),Q11628,cs,elite,25496.02985074627,0,1,0,0,,
+Ken_Thompson,Q1107006,cs,elite,20017.04761904762,1,0,1,0,,turing award
+Demis_Hassabis,Q3022141,cs,elite,19751.22619047619,4,1,7,0,,albert lasker award for basic medical research; breakthrough prize in life sciences; canada gairdner international award; fellow of the royal academy of engineering; fellow of the 
+Herman_Hollerith,Q192145,cs,elite,6263.035714285715,0,0,0,0,,
+Vint_Cerf,Q92743,cs,elite,18001.29761904762,2,2,3,0,,benjamin franklin medal; foreign member of the royal society; turing award
+John_Backus,Q92746,cs,elite,3480.9166666666665,2,0,3,0,,fellow of the american academy of arts and sciences; national medal of science; turing award
+Barbara_Liskov,Q16080922,cs,elite,4551.4047619047615,1,0,1,0,,turing award
+Alan_Kay,Q92742,cs,elite,7947.964285714285,2,0,2,0,,kyoto prize in advanced technology; turing award
+Robert_Metcalfe,Q92766,cs,elite,7515.928571428572,1,0,1,0,,turing award
+Edgar_F._Codd,Q92596,cs,elite,5558.785714285715,1,0,1,0,,turing award
+Tony_Hoare,Q92602,cs,elite,8029.702380952381,2,0,4,0,,fellow of the royal academy of engineering; fellow of the royal society; kyoto prize in advanced technology; turing award
+Frances_Allen,Q9602,cs,elite,851.3928571428571,1,0,2,0,,fellow of the american academy of arts and sciences; turing award
+Alan_Perlis,Q62861,cs,elite,1595.0238095238096,1,0,1,0,,turing award
+Howard_H._Aiken,Q299723,cs,elite,2056.4880952380954,0,0,1,0,,fellow of the american academy of arts and sciences
+Shafi_Goldwasser,Q11609,cs,elite,2945.809523809524,2,0,2,0,,benjamin franklin medal; turing award
+Maurice_Wilkes,Q62857,cs,elite,1362.8333333333333,4,0,4,0,,fellow of the royal academy of engineering; fellow of the royal society; kyoto prize in advanced technology; turing award
+Fred_Brooks,Q92609,cs,elite,3535.8333333333335,2,0,3,0,,guggenheim fellowship; turing award; turing talk
+Leslie_Lamport,Q92613,cs,elite,7649.511904761905,1,0,1,0,,turing award
+Peter_Naur,Q92618,cs,elite,977.3571428571429,1,0,1,0,,turing award
+Stephen_Wolfram,Q310798,cs,elite,14907.047619047618,0,0,2,0,,fellow of the american academy of arts and sciences; macarthur fellows program
+Yann_LeCun,Q3571662,cs,elite,14963.357142857143,4,0,1,0,,turing award
+Yann_LeCun,Q3571662,cs,elite,14963.357142857143,4,0,1,0,,turing award
+Jaron_Lanier,Q92862,cs,elite,20032.309523809523,0,0,0,0,,
+Robert_Kahn_(computer_scientist),Q62843,cs,elite,2330.375,2,1,2,0,,benjamin franklin medal; turing award
+Andy_Weir,Q18590295,cs,elite,23287.714285714286,0,0,0,0,,
+Fei-Fei_Li,Q18686107,cs,elite,10288.72619047619,0,0,0,0,,
+Ole-Johan_Dahl,Q92745,cs,elite,808.7738095238095,1,1,1,0,,turing award
+Vernor_Vinge,Q312405,cs,elite,6177.047619047619,0,0,0,0,,
+Ron_Rivest,Q578036,cs,elite,4321.714285714285,1,0,1,0,,turing award
+Stephen_Cook,Q62870,cs,elite,2369.8928571428573,2,2,4,0,,crm-fields-pims prize; fellow of the royal society; fellow of the royal society of canada; turing award
+Nicholas_Negroponte,Q92601,cs,elite,3441.440476190476,0,0,0,0,,
+Gary_Kildall,Q92627,cs,elite,7161.190476190476,0,0,0,0,,
+John_L._Hennessy,Q92854,cs,mid,9434.47619047619,1,0,2,0,,fellow of the american academy of arts and sciences; turing award
+Rudy_Rucker,Q92849,cs,mid,1876.142857142857,0,0,0,0,,
+Paul_Graham_(programmer),Q92650,cs,mid,14011.397590361446,0,0,0,0,,
+Jacques_Vallée,Q92635,cs,mid,8120.809523809524,0,0,0,0,,
+Michael_O._Rabin,Q357965,cs,mid,1333.607142857143,2,0,2,0,,foreign member of the royal society; turing award
+Daniel_J._Bernstein,Q92865,cs,mid,4091.9523809523807,0,0,0,0,,
+Edward_Feigenbaum,Q92823,cs,mid,1081.0119047619048,1,0,1,0,,turing award
+Amir_Pnueli,Q92649,cs,mid,589.6309523809524,1,0,1,0,,turing award
+Joseph_Weizenbaum,Q75778,cs,mid,2447.6309523809523,0,1,0,0,,
+Manuel_Blum,Q92626,cs,mid,2773.809523809524,1,0,1,0,,turing award
+Paul_Otlet,Q1868,cs,mid,944.4285714285714,0,0,0,0,,
+Robert_Taylor_(computer_scientist),Q93038,cs,mid,1924.9285714285713,0,0,0,0,,
+Robin_Milner,Q92643,cs,mid,989.1071428571429,1,0,2,0,,fellow of the royal society of edinburgh; turing award
+John_Mauchly,Q522162,cs,mid,2076.714285714286,0,0,0,0,,
+John_Tukey,Q382207,cs,mid,4600.047619047619,1,0,3,0,,foreign member of the royal society; guggenheim fellowship; national medal of science
+Robert_W._Floyd,Q92641,cs,mid,1476.857142857143,1,0,2,0,,guggenheim fellowship; turing award
+John_Henry_Holland,Q92646,cs,mid,1187.5357142857142,0,0,1,0,,macarthur fellows program
+Charles_Geschke,Q2959209,cs,mid,3817.4166666666665,0,0,0,0,,
+Kathleen_Antonelli,Q17520,cs,mid,2156.845238095238,0,0,0,0,,
+Juris_Hartmanis,Q92628,cs,mid,677.3809523809524,1,0,3,0,,fellow of the american academy of arts and sciences; grand medal of the latvian academy of sciences; turing award
+Edmund_M._Clarke,Q92819,cs,mid,784.047619047619,2,0,3,0,,benjamin franklin medal; fellow of the american academy of arts and sciences; turing award
+Jim_Gray_(computer_scientist),Q92606,cs,mid,3203.4285714285716,1,0,1,0,,turing award
+Alfred_Aho,Q62898,cs,mid,2285.904761904762,1,0,3,0,,fellow of the american academy of arts and sciences; fellow of the royal society of canada; turing award
+Lynn_Conway,Q11490,cs,mid,9225.797619047618,0,0,0,0,,
+Scott_Fahlman,Q92769,cs,mid,1348.0595238095239,0,0,0,0,,
+Karen_Spärck_Jones,Q14254,cs,mid,928.1428571428571,0,0,1,0,,fellow of the british academy
+Jakob_Nielsen_(usability_consultant),Q82556,cs,mid,1955.4642857142858,0,0,0,0,,
+J._C._R._Licklider,Q92778,cs,mid,3693.059523809524,0,0,0,0,,
+Andrew_Yao,Q62888,cs,mid,2082.8214285714284,2,0,3,0,,guggenheim fellowship; kyoto prize in advanced technology; turing award
+Jeffrey_Ullman,Q92794,cs,mid,2172.25,1,0,3,0,,fellow of the american academy of arts and sciences; guggenheim fellowship; turing award
+David_S._Johnson,Q92801,cs,edge,222.0595238095238,0,0,0,0,,
+Edward_F._Moore,Q92882,cs,edge,536.9166666666666,0,0,0,0,,
+Elizabeth_J._Feinler,Q7534,cs,edge,925.452380952381,0,0,0,0,,
+Tom_DeMarco,Q93115,cs,edge,879.4404761904761,0,0,0,0,,
+Dorit_Aharonov,Q9594,cs,edge,415.6904761904762,0,0,0,0,,
+Dina_Katabi,Q15995234,cs,edge,1222.4404761904761,0,0,2,0,,fellow of the american academy of arts and sciences; macarthur fellows program
+Cal_Newport,Q16733303,cs,edge,7446.416666666667,0,0,0,0,,
+Robert_Fano,Q93052,cs,edge,522.452380952381,0,0,2,0,,fellow of the american academy of arts and sciences; member of the national academy of engineering
+Carl_Adam_Petri,Q61743,cs,edge,419.01190476190476,0,2,0,0,,
+Maria_Klawe,Q11754,cs,edge,740.2619047619048,0,0,0,0,,
+Ben_Shneiderman,Q62904,cs,edge,1100.4880952380952,0,0,1,0,,chi academy
+Richard_S._Sutton,Q7328833,cs,edge,2127.1309523809523,1,0,2,0,,fellow of the royal society; turing award
+Per_Brinch_Hansen,Q92933,cs,edge,586.1547619047619,0,0,0,0,,
+Norman_Abramson,Q92977,cs,edge,545.4404761904761,0,0,0,0,,
+Terry_Winograd,Q92826,cs,edge,3180.5,0,0,0,0,,
+Herman_Goldstine,Q93005,cs,edge,817.9761904761905,1,0,2,0,,fellow of the american academy of arts and sciences; national medal of science
+Louis_Pouzin,Q3083180,cs,edge,775.0833333333334,0,0,0,0,,
+Larry_Roberts_(computer_scientist),Q92935,cs,edge,61.574074074074076,0,0,0,0,,
+Jonathan_Bowen,Q93043,cs,edge,242.89285714285714,0,0,1,0,,fellow of the royal society of arts
+Michael_Dertouzos,Q92994,cs,edge,7956.714285714285,0,0,0,0,,
+Daniel_Lewin,Q92858,cs,edge,7515.988095238095,0,0,0,0,,
+Paul_Cockshott,Q4227535,cs,edge,1663.0238095238096,0,0,0,0,,
+Fabrice_Bellard,Q93013,cs,edge,4362.333333333333,0,0,0,0,,
+Margaret_Boden,Q6759197,cs,edge,879.6904761904761,0,1,1,0,,fellow of the british academy
+Ken_Jennings,Q186,cs,edge,100925.23809523809,0,0,0,0,,
+Wendy_Hall,Q11626,cs,edge,763.1190476190476,0,2,2,0,,fellow of the royal academy of engineering; fellow of the royal society
+Ethan_Zuckerman,Q4451591,cs,edge,2380.2976190476193,0,0,0,0,,
+Charles_E._Leiserson,Q93028,cs,edge,982.9166666666666,0,1,0,0,,
+Jean_Ichbiah,Q92853,cs,edge,536.0238095238095,0,0,0,0,,
+Yasumasa_Kanada,Q722634,cs,edge,301.92857142857144,0,1,0,0,,

@@ -1,0 +1,47 @@
+<h2 class="chapter">附录 F　残差登记</h2>
+
+<p class="lead">本附录照《编码手册》§8 的格式登记残差，每条四项：<b>偏差方向、偏差量级、已采取的减法、复现条件。</b>登记是 append-only 的：旧行不改，新行另起。<b>估不出来的量级写「未估」，不写一个看起来专业的区间。</b></p>
+
+<h3 id="secF-1">F.1　已登记的三条（《编码手册》§8）</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 F.1　三条残差：方向、量级、减法、复现条件</b></caption>
+<thead><tr><th class="l">登记号</th><th class="l">残差</th><th class="l">偏差方向</th><th class="l">量级</th><th class="l">已采取的减法</th><th class="l">复现条件</th></tr></thead><tbody>
+<tr><td class="l">R-1</td><td class="l">无名者偏差：样本只含留下记录者</td><td class="l"><b>高估</b>「守墓」与「慎独」</td><td class="l">未估</td><td class="l">不写「大多数」；每句限定在档案内</td><td class="l">能取到未留记录者的档案（如未被署名的实验员）</td></tr>
+<tr><td class="l">R-2</td><td class="l">非期刊贡献者被指标排除（20/108，含佩雷尔曼、托瓦兹、纳尔逊、富勒、迪杰斯特拉、辛顿等）</td><td class="l"><b>低估</b>这批人的 <code>A_in</code></td><td class="l">可估：被排除组浏览中位 15,208 高于可用组 11,393</td><td class="l">换 <code>hon</code> 尺；残差降至 1/108</td><td class="l">换一把同样可自动取的同行荣誉尺</td></tr>
+<tr><td class="l">R-3</td><td class="l">撤稿库≠不端库（74,601 条不分栏）</td><td class="l"><b>高估</b>不端</td><td class="l">不分栏误差 47% 以上</td><td class="l">三分法分栏：31.3%／15.8%／31.4%（另 21.5% 两栏重叠）</td><td class="l">若有一份只含查实不端的独立库可对账</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§8 三条（<b>B</b>，手册原文）；R-2 的两个中位以 <code>data/dataset_n108_v2.csv</code> 复核；R-3 的四分计数取 <code>data/rw_summary.json</code>（<b>A</b>）。<b>登记行为只追加；改动记在附录 C。</b></div>
+
+<h3 id="secF-2">F.2　未入登记、只列格子的四处空栏</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 F.2　四处空栏：空在哪一格、为什么空、什么能填上</b></caption>
+<thead><tr><th class="l">格</th><th class="l">空在哪儿</th><th class="l">性质</th><th class="l">什么能填上</th></tr></thead><tbody>
+<tr><td class="l">G-1</td><td class="l"><code>cap</code>=2 零行（60/60 全为 0）</td><td class="l"><b>不该量</b>：此格不归这把尺子</td><td class="l">一套能判「领会」的新尺，或一份 bvFTD 类个案的一手材料</td></tr>
+<tr><td class="l">G-2</td><td class="l">边界 1（不可证伪）、边界 2（根基击穿仍死守）无栏</td><td class="l"><b>缺栏</b>：判据要读文本，没有变成栏</td><td class="l">加一栏「文本里那条被否的结果出不出现」</td></tr>
+<tr><td class="l">G-3</td><td class="l">第 23 章 23.9 的「复核时点」无栏</td><td class="l"><b>缺栏</b>：本仓没有记「他什么时候复核」</td><td class="l">一份带时间戳的修改记录（旧行＋日期）</td></tr>
+<tr><td class="l">G-4</td><td class="l">双编码分歧率无栏（60 行为单人编码）</td><td class="l"><b>缺栏</b>：没有第二个编码员的独立判词</td><td class="l">一份双编码记录：两人各自独立编同一行，分歧留档（附录 A.7 的两道办法）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b><code>data/cases_all.csv</code> 二十二列表头逐栏对照（<b>A</b>：本仓可核）；四处空栏的分章叙述在第 11、18、23 三章与附录 A.7。<b>三格三种性质，不许并说成「本书很克制」。</b><b>2026-12-14：<code>A_out</code>、<code>be_years</code>、<code>n_successor</code> 三栏已补（C：人工填，可复核，不许当读数用），第 20 章那张缺栏表因此由九项减到六项；三栏各自的余缺已在第 21 章 21.4 逐条写明。</b></div>
+
+<h3 id="secF-3">F.3　尚缺清单（《编码手册》§11）</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 F.3　尚缺的五格：缺什么、影响哪个量</b></caption>
+<thead><tr><th class="l">号</th><th class="l">缺的一手材料</th><th class="l">影响</th><th class="l">状态</th></tr></thead><tbody>
+<tr><td class="l">1</td><td class="l">翟中和各版「线粒体和叶绿体的起源」节的存在与否</td><td class="l"><code>Δt₃</code>（内共生）无法算</td><td class="l">有 2–3 版，缺全链</td></tr>
+<tr><td class="l">2</td><td class="l">Harrison's 13th(1994)／14th(1998) 消化性溃疡章内是否有 H. pylori</td><td class="l">英文侧无法定 <code>L</code></td><td class="l">缺</td></tr>
+<tr><td class="l">3</td><td class="l">《实用内科学》9th(1993)／10th(1997) 消化系统篇目</td><td class="l">中文侧无法定 <code>L</code></td><td class="l">年表已有，篇目缺</td></tr>
+<tr><td class="l">4</td><td class="l">MBoC 1st(1983)–4th(2002) 章目</td><td class="l">内共生英文 <code>L</code> 无法定时点</td><td class="l">缺</td></tr>
+<tr><td class="l">5</td><td class="l">千级样本（目标 500 以上）</td><td class="l">学科内 <code>rho</code> 不稳（社科 n=10、临床 n=6）</td><td class="l">108 已建；784 已落盘</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§11（<b>B</b>：手册原文）；本仓 <code>data/textbooks.json</code>（25 行，首版年按 C 读）。<b>在这些格填满之前，概念级那一部分只能作为「方法示范＋一两个算例」，不得作为「数据章」。</b></div>
+
+<h3 id="secF-4">F.4　复现条件汇总：什么新证据会改哪一行</h3>
+
+<p><b>残差的第四项就是它自己的否证线。</b>三条残差与四处空栏的复现条件汇总起来只有五种：<b>一份新档案</b>（给 R-1 与 G-2）、<b>一把新尺子</b>（给 R-2 与 G-1）、<b>一份独立库</b>（给 R-3）、<b>一份带时间戳的记录</b>（给 G-3）、<b>一份双编码记录</b>（给 G-4）。</p>
+
+<p>四种里没有一种是「再想一想」。<b>本书不接受思辨作为改一行的理由：要么有新材料，要么有新尺子。</b>这一条同样适用于本书自己：附录 C 那十二条更正，条条都能指着一个文件或一次复算。</p>
+
+<p><b>最后一件要写在这里：四处空栏、五格尚缺、三条残差，加起来不是一本书的缺陷清单，是它的接管清单。</b>下一个人想改这本书，不必从第一页读起——从这张表上挑一格，去取那份材料。</p>

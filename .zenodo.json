@@ -1,0 +1,115 @@
+{
+ "title": "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty",
+ "description": "<p><b>中文摘要。</b>年龄不是解释项，只是先验固化的代理。本书把「科学是年轻人的游戏」拆成可核的机制：强先验、单峰、封边与退场。核心判据只有一条——行动集是否扩张；核心因变量只有一个——退场方式（六类）；核心命题两句——单峰不致命，封边才致命；权力不是封边的原因，权力是封边之后仍能看上去在产出的原因。全书六部分二十四章：问题（年龄只是代理）、排序（真导出善，善导出美）、个人（封边）、共同体（守墓）、权力（越界图谱）、可见性（干预与慎独）。材料是一张六十行的手工档案（类型表，非抽样）：入类四十二、留白六（在世）、边界十二（不入六类）；封边十四行；be≥4 的十一人无一封边；force=1 九行。两个计量集（一百零八人两把尺子、七百八十四人分层抽样）只报层内，不报总体。</p>\n<p><b>核心主张。</b>真、善、美是有序的一串而非三条平行的赞词：真＝别人能不能从那出发（面对现实、描述现实、干预现实，判据落在第三段）；善＝真的有人从那出发（学生、工具、讲座三条通道）；美＝出发的人一代代走下去，还在那里（经历时间＋后人还能用）；顺序不可调换，把美排在真前、把善排在真前、把美排在善前，各有一种坏形态。封边分两级：单边封边（seal=1，关上自己那一条边界）与元封边（seal=2，宣布整张地图失效），两者的分界只有一句——面对已独立复现的结果，认不认它的局部事实有效性。守墓是封边的集体形态，靠教材、考试与资格、师承与评审三个装置维持，它的读数不是一个人的 seal，而是一段建制化滞后的年数（三个 Δt 不可混算）。权力有两个成分且缺一不可：单方定义权与代价转移。「理论禁区＝低真·低善·高美，而高美由权力授予」，它的可测指纹是同一个指标的反向剪刀。</p>\n<p><b>结构。</b>六部分二十四章：一 问题（1—3）年龄只是代理、峰与边分开、取法与残差；二 排序（4—6）真、善、美；三 个人（7—11）强先验、单边封边、元封边、六种走法、本领缺失时那一格不该由尺子量；四 共同体（12—15）守墓、三个 Δt、评价体系、断代；五 权力（16—20）定义权与账单、四个尺度、越界图谱（作者本人在图上）、禁区、空格；六 可见性（21—24）否证与残差、四种干预、慎独、火光。前置四件（题记、导论、术语与符号、路线图），附录 A—F（判据与编码手册摘要、数据与复现、自我更正台账、越界图谱名录、工具与清单、残差登记），后置五件，尾页本系列。每章八段：主提问框 → 场景 → 导论 → 机制 → 表／图 → 反例 → 本章小结 → 一句话带走。</p>\n<p><b>读法。</b>三条路线互不依赖：判据线（1→2→8→10→11）、秩序线（4→5→6→13→19）、账单线（16→17→18→20→21→23→24）。每章末尾写「本章否证线」，全书四十八条收成一张总表；附录 C 是 append-only 的自我更正台账，附录 F 是残差登记。读这本书只需要一个一直拿在手上的问题：「别人能不能从那出发？」</p>\n<p><b>证据与可复现读数。</b>结论强度不超过证据强度：A 一手可核／B 稳定公开估计／C 稀疏·构造·思辨。六十行档案二十二栏（第 20–22 栏为 2026-12-14 补：外行注意力、开边事件的年份、后继出发人数，一律 C：人工填，可复核，不许当读数用）；两个计量集（108 与 784）的层内秩相关近零——名气不能代替学术位置；撤稿库按三分法分栏（不端、诚实勘误、程序说明）；教材与目录取一手扫描件。全书二十四张图，均已位图化（PNG），图注标等级。复算入口：<code>analysis/add_columns.py</code>、<code>analysis/cases_summary.py</code>、<code>analysis/make_figures.py</code>、<code>scripts/validate.sh</code>。</p>\n<p><b>本版（2026-12-14）。</b>三项收尾改动，都不改章号与既有节号：其一，六十行档案补三栏（外行注意力、边的时点、后继出发人数，等级 C），缺栏表由九项减到六项，否证线的可执行性由「三十九可执行／九不可执行」改为「四十可执行／两条半可执行／六条不可执行」，其中 8-A 因「边的时点」入表转为可执行；其二，补齐出版包——校验脚本（字数断言、禁词、图链、节号连号、计数与正文一致）、构建与发布脚本、CITATION、本元数据文件、许可与说明；其三，一手引文补入，六部分各加一节「合看」（续号，不改既有节号）。</p>\n<p><b>纪律（诚实纪律）。</b>不报比例（六十例是类型表不是抽样）、不报 p 值、不报检验量、不做因果断言——一律写方向、相容、不排除。禁止词（必然、注定、不可避免、无法消除、死路）零出现；因果四词（导致、决定、证明、必然）零出现。自我更正只追加、不改旧行：手册 §10 十三条，左栏旧写法一律留着；残差三条各记四项（偏差方向、量级、已采取的减法、复现条件），估不出来的写「未估」。在世的六行不编退场方式；被外生截断的八行不入六类、不进封边判定；本领缺失那一格（cap=2）出编码而非豁免——本样本零行，这个零是空栏，不是好消息。作者是本书唯一拥有单方定义权的人，按手册 §9.2，他不能拿自己当证据。</p>\n<p><b>边界。</b>个人尺度的栏本仓都有，学派与机构两个尺度的栏一栏也没有：学区、学派开放度、异常次数、独立复现、代价承担方、跨年代教科书位置六项仍缺，故相关否证线只能半执行或挂着。书里的「类型」不是抽样分布，不能读成人群比例；「同向」不是因果；「档案内没有」不等于「世上没有」。最薄的一层是取法：样本只含留下记录者，方向是高估「守墓」与「慎独」，量级未估。</p>\n<p><b>交付包。</b>印刷版 PDF（含封面与四级书签）、电子阅读版 PDF（B5）、EPUB 3（图全为 PNG，无 SVG、无内联）、网页版 HTML（图 base64 内联）、Markdown（合并与分章）、MANIFEST 与 SHA256SUMS；页数与件数以 <code>release/MANIFEST.txt</code> 与 <code>_zenodo/registry.json</code> 为准，不在正文写死。正文与图 CC BY 4.0。</p>\n<p><b>版本与系列（版本信息）。</b>2026-12-14；本版为首次成书，尚未发布，DOI 待预留后回填（概念 DOI 与版本 DOI 见 <code>_zenodo/registry.json</code> 与本书 <code>CITATION.cff</code>）。本书属作者同一母题（复杂系统如何保持结构、如何变化、如何生成新结构）的系列之外的一册，尚未并入合集；系列件数与 DOI 以 registry 为准。</p>\n<p><b>Abstract.</b>Age is not an explanatory term; it is a proxy for prior entrenchment. The book takes &quot;science is a young man's game&quot; apart into checkable mechanisms: strong priors, a single peak, sealing, and exit. One criterion - whether the action set expands; one dependent variable - the mode of exit (six classes); two claims - a single peak is not fatal, sealing is; power is not the cause of sealing but the reason sealing can still look productive. Six parts, twenty-four chapters: the problem (age as proxy), the order (truth yields goodness, goodness yields beauty), the person (sealing), the community (grave-keeping), power (the transgression map), and visibility (intervention and self-audit). The material is a sixty-row hand-coded archive (a type table, not a sample): forty-two in the six classes, six open (living), twelve at the boundary; fourteen sealed rows; none of the eleven with be at least four is sealed; nine rows with force equal to one. Two measurement sets (108 individuals with two yardsticks; 784 stratified) report within-stratum readings only, never a pooled one.</p>\n<p><b>Central claim.</b>Truth, goodness and beauty form an ordered chain, not three parallel compliments: truth is whether someone else can start from it (confront, describe, intervene - the criterion sits in the third); goodness is that someone actually does (students, tools, lectures); beauty is that those who start keep walking for generations and are still there (time plus still usable). The order cannot be swapped: beauty before truth, goodness before truth, beauty before goodness each have a bad form. Sealing has two levels: single-edge sealing (seal=1, closing one's own boundary) and meta-sealing (seal=2, declaring the whole map void); the line between them is one sentence - facing an independently reproduced result, does one acknowledge its local factual validity. Grave-keeping is the collective form of sealing, held in place by three devices (textbooks, examinations and credentials, lineage and peer review); its reading is not a person's seal but a period of institutional lag, and the three deltas of time must not be mixed. Power has two ingredients, neither dispensable: unilateral definition rights and cost transfer. A forbidden zone is low truth, low goodness, high beauty, with the high beauty granted by power; its measurable fingerprint is the reverse pair of scissors on the same indicator.</p>\n<p><b>Structure.</b>Six parts, twenty-four chapters: I The problem (1-3); II The order (4-6); III The person (7-11); IV The community (12-15); V Power (16-20); VI Visibility (21-24). Four front pieces (epigraph, introduction, terms and symbols, roadmap); Appendices A-F (criteria and codebook digest, data and reproduction, self-correction ledger, transgression roster, tools and lists, residual register); five back pieces and a series page. Each chapter runs eight segments: main question, scene, introduction, mechanism, table or figure, counter-example, chapter summary, one sentence to take away.</p>\n<p><b>Reading paths.</b>Three routes, mutually independent: the criterion line (1-2-8-10-11), the order line (4-5-6-13-19), the ledger line (16-17-18-20-21-23-24). Every chapter ends with refutation lines; the forty-eight lines are gathered into one table. Appendix C is an append-only ledger of self-corrections; Appendix F is the residual register. The book asks one question throughout: can someone else start from it?</p>\n<p><b>Evidence and reproducible readings.</b>Conclusion strength never exceeds evidence strength: A first-hand and reproducible, B stable public estimate, C sparse, constructed or speculative. The sixty-row archive has twenty-two columns (columns 20-22 added on 2026-12-14: outside attention, years of boundary-opening events, number of successors - all graded C, human-filled, re-checkable, not to be used as readings); within-stratum rank correlations in both measurement sets are near zero - fame does not stand in for scholarly position; the retraction database is split three ways; textbook tables of contents are taken first-hand. Twenty-four figures, all rasterised (PNG), each caption graded. Reproduction entry points: <code>analysis/add_columns.py</code>, <code>analysis/cases_summary.py</code>, <code>analysis/make_figures.py</code>, <code>scripts/validate.sh</code>.</p>\n<p><b>This edition (2026-12-14).</b>Three closing changes, none touching chapter numbers or existing section numbers: first, three columns added to the sixty-row archive (outside attention, points in time of the edges, successors - graded C), the missing-column table cut from nine items to six, and the executability of refutation lines changed from thirty-nine executable and nine not to forty executable, two half-executable and six not, with 8-A becoming executable because the times of the edges are now in the table; second, the publication package completed (validation script, build and release scripts, CITATION, this metadata file, licence and notes); third, first-hand quotations filled in and one synthesis section added at the end of each of the six parts (continuing numbers only).</p>\n<p><b>Honest discipline.</b>No proportions (sixty cases form a type table, not a sample), no p-values, no test statistics, no causal claims - only direction, compatibility, non-exclusion. Banned words never appear; the four causal words (cause, determine, prove, inevitable) never appear. Self-corrections are appended only, never overwritten: thirteen entries in the codebook ledger, the left column always kept. Three residuals, each recording four fields (direction, magnitude, subtraction applied, reproduction condition); magnitudes that cannot be estimated are written as not estimated. The six living rows are left blank rather than assigned an exit; the eight exogenously truncated rows enter neither the six classes nor the sealing judgement; the capacity-2 cell issues a code rather than an exemption - zero rows here, and that zero is an empty cell, not good news. The author is the only person with unilateral definition rights over this book; by the codebook's section 9.2 he cannot serve as his own evidence.</p>\n<p><b>Boundaries.</b>Columns at the personal scale exist; at the scales of school and institution there are none: region of textbook chains, openness of a school, counts of anomalies, independent replication, who bears the cost, and cross-era textbook position are still missing, so the related refutation lines remain half-executable or hanging. Types here are not a sampling distribution and must not be read as population proportions; same-direction is not cause; not in the archive is not absent from the world. The thinnest layer is selection: the archive holds only those who left records, which overstates grave-keeping and self-audit, magnitude not estimated.</p>\n<p><b>Package.</b>Print PDF (cover and four-level bookmarks), e-reader PDF (B5), EPUB 3 (PNG figures only, no SVG, no inline), web HTML (figures inlined as base64), Markdown (single file and per-chapter), MANIFEST and SHA256SUMS; page and item counts live in <code>release/MANIFEST.txt</code> and <code>_zenodo/registry.json</code>, never hard-coded in the text. Text and figures CC BY 4.0.</p>\n<p><b>Version and series (Edition).</b>2026-12-14; first bound edition, not yet published; DOI to be reserved and filled in (concept and version DOIs in <code>_zenodo/registry.json</code> and <code>CITATION.cff</code>). The volume belongs to the author's series motif (how complex systems keep structure, change, and generate new structure) but stands outside the registered set and is not yet in the collection; series counts and DOIs follow the registry.</p>",
+ "creators": [
+  {
+   "name": "李毅芃",
+   "affiliation": "独立研究者 / Independent Researcher"
+  }
+ ],
+ "keywords": [
+  "先验固化",
+  "prior entrenchment",
+  "封边",
+  "sealing",
+  "守墓",
+  "grave-keeping",
+  "行动集扩张",
+  "action set expansion",
+  "退场方式",
+  "mode of exit",
+  "真善美",
+  "truth goodness beauty",
+  "权力",
+  "power",
+  "定义权",
+  "definition rights",
+  "代价转移",
+  "cost transfer",
+  "越界图谱",
+  "transgression map",
+  "禁区",
+  "forbidden zone",
+  "慎独",
+  "self-audit",
+  "否证线",
+  "refutation lines",
+  "残差登记",
+  "residual register",
+  "证据分级",
+  "evidence grading",
+  "可复现",
+  "reproducibility",
+  "科学史",
+  "history of science",
+  "科学哲学",
+  "philosophy of science",
+  "科学学",
+  "science of science"
+ ],
+ "subjects": [
+  {
+   "term": "Science of Science",
+   "scheme": "custom"
+  },
+  {
+   "term": "History of Science",
+   "scheme": "custom"
+  },
+  {
+   "term": "Philosophy of Science",
+   "scheme": "custom"
+  },
+  {
+   "term": "Scientific Methodology",
+   "scheme": "custom"
+  },
+  {
+   "term": "Sociology of Science",
+   "scheme": "custom"
+  },
+  {
+   "term": "Evidence Grading",
+   "scheme": "custom"
+  },
+  {
+   "term": "Falsifiability",
+   "scheme": "custom"
+  },
+  {
+   "term": "Reproducibility",
+   "scheme": "custom"
+  },
+  {
+   "term": "Power and Institutions",
+   "scheme": "custom"
+  },
+  {
+   "term": "Case-Based Typology",
+   "scheme": "custom"
+  }
+ ],
+ "notes": "学术专著（系列之外的一册）。六部分二十四章；附录 A–F 共 6 件；图 24 张（PNG）。本版 2026-12-14，未发布；DOI 待预留。时间线：全系列以 2026 年为叙事时间线；公开记录不可核的条目按 C 级读。",
+ "license": "CC-BY-4.0",
+ "upload_type": "publication",
+ "publication_type": "book",
+ "language": "zho",
+ "access_right": "open",
+ "publication_date": "2026-12-14",
+ "version": "2026-12-14",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/lyp0746/prior-entrenchment",
+   "relation": "isSupplementedBy",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/lyp0746/series-workspace",
+   "relation": "isPartOf",
+   "resource_type": "software",
+   "scheme": "url"
+  }
+ ],
+ "publisher": "独立出版 / Independently published"
+}

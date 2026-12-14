@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-14 稿；尚未发布，DOI 待预留后回填（见 _zenodo/registry.json）。"
+type: book
+title: "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty"
+abstract: >-
+  年龄不是解释项，只是先验固化的代理。本书把「科学是年轻人的游戏」拆成可核的机制：强先验、单峰、
+  封边与退场。核心判据一条：行动集是否扩张；核心因变量一个：退场方式（六类）；核心命题两句：
+  单峰不致命，封边才致命；权力不是封边的原因，权力是封边之后仍能看上去在产出的原因。
+  六部分二十四章、附录 A–F 六件；材料是一张六十行的手工档案（类型表，非抽样），
+  另有 108 与 784 两个计量集（只报层内）。所有读数标 A／B／C 三级，结论强度不超过证据强度；
+  每章末尾写否证线，全书四十八条收成一张总表；附录 C 是 append-only 的自我更正台账。
+authors:
+  - family-names: "李"
+    given-names: "毅芃"
+    alias: "Li Yipeng"
+    email: "1610369302@qq.com"
+    affiliation: "独立研究者 / Independent Researcher"
+date-released: "2026-12-14"
+version: "2026-12-14"
+url: https://github.com/lyp0746/prior-entrenchment
+license: CC-BY-4.0
+keywords:
+  - "守墓"
+  - "先验固化"
+  - "封边"
+  - "行动集扩张"
+  - "退场方式"
+  - "真善美"
+  - "越界图谱"
+  - "否证线"
+  - "证据等级"
+  - "可复现"

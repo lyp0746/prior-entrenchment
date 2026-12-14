@@ -1,0 +1,94 @@
+<h2 class="chapter">附录 B　数据与复现</h2>
+
+<p class="lead">本附录把这本书的每一组读数接回它的文件与脚本：<b>文件清单、复算命令、四组读数的口径、以及哪些部分复现不了。</b>正文不写研究过程（《编码手册》§0.1）；过程放在这里。所有快照日为 2026-12-14。</p>
+
+<h3 id="secB-1">B.1　数据文件清单</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 B.1　<code>data/</code> 文件：行数、口径与等级</b></caption>
+<thead><tr><th class="l">文件</th><th class="l">规模</th><th class="l">是什么</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l"><code>cases_all.csv</code></td><td class="l">60 行 × 22 栏</td><td class="l">六十例档案（类型表，非抽样）；<b>华人 23 行已在表内</b>（见 B.5），第 19 栏 <code>source</code> 记可核来源，第 20–22 栏 <code>A_out</code>／<code>be_years</code>／<code>n_successor</code> 为 2026-12-14 补（C：人工填，可复核，不许当读数用）</td><td class="l">C（逐行见 <code>grade</code>）</td></tr>
+<tr><td class="l"><code>cases12.csv</code></td><td class="l">12 行</td><td class="l">第一版种子十二例（早于并表后的 60 行，留档）</td><td class="l">C</td></tr>
+<tr><td class="l"><code>dataset_n108_v2.csv</code></td><td class="l">108 行 × 13 栏</td><td class="l">108 人两把尺子（<code>h</code>、<code>pv</code>、<code>n_awards</code>、<code>n_member</code>、<code>n_top</code>）；两栏齐全 100</td><td class="l">B（API 取数为 A）</td></tr>
+<tr><td class="l"><code>pool_v2.json</code></td><td class="l">788 行（可用 783）</td><td class="l">784 人分层抽样（工作领域 P101 × 三层）</td><td class="l">B</td></tr>
+<tr><td class="l"><code>pool_v2_summary.csv</code>／<code>pool_v2_summary_2.json</code></td><td class="l">4 行／7 键</td><td class="l">层内 <code>rho</code> 与奖项汇总（两次抽样）</td><td class="l">B</td></tr>
+<tr><td class="l"><code>pool_v2_awards.csv</code>／<code>pool_v2_awards_clean.csv</code></td><td class="l">788 行／25 行</td><td class="l">奖项命中（宽口径）／收紧口径后的硬国家奖命中行</td><td class="l">A（Wikidata P166）</td></tr>
+<tr><td class="l"><code>rw_summary.json</code></td><td class="l">7 组键</td><td class="l">撤稿库四分计数：<code>A_only</code> 23,360／<code>B_only</code> 11,763／<code>C_only</code> 23,430／<code>A+B</code> 16,048，合计 74,601</td><td class="l">A</td></tr>
+<tr><td class="l"><code>textbooks.json</code></td><td class="l">25 行</td><td class="l">教材清单（学科、线、书名、作者、首版年、版次数）；<b>首版年有已知错</b></td><td class="l">C（须一手核版权页）</td></tr>
+<tr><td class="l"><code>rows_qid.json</code></td><td class="l">108 行</td><td class="l">108 人的检索中间表（label、wiki、disc、h、cites、works）</td><td class="l">B</td></tr>
+<tr><td class="l"><code>cases_summary.json</code></td><td class="l">1 个对象</td><td class="l"><b>全表一次算出的全部计数</b>（n、六类、边界、seal、be、force、duty、abs、华人占比；由 <code>cases_summary.py</code> 算；见 B.5、B.6）</td><td class="l">A（脚本可复算）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表逐文件对回本仓 <code>data/</code>（<b>A</b>：文件与行数可点开核）；口径与定义取《编码手册》§2、§5、§7。<b>本仓不含原始抓取原文（Wikidata 快照以汇总形式落盘）：这是第 2 条残差的来源之一。</b></div>
+
+<h3 id="secB-2">B.2　复算脚本与命令</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 B.2　脚本、产出与跑法</b></caption>
+<thead><tr><th class="l">脚本</th><th class="l">产出</th><th class="l">跑法</th></tr></thead><tbody>
+<tr><td class="l"><code>analysis/award_types.py</code></td><td class="l"><code>pool_v2_awards.csv</code>、<code>pool_v2_awards_clean.csv</code>（硬国家奖／同行学术奖分枝）</td><td class="l"><code>python analysis/award_types.py</code></td></tr>
+<tr><td class="l"><code>analysis/cases_summary.py</code></td><td class="l"><code>cases_summary.json</code>（全表计数；并表后 n=60）</td><td class="l"><code>python analysis/cases_summary.py</code></td></tr>
+<tr><td class="l"><code>analysis/merge_cases.py</code></td><td class="l">把华人 20 行并回主表、补三行（杨光先、张颖清、王清任）的一次性脚本</td><td class="l">已执行（2026-12-14）；表已合并</td></tr>
+<tr><td class="l"><code>analysis/make_figures.py</code></td><td class="l">24 张图（<code>assets/charts/fig01_1.png</code> … <code>fig24_1.png</code>）</td><td class="l"><code>python analysis/make_figures.py</code></td></tr>
+<tr><td class="l"><code>analysis/fetch/pool_v2.py</code>／<code>pv_v2.py</code></td><td class="l"><code>pool_v2.json</code> 与浏览数（分层抽样与 pageviews）</td><td class="l">取数需网络；限流时节流重试</td></tr>
+<tr><td class="l"><code>analysis/fetch/fetch_s2.py</code>／<code>osfetch.py</code></td><td class="l">S2／OpenAlex 侧字段（<code>works</code>、<code>cites</code>、<code>span</code>）</td><td class="l">每日额度受限，B 级</td></tr>
+<tr><td class="l"><code>_series/lint/lint.py</code></td><td class="l">校阅账 <code>_series/lint/REPORT.md</code></td><td class="l">系列级，一次跑全仓</td></tr>
+<tr><td class="l"><code>build_book.py --pdf</code>／<code>build_epub.py</code></td><td class="l"><code>output/book.pdf</code>／<code>book.html</code>／<code>book.epub</code></td><td class="l">引擎在 <code>_series/tools/bookkit</code></td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本仓 <code>analysis/</code> 与 <code>scripts/</code>（<b>A</b>：脚本可读、可跑）；取数类脚本受 API 额度影响，<b>重跑未必复现同一快照</b>——这一点写在 B.4。</div>
+
+<p><b>复现一条读数的最小步骤只有三步：</b>打开你怀疑的那个数所属的文件；用它自己的分母（不要用另一组的分母）；照《编码手册》§2.3 的算式算一遍。<b>三步里有一步对不上，就记到附录 C 那样的两栏里（左栏旧写法留着）。</b></p>
+
+<h3 id="secB-3">B.3　四组读数的口径</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 B.3　四组读数：来源、n 与报法</b></caption>
+<thead><tr><th class="l">组</th><th class="l">来源与 n</th><th class="l">读数</th><th class="l">报法</th></tr></thead><tbody>
+<tr><td class="l">60 例</td><td class="l"><code>cases_all.csv</code>，60 行</td><td class="l">入类 42／留白 6／边界 12；<code>seal</code>≥1 十四行；<code>be</code>≥4 十一人无一封边；<code>force</code>=1 九行、<code>force</code>/<code>harm</code> 同现 9/9；<code>cap</code> 全 0</td><td class="l">只报排列与格子，<b>不报比例</b></td></tr>
+<tr><td class="l">108 人</td><td class="l"><code>dataset_n108_v2.csv</code>，108（两栏齐 100）</td><td class="l"><code>rho(h,hon)</code> +0.35（n=101；旧口径 +0.40，n=107）；生命科学 −0.72 → −0.007（n=21）；排尺 7 人浏览中位 15,208 对可用组 11,393</td><td class="l">同领域标准化后报；<b>不报总体</b></td></tr>
+<tr><td class="l">784 人</td><td class="l"><code>pool_v2.json</code>，落地 788／可用 783</td><td class="l">总体 +0.19 不可报；层内 elite −0.07／mid −0.05／edge −0.02（318／240／225）；二次抽样同向、漂移 ≤0.05</td><td class="l"><b>只报层内</b>（总体是分层假象）</td></tr>
+<tr><td class="l">奖项</td><td class="l"><code>pool_v2_awards*.csv</code>，去重 728</td><td class="l">硬国家奖 25（3.4%）；其中同行奖=0 14（56%）；兼有 11；全样本同行奖=0 占 43.7%</td><td class="l">报点数与两栏，<b>不作禁区独立证据</b></td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>四组各自的口径见第 1 章表 1.2–1.3、第 19 章表 19.2 与《编码手册》§2.3、§5.2、§10 第 8–11 条。<b>四组的分母互不通用：把 41 与 784 放在一个式子里，是本书见过最省事的错。</b></div>
+
+<h3 id="secB-4">B.4　复现不了的部分</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 B.4　复现的四条断点：断在哪儿、为什么不补</b></caption>
+<thead><tr><th class="l">断点</th><th class="l">表现</th><th class="l">处置</th></tr></thead><tbody>
+<tr><td class="l">活库漂移</td><td class="l">Wikidata 奖项计数与浏览数会动（二次抽样漂移 ≤0.05）</td><td class="l">每次复算写日期与文件；旧读数留档</td></tr>
+<tr><td class="l">API 额度</td><td class="l">OpenAlex 每日额度、Semantic Scholar 限流</td><td class="l">降级为 B；不再取第二遍</td></tr>
+<tr><td class="l">二手首版年</td><td class="l">OpenLibrary 首版年有错（库恩标 1955、朗道标 1982）</td><td class="l"><code>textbooks.json</code> 年份栏按 C 读，须一手核版权页</td></tr>
+<tr><td class="l">未落盘的临时脚本</td><td class="l">第 19 章旧计数 30／16／14 出自未落盘脚本（关键词表更宽）</td><td class="l">已按 <code>award_types.py</code> 复算；旧值留左栏（附录 C 第 11 条）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§7（逐源等级表）、§10 第 11 条、§11（尚缺清单）。<b>四条断点都不妨碍方向，四条都妨碍精确：因此本书只报方向。</b></div>
+
+<h3 id="secB-5">B.5　主表里的华人行：并表之后</h3>
+
+<p><b>B 表已取消：华人 20 行并回主表，n 从 41 变 60。</b>并表的规则写在 <code>analysis/merge_cases.py</code> 里：原 41 行不动；<code>huaren_cases.csv</code> 的 20 行里，4 行与主表重复（束星北、陆家羲、张益唐、陶哲轩）只在主表里留一份；其余 16 行并入；再补三行——杨光先（5a）、张颖清（5b）、王清任（3 类），补的是原表中没有华人实例的那三类。</p>
+
+<table class="nat">
+<caption class="cap"><b>表 B.5　并表后华人行的构成：按 exit 类与来源分</b></caption>
+<thead><tr><th class="l">块</th><th class="l">行数</th><th class="l">是谁</th><th class="l">等级</th></tr></thead><tbody>
+<tr><td class="l">原主表华人行</td><td class="l">4</td><td class="l">张益唐、陆家羲（A 型截断）、束星北（A 型截断）、陶哲轩（OPEN）</td><td class="l">C／B</td></tr>
+<tr><td class="l">并入的 16 行</td><td class="l">16</td><td class="l">沈括、祖冲之、李时珍、徐霞客、徐光启、李善兰、侯德榜、竺可桢、童第周、华罗庚、谈家桢、冯康、袁隆平（1 类）；汤飞凡（A 型）；屠呦呦（OPEN）；钱学森（4 类，待核）</td><td class="l">B／C</td></tr>
+<tr><td class="l">补入的 3 行</td><td class="l">3</td><td class="l">杨光先（5a）、张颖清（5b）、王清任（3 类）</td><td class="l">B</td></tr>
+<tr><td class="l"><b>华人行合计</b></td><td class="l"><b>23</b></td><td class="l">余下 37 行为非华人档案行；全表 60 行</td><td class="l">—</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b><code>data/cases_all.csv</code>（60 行，含 <code>source</code> 栏与 2026-12-14 补的三栏，共 22 栏）与 <code>data/cases_summary.json</code>（<b>A</b>：可复算）。<b>并入不改旧行的编码；每一行的 <code>source</code> 栏写着它的可核来源。</b></div>
+
+<h3 id="secB-6">B.6　华人研究者占比：并表后的实数</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 B.6　华人研究者占比（全表 60 行）：一次算完，分母只有一个</b></caption>
+<thead><tr><th class="l">口径</th><th class="l">分母</th><th class="l">华人</th><th class="l">占比</th><th class="l">可以读成／不许读成</th></tr></thead><tbody>
+<tr><td class="l">并表前（41 例）</td><td class="l">41</td><td class="l">4</td><td class="l">9.8%</td><td class="l">旧数（留档）；取人时的偏</td></tr>
+<tr><td class="l"><b>并表后（主表 60 行）</b></td><td class="l">60</td><td class="l">23</td><td class="l"><b>38.3%</b></td><td class="l">表内实数（census），<b>不低于三分之一</b>；不许读成「华人贡献占 38.3%」</td></tr>
+<tr><td class="l">全书正文点名（含不入表者）</td><td class="l">未编</td><td class="l">—</td><td class="l">未估</td><td class="l">未编就不报</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b><code>data/cases_summary.json</code>（由 <code>analysis/cases_summary.py</code> 一次算出；<b>A</b>：可重算）。口径写死在该脚本首部：<b>分子与分母都只算入表的具名档案行；华人＝姓名字段含中文名者（23 行）；不入表者不计。</b></div>
+
+<p><b>三条来源偏差，照写。</b>其一，原主表的取人取自英文维基／Wikidata 与既有类型表种子，中文一手材料的可达性取得较晚。其二，<code>h</code> 尺与非期刊贡献者被指标排除（残差 #2），被排除者里非西方姓名占多。其三，本书取人优先选「有已刊著作且有二手研究」的人，而中文一手著述的编目与英译晚。<b>三条合起来，使并表前的 9.8% 读作「取法的偏」而不读作任何事实。</b></p>
+
+<p><b>不许把 38.3% 读成新发现。</b>它只是「把 19 个新行（并入 16＋补入 3）并进主表之后的表内实数：华人行 23／60 行」。<b>它的用途是自查：一张只说一种人的类型表，它的「类」也可能是取人的产物。</b>与此同时，本书把并表这件事本身记进台账（附录 C 第 12 条）：它改的不只是一个总数，而是 <code>duty</code>、<code>abs</code>、<code>seal</code>、<code>force</code> 四组读数里的若干句断言。</p>
+
+<p><b>还要写一句关于比例的话。</b>第 3 章 3.2 说过本书不报比例：六十例是类型表不是抽样，报比例会让人以为估出了什么。<b>本节的百分数只在同一个意义上成立：它是一个固定名单之内的实数，不是一个总体的估计。</b></p>

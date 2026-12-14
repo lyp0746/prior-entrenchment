@@ -1,0 +1,58 @@
+<h2 class="chapter">附录 E　工具与清单</h2>
+
+<p class="lead">本附录是这本书的施工图：<b>用哪些命令建、用哪十二条校、交付包里放什么、有哪三样写法可以搬去别的书。</b>工具链的引擎只有一份（<code>_series/tools/bookkit</code>），各书仓只留配置与三行薄壳——所以这一页写的命令对本书成立，对同系列也成立。</p>
+
+<h3 id="secE-1">E.1　构建与校阅命令</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 E.1　命令：做什么、失败时不进哪一步</b></caption>
+<thead><tr><th class="l">命令</th><th class="l">做什么</th><th class="l">失败时</th></tr></thead><tbody>
+<tr><td class="l"><code>build_book.py --pdf</code></td><td class="l">印刷版：<code>output/book.html</code> 与 <code>book.pdf</code>（书签、页码、页眉）</td><td class="l">不进后续步骤</td></tr>
+<tr><td class="l"><code>build_book.py --ereader --pdf</code></td><td class="l">电子阅读版 PDF</td><td class="l">同上</td></tr>
+<tr><td class="l"><code>build_epub.py</code></td><td class="l">EPUB 3（图一律 PNG 位图，禁内联 SVG）</td><td class="l">同上</td></tr>
+<tr><td class="l"><code>build_markdown.py</code></td><td class="l">Markdown 派生本</td><td class="l">同上</td></tr>
+<tr><td class="l"><code>_series/lint/lint.py</code></td><td class="l">系列校阅：结构、字数、禁词、交叉引用、附录长度</td><td class="l">有 error 退出码 1</td></tr>
+<tr><td class="l"><code>_series/tools/epub_audit.py</code></td><td class="l">成品 EPUB 体检：0 SVG／0 内联／0 缺引用</td><td class="l">须重修图</td></tr>
+<tr><td class="l"><code>scripts/validate.sh</code>／<code>release.sh</code></td><td class="l">校验与投递包（主文件＋MANIFEST＋SHA256SUMS）</td><td class="l">不发版</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《系列构建说明》（<code>_series/BUILD.md</code>）与本仓 <code>scripts/</code>（<b>A</b>：脚本可读）。<b>流水线五步：source → build → QA → release → archive；任何一步失败都不进下一步。</b></div>
+
+<h3 id="secE-2">E.2　校阅十二条</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 E.2　校对清单：十二条，改稿后重跑，不手抄</b></caption>
+<thead><tr><th class="l">号</th><th class="l">校什么</th><th class="l">判据</th></tr></thead><tbody>
+<tr><td class="l">1</td><td class="l">禁词（五词清单见《系列文风》）</td><td class="l">0（脚本 BAN 表）</td></tr>
+<tr><td class="l">2</td><td class="l">因果纪律四词（《编码手册》§0.2）</td><td class="l">0</td></tr>
+<tr><td class="l">3</td><td class="l">p 值与检验量报告</td><td class="l">0 处（本书不报 p 值，故不报检验量）</td></tr>
+<tr><td class="l">4</td><td class="l">图链缺失</td><td class="l">0；路径书根相对 <code>assets/charts/</code></td></tr>
+<tr><td class="l">5</td><td class="l">内联 SVG</td><td class="l">0（EPUB 前须 PNG）</td></tr>
+<tr><td class="l">6</td><td class="l">悬空章／节引用</td><td class="l">0；手册引用统一前缀《编码手册》</td></tr>
+<tr><td class="l">7</td><td class="l">章节号与节号</td><td class="l">24 章连号；各章节号连号无空号</td></tr>
+<tr><td class="l">8</td><td class="l">汉字数</td><td class="l">每章 ≥6,000（目标 6,500–7,500）</td></tr>
+<tr><td class="l">9</td><td class="l">正文出现的研究过程</td><td class="l">0（过程只进附录与台账）</td></tr>
+<tr><td class="l">10</td><td class="l">附录单节字数</td><td class="l">≤1,200 字（正文段，不含表）</td></tr>
+<tr><td class="l">11</td><td class="l">标签闭合</td><td class="l">0 错（栈比对）</td></tr>
+<tr><td class="l">12</td><td class="l">重复段落（≥80 字）</td><td class="l">0（跨文件）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本仓 <code>校对清单.md</code>（<b>A</b>：文件可核）；禁词与因果词表取《系列文风》（<code>_series/spec/voice.md</code>）与《编码手册》§0.2。第 7–8 项的现值为「24 章」「每章 6,000 字以上」。</div>
+
+<h3 id="secE-3">E.3　交付清单</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 E.3　投递包放什么、不放什么</b></caption>
+<thead><tr><th class="l">位</th><th class="l">放什么</th><th class="l">不放什么</th></tr></thead><tbody>
+<tr><td class="l"><code>source/</code></td><td class="l">唯一正文来源（<code>ch*.html</code>、<code>parts.json</code>、<code>book.json</code>、前置／附录／后置）</td><td class="l">不手改派生件</td></tr>
+<tr><td class="l"><code>data/</code>／<code>analysis/</code>／<code>docs/</code></td><td class="l">读数与脚本、编码手册</td><td class="l">不可删</td></tr>
+<tr><td class="l"><code>output/</code></td><td class="l">构建产物（PDF／HTML／EPUB）</td><td class="l">不放图件副本</td></tr>
+<tr><td class="l"><code>release/</code></td><td class="l">主文件＋MANIFEST＋SHA256SUMS</td><td class="l">不放 SVG 副本；资产名用 ASCII</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本系列《目录契约》与本仓 <code>scripts/release.sh</code>（<b>A</b>）。<b>派生件只存一处；删掉一行要留一行：deleted path — 派生自 source — rebuild with command。</b></div>
+
+<h3 id="secE-4">E.4　可搬走的三样写法</h3>
+
+<p><b>其一，图 22-1 那种「命中矩阵」画法。</b>把办法放在行、把变量放在列，命中画实心，没命中留空心——<b>一张图说清「没有一种办法落在最要紧的那一栏上」，比一段话硬。</b></p>
+
+<p><b>其二，表 21.2 那种「残差四项」的表式。</b>偏差方向、量级、已采取的减法、复现条件，四栏缺一不可；估不出来的量级写明「未估」，<b>不许写一个看起来专业的区间</b>。</p>
+
+<p><b>其三，台账的左栏。</b>凡改动，旧写法不删、新写法另起一行、第三条写触发证据。<b>这三样都不需要这本书的结论，任何一份研究都能用。</b></p>

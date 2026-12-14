@@ -1,0 +1,202 @@
+[
+ {
+  "disc": "math",
+  "lane": "主线",
+  "title": "Calculus",
+  "author": "Stewart",
+  "first": 1986,
+  "editions": 29
+ },
+ {
+  "disc": "math",
+  "lane": "主线",
+  "title": "高等数学",
+  "author": "同济大学",
+  "first": null,
+  "editions": null
+ },
+ {
+  "disc": "math",
+  "lane": "突破",
+  "title": "Calculus",
+  "author": "Spivak",
+  "first": 1967,
+  "editions": 13
+ },
+ {
+  "disc": "math",
+  "lane": "突破",
+  "title": "Éléments de mathématique",
+  "author": "Bourbaki",
+  "first": 1942,
+  "editions": 24
+ },
+ {
+  "disc": "physics",
+  "lane": "主线",
+  "title": "Fundamentals of Physics",
+  "author": "Halliday",
+  "first": 1970,
+  "editions": 45
+ },
+ {
+  "disc": "physics",
+  "lane": "突破",
+  "title": "The Feynman Lectures on Physics",
+  "author": "Feynman",
+  "first": 1963,
+  "editions": 28
+ },
+ {
+  "disc": "physics",
+  "lane": "突破",
+  "title": "Course of Theoretical Physics",
+  "author": "Landau",
+  "first": 1982,
+  "editions": 1
+ },
+ {
+  "disc": "chem",
+  "lane": "主线",
+  "title": "Physical Chemistry",
+  "author": "Atkins",
+  "first": 1978,
+  "editions": 20
+ },
+ {
+  "disc": "chem",
+  "lane": "主线",
+  "title": "基础有机化学",
+  "author": "邢其毅",
+  "first": null,
+  "editions": null
+ },
+ {
+  "disc": "chem",
+  "lane": "突破",
+  "title": "The Nature of the Chemical Bond",
+  "author": "Pauling",
+  "first": 1939,
+  "editions": 18
+ },
+ {
+  "disc": "life",
+  "lane": "主线",
+  "title": "Molecular Biology of the Cell",
+  "author": "Alberts",
+  "first": 1983,
+  "editions": 36
+ },
+ {
+  "disc": "life",
+  "lane": "突破",
+  "title": "Symbiosis in Cell Evolution",
+  "author": "Margulis",
+  "first": 1981,
+  "editions": 3
+ },
+ {
+  "disc": "clinical",
+  "lane": "主线",
+  "title": "Harrison's Principles of Internal Medicine",
+  "author": "Harrison",
+  "first": 1950,
+  "editions": 173
+ },
+ {
+  "disc": "clinical",
+  "lane": "主线",
+  "title": "实用内科学",
+  "author": "陈灏珠",
+  "first": null,
+  "editions": null
+ },
+ {
+  "disc": "clinical",
+  "lane": "突破",
+  "title": "Clinical Epidemiology",
+  "author": "Sackett",
+  "first": 1991,
+  "editions": 3
+ },
+ {
+  "disc": "econ",
+  "lane": "主线",
+  "title": "Principles of Economics",
+  "author": "Mankiw",
+  "first": 1998,
+  "editions": 11
+ },
+ {
+  "disc": "econ",
+  "lane": "主线",
+  "title": "西方经济学",
+  "author": "高鸿业",
+  "first": null,
+  "editions": null
+ },
+ {
+  "disc": "econ",
+  "lane": "突破",
+  "title": "Economics",
+  "author": "Samuelson",
+  "first": 1948,
+  "editions": 72
+ },
+ {
+  "disc": "phil",
+  "lane": "主线",
+  "title": "What Does It All Mean?",
+  "author": "Nagel",
+  "first": 1987,
+  "editions": 3
+ },
+ {
+  "disc": "phil",
+  "lane": "突破",
+  "title": "The Structure of Scientific Revolutions",
+  "author": "Kuhn",
+  "first": 1955,
+  "editions": 47
+ },
+ {
+  "disc": "cs",
+  "lane": "主线",
+  "title": "Computer Networks",
+  "author": "Tanenbaum",
+  "first": 1981,
+  "editions": 42
+ },
+ {
+  "disc": "cs",
+  "lane": "突破",
+  "title": "Introduction to Algorithms",
+  "author": "Cormen",
+  "first": 1990,
+  "editions": 18
+ },
+ {
+  "disc": "cs",
+  "lane": "突破",
+  "title": "Structure and Interpretation of Computer Programs",
+  "author": "Abelson",
+  "first": 1985,
+  "editions": 16
+ },
+ {
+  "disc": "arch",
+  "lane": "主线",
+  "title": "Architecture: Form, Space, and Order",
+  "author": "Ching",
+  "first": 1979,
+  "editions": 5
+ },
+ {
+  "disc": "arch",
+  "lane": "突破",
+  "title": "A Pattern Language",
+  "author": "Alexander",
+  "first": 1977,
+  "editions": 4
+ }
+]

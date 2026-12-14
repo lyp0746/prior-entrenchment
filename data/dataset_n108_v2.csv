@@ -1,0 +1,109 @@
+﻿label,disc,stratum,wiki,qid,h,works,cites,pv,n_awards,n_top,n_member,awards_top
+Rem Koolhaas,arch,mid,Rem_Koolhaas,Q232364,16,179,1220,8672.7,13,2,1,Pritzker Architecture Prize / Rolf Schock Prize in Visual Arts
+Buckminster Fuller,arch,mid,Buckminster_Fuller,Q102289,9,47,746,33858.2,11,0,4,
+Christopher Alexander,arch,mid,Christopher_Alexander,Q455076,23,94,15722,4881.9,4,0,1,
+Ahmed Zewail,chem,elite,Ahmed_Zewail,Q106624,106,773,42261,7395.2,46,6,16,Nobel Prize in Chemistry / Priestley Medal / Wolf Prize in Chemistry / Guggenheim Fellowship / Welch Award in Chemistry / Benjamin Franklin Medal in Chemistry
+Linus Pauling,chem,elite,Linus_Pauling,Q48983,94,739,60542,27266.7,32,6,13,Nobel Peace Prize / Nobel Prize in Chemistry / National Medal of Science / Priestley Medal / Guggenheim Fellowship / Fellow of the Royal Society of Edinburgh
+Elias James Corey,chem,elite,Elias_James_Corey,Q135171,135,1515,81014,2622.6,29,6,4,Nobel Prize in Chemistry / National Medal of Science / Priestley Medal / Wolf Prize in Chemistry / Guggenheim Fellowship / Franklin Medal
+Frederick Sanger,chem,elite,Frederick_Sanger,Q151564,55,128,93103,8038.5,17,5,13,Copley Medal / Nobel Prize in Chemistry / Albert Lasker Award for Basic Medical Research / Canada Gairdner International Award / Fellow of the Royal Society
+K. Barry Sharpless,chem,elite,K._Barry_Sharpless,Q110925,117,654,76347,458.7,25,5,4,Nobel Prize in Chemistry / Benjamin Franklin Medal / Priestley Medal / Wolf Prize in Chemistry / Guggenheim Fellowship
+Roald Hoffmann,chem,elite,Roald_Hoffmann,Q273279,118,941,55634,2590.0,23,4,13,Nobel Prize in Chemistry / National Medal of Science / Priestley Medal / Guggenheim Fellowship
+Walter Kohn,chem,elite,Walter_Kohn,Q78510,62,227,81907,1622.0,18,3,8,Nobel Prize in Chemistry / National Medal of Science / Guggenheim Fellowship
+Harry Kroto,chem,elite,Harry_Kroto,Q157250,73,563,36042,1198.4,17,2,5,Copley Medal / Nobel Prize in Chemistry
+Ignaz Semmelweis,clinical,mid,Ignaz_Semmelweis,Q59736,3,10,202,32386.8,0,0,0,
+John Ioannidis,clinical,mid,John_Ioannidis,Q6251482,214,1626,269902,8512.6,3,0,0,
+Ben Goldacre,clinical,mid,Ben_Goldacre,Q816499,60,467,17235,3573.5,3,0,0,
+Peter Gotzsche,clinical,mid,Peter_C._G%C3%B8tzsche,Q7173132,97,737,257602,1669.8,0,0,0,
+John Snow,clinical,mid,John_Snow,Q356407,22,73,1702,19875.7,0,0,0,
+Mehmet Oz,clinical,edge,Mehmet_Oz,Q2537149,89,572,34487,108372.2,0,0,0,
+Donald Knuth,cs,elite,Donald_Knuth,Q17457,90,503,62963,21112.0,33,5,16,Turing Award / National Medal of Science / Guggenheim Fellowship / Franklin Medal / Kyoto Prize in Advanced Technology
+Geoffrey Hinton,cs,elite,Geoffrey_Hinton,Q92894,,,,29360.7,23,4,8,Nobel Prize in Physics / Turing Award / Fellow of the Royal Society of Canada / Fellow of the Royal Society
+C. A. R. Hoare,cs,elite,C._A._R._Hoare,Q92602,34,102,13781,391.7,15,3,7,Turing Award / Kyoto Prize in Advanced Technology / Fellow of the Royal Society
+Yoshua Bengio,cs,elite,Yoshua_Bengio,Q3572699,210,841,528971,10628.5,15,3,3,Turing Award / Fellow of the Royal Society of Canada / Fellow of the Royal Society
+Judea Pearl,cs,elite,Judea_Pearl,Q92824,121,578,75762,7011.3,17,2,8,Turing Award / Benjamin Franklin Medal
+Alan Kay,cs,elite,Alan_Kay,Q92742,20,82,4590,7948.0,9,2,5,Turing Award / Kyoto Prize in Advanced Technology
+Richard Stallman,cs,mid,Richard_Stallman,Q7439,27,121,4919,31094.2,12,1,4,MacArthur Fellows Program
+Edsger Dijkstra,cs,elite,Edsger_W._Dijkstra,Q8556,,,,15208.3,7,1,3,Turing Award
+Yann LeCun,cs,elite,Yann_LeCun,Q3571662,157,634,260318,14963.4,12,1,2,Turing Award
+Fei-Fei Li,cs,elite,Fei-Fei_Li,Q18686107,10,17,307,10288.7,5,0,2,
+Linus Torvalds,cs,mid,Linus_Torvalds,Q34253,6,18,968,50069.8,13,0,1,
+Ted Nelson,cs,edge,Ted_Nelson,Q62852,3,5,76,5314.6,2,0,0,
+Shinya Yamanaka,life,elite,Shinya_Yamanaka,Q80917,114,442,109581,6091.3,24,8,5,Breakthrough Prize in Life Sciences / Kyoto Prize in Advanced Technology / Shaw Prize in Life Science and Medicine / Nobel Prize in Physiology or Medicine / Wolf Prize in Medicine / Balzan Prize / Albert Lasker Award for Basic Medical Research / Canada Gairdner International Award
+James Watson,life,elite,James_Watson,Q83333,8,79,491,29617.7,19,6,11,Copley Medal / Nobel Prize in Physiology or Medicine / National Medal of Science / Albert Lasker Award for Basic Medical Research / Canada Gairdner International Award / Guggenheim Fellowship
+Elizabeth Blackburn,life,elite,Elizabeth_Blackburn,Q26321,106,370,48741,4612.8,44,6,6,Nobel Prize in Physiology or Medicine / Benjamin Franklin Medal / Albert Lasker Award for Basic Medical Research / Canada Gairdner International Award / Fellow of the Royal Society of New South Wales / Distinguished Fellow of the Royal Society of New South Wales
+Francis Crick,life,elite,Francis_Crick,Q123280,64,356,41393,20439.3,15,5,7,Copley Medal / Nobel Prize in Physiology or Medicine / Albert Lasker Award for Basic Medical Research / Canada Gairdner International Award / Fellow of the Royal Society
+Barry Marshall,life,mid,Barry_Marshall,Q202136,58,309,25359,7822.9,19,5,4,Nobel Prize in Physiology or Medicine / Lasker-DeBakey Clinical Medical Research Award / Benjamin Franklin Medal / Canada Gairdner International Award / Fellow of the Royal Society
+David Baltimore,life,elite,David_Baltimore,Q234949,162,827,109093,4990.8,15,4,12,Nobel Prize in Physiology or Medicine / Lasker-Koshland Special Achievement Award in Medical Science / National Medal of Science / Canada Gairdner International Award
+Katalin Kariko,life,elite,Katalin_Karik%C3%B3,Q88608397,57,153,24868,26885.8,33,4,3,Nobel Prize in Physiology or Medicine / Lasker-DeBakey Clinical Medical Research Award / Canada Gairdner International Award / Breakthrough Prize in Life Sciences
+E. O. Wilson,life,elite,E._O._Wilson,Q211029,9,10,1234,15021.6,41,3,8,National Medal of Science / Guggenheim Fellowship / Crafoord Prize in Biosciences
+Gertrude Elion,life,elite,Gertrude_B._Elion,Q35703,61,261,15804,3314.0,10,2,5,Nobel Prize in Physiology or Medicine / National Medal of Science
+Marc Tessier-Lavigne,life,edge,Marc_Tessier-Lavigne,Q6755913,149,396,75533,5571.1,9,2,4,Fellow of the Royal Society of Canada / Fellow of the Royal Society
+Craig Mello,life,elite,Craig_Mello,Q206455,63,129,41296,1176.1,7,2,3,Nobel Prize in Physiology or Medicine / Canada Gairdner International Award
+Bruce Ames,life,elite,Bruce_Ames,Q904168,160,619,134468,1065.2,13,2,3,National Medal of Science / Canada Gairdner International Award
+Lynn Margulis,life,elite,Lynn_Margulis,Q234583,54,424,15407,9846.7,14,2,2,National Medal of Science / Guggenheim Fellowship
+Richard Dawkins,life,mid,Richard_Dawkins,Q44461,38,369,10608,72510.4,19,2,2,Fellow of the Royal Society / Fellow of the Royal Society of Literature
+Craig Venter,life,mid,Craig_Venter,Q311003,61,171,17319,6923.5,21,2,2,National Medal of Science / Canada Gairdner International Award
+Kary Mullis,life,edge,Kary_Mullis,Q157224,24,74,41444,23037.7,9,2,0,Nobel Prize in Chemistry / Canada Gairdner International Award
+Stephen Jay Gould,life,mid,Stephen_Jay_Gould,Q180619,47,318,16600,17167.8,22,1,3,MacArthur Fellows Program
+Andrew Wakefield,life,edge,Andrew_Wakefield,Q508568,46,202,9610,37894.9,1,0,1,
+Peter Duesberg,life,edge,Peter_Duesberg,Q65913,67,306,14015,3704.2,0,0,1,
+Aubrey de Grey,life,mid,Aubrey_de_Grey,Q175969,17,128,1183,8453.5,1,0,0,
+Rupert Sheldrake,life,edge,Rupert_Sheldrake,Q349077,20,117,2096,13396.5,0,0,0,
+Piero Anversa,life,edge,Piero_Anversa,Q3903152,120,612,63164,,1,0,0,
+Andrew Wiles,math,elite,Andrew_Wiles,Q184433,20,41,6254,16082.6,19,8,6,Copley Medal / Abel Prize / Wolf Prize in Mathematics / Guggenheim Fellowship / MacArthur Fellows Program / Fellow of the Royal Society / Rolf Schock Prize in Mathematics / The Shaw Prize in Mathematical Sciences
+Terence Tao,math,elite,Terence_Tao,Q295981,108,714,88410,40287.1,27,5,6,Fellow of the Royal Society / Breakthrough Prize in Mathematics / Crafoord Prize in Mathematics / Fields medal / MacArthur Fellows Program
+John Milnor,math,elite,John_Milnor,Q215765,72,263,31051,2676.6,14,4,6,Fields medal / Abel Prize / National Medal of Science / Wolf Prize in Mathematics
+Stephen Smale,math,elite,Stephen_Smale,Q315394,78,241,34531,2646.5,8,3,4,Fields medal / National Medal of Science / Wolf Prize in Mathematics
+John Nash,math,elite,John_Forbes_Nash_Jr.,Q128736,21,105,19277,114104.5,10,2,7,Prize in Economic Sciences in Memory of Alfred Nobel / Abel Prize
+Paul Erdos,math,elite,Paul_Erd%C5%91s,Q173746,115,1306,56783,21296.3,9,2,6,Wolf Prize in Mathematics / Guggenheim Fellowship
+Alexander Grothendieck,math,elite,Alexander_Grothendieck,Q77141,63,181,29572,13563.6,4,2,2,Fields medal / Crafoord Prize in Mathematics
+June Huh,math,elite,June_Huh,Q32538394,42,202,6246,4274.7,5,2,0,Fields medal / MacArthur Fellows Program
+Yitang Zhang,math,edge,Yitang_Zhang,Q13360454,8,19,1031,5688.4,4,2,0,MacArthur Fellows Program / Rolf Schock Prize in Mathematics
+Maryam Mirzakhani,math,elite,Maryam_Mirzakhani,Q1771279,5,15,3137,20983.9,5,1,4,Fields medal
+John Conway,math,elite,John_Horton_Conway,Q268961,58,440,20320,15387.8,5,1,2,Fellow of the Royal Society
+William Thurston,math,elite,William_Thurston,Q333927,54,101,19108,2546.7,6,1,2,Fields medal
+Louis de Branges,math,edge,Louis_de_Branges_de_Bourcia,Q644237,,,,533.4,4,1,1,Guggenheim Fellowship
+Grigori Perelman,math,elite,Grigori_Perelman,Q117346,,,,35920.3,3,1,0,Fields medal
+Shinichi Mochizuki,math,edge,Shinichi_Mochizuki,Q267066,14,29,8447,5420.4,2,0,0,
+Martha Nussbaum,phil,elite,Martha_Nussbaum,Q235470,91,973,51250,13636.1,76,5,2,Balzan Prize / Guggenheim Fellowship / Holberg International Memorial Prize / Kyoto Prize in Arts and Philosophy / Berggruen Prize
+Noam Chomsky,phil,elite,Noam_Chomsky,Q9049,100,1040,94730,168250.8,42,4,8,Guggenheim Fellowship / Fellow of the Royal Society of Canada / Kyoto Prize in Basic Sciences / Benjamin Franklin Medal in Computer and Cognitive Science
+Karl Popper,phil,elite,Karl_Popper,Q81244,,,,33849.2,24,2,7,Kyoto Prize in Arts and Philosophy / Honorary Fellow of the Royal Society Te Apārangi
+Bruno Latour,phil,edge,Bruno_Latour,Q355237,105,699,99548,10317.2,17,2,4,Holberg International Memorial Prize / Kyoto Prize in Arts and Philosophy
+Thomas Kuhn,phil,elite,Thomas_Kuhn,Q184980,31,184,3536,12158.3,4,1,7,Guggenheim Fellowship
+Daniel Dennett,phil,elite,Daniel_Dennett,Q215263,65,471,27981,21673.3,13,1,4,Guggenheim Fellowship
+Judith Butler,phil,edge,Judith_Butler,Q219368,34,163,10691,38198.5,14,1,2,Guggenheim Fellowship
+Michel Foucault,phil,elite,Michel_Foucault,Q44272,142,980,197222,82566.5,0,0,1,
+Jacques Derrida,phil,elite,Jacques_Derrida,Q130631,92,929,44841,33862.0,2,0,1,
+Slavoj Zizek,phil,edge,Slavoj_%C5%BDi%C5%BEek,Q184750,56,736,25682,63235.1,2,0,1,
+Paul Feyerabend,phil,elite,Paul_Feyerabend,Q78497,,,,6438.1,0,0,0,
+Jacques Lacan,phil,edge,Jacques_Lacan,Q169906,49,355,16217,25858.3,0,0,0,
+Edward Witten,physics,elite,Edward_Witten,Q201513,197,555,172103,25447.3,30,8,8,Fields medal / National Medal of Science / Dannie Heineman Prize for Mathematical Physics / Breakthrough Prize in Fundamental Physics / MacArthur Fellows Program / Kyoto Prize in Basic Sciences / ICTP Dirac Medal / Crafoord Prize in Mathematics
+Stephen Hawking,physics,elite,Stephen_Hawking,Q17714,100,422,84321,589267.1,41,8,7,Copley Medal / Wolf Prize in Physics / Dannie Heineman Prize for Mathematical Physics / IOP Dirac Medal / Franklin Medal / Fellow of the Royal Society of Arts / Fellow of the Royal Society / Special Breakthrough Prize in Fundamental Physics
+Roger Penrose,physics,elite,Roger_Penrose,Q193803,87,452,45756,38086.0,30,7,9,Copley Medal / Nobel Prize in Physics / Wolf Prize in Physics / Dannie Heineman Prize for Mathematical Physics / IOP Dirac Medal / Dirac Medal for the Advancement of Physics / Fellow of the Royal Society
+Niels Bohr,physics,elite,Niels_Bohr,Q7085,49,335,14699,61447.9,30,5,21,Copley Medal / Nobel Prize in Physics / Max Planck Medal / Franklin Medal / Honorary Fellow of the Royal Society Te Apārangi
+Albert Einstein,physics,elite,Albert_Einstein,Q937,103,1231,81709,526138.6,20,5,18,Copley Medal / Nobel Prize in Physics / Max Planck Medal / Franklin Medal / Honorary Fellow of the Royal Society Te Apārangi
+Murray Gell-Mann,physics,elite,Murray_Gell-Mann,Q172840,65,242,27542,9392.4,23,4,10,Nobel Prize in Physics / Dannie Heineman Prize for Mathematical Physics / Guggenheim Fellowship / Franklin Medal
+Freeman Dyson,physics,elite,Freeman_Dyson,Q153717,63,446,23727,25937.8,24,4,10,Max Planck Medal / Wolf Prize in Physics / Dannie Heineman Prize for Mathematical Physics / Fellow of the Royal Society
+Steven Weinberg,physics,elite,Steven_Weinberg,Q179282,110,467,69815,9771.7,19,4,6,Nobel Prize in Physics / National Medal of Science / Dannie Heineman Prize for Mathematical Physics / Special Breakthrough Prize in Fundamental Physics
+Werner Heisenberg,physics,elite,Werner_Heisenberg,Q40904,55,418,26427,86574.8,16,2,18,Nobel Prize in Physics / Max Planck Medal
+Fred Hoyle,physics,edge,Fred_Hoyle,Q183397,57,619,18663,8207.8,17,3,5,Balzan Prize / Fellow of the Royal Society / Crafoord Prize in Astronomy
+Julian Schwinger,physics,elite,Julian_Schwinger,Q186465,68,326,30284,5172.0,8,3,4,Nobel Prize in Physics / National Medal of Science / Guggenheim Fellowship
+Ilya Prigogine,physics,mid,Ilya_Prigogine,Q183509,75,960,42496,4212.6,19,2,12,Nobel Prize in Chemistry / Rumford Medal
+Richard Feynman,physics,elite,Richard_Feynman,Q39246,74,509,64245,111775.0,9,2,5,Nobel Prize in Physics / National Medal of Science
+Brian Josephson,physics,edge,Brian_Josephson,Q181363,20,93,6059,2337.2,10,2,2,Nobel Prize in Physics / Fellow of the Royal Society
+Robert Oppenheimer,physics,elite,J._Robert_Oppenheimer,Q132537,7,53,845,579877.8,12,0,6,
+Halton Arp,physics,edge,Halton_Arp,Q453729,30,385,4377,727.1,2,0,2,
+Carlo Rovelli,physics,mid,Carlo_Rovelli,Q1042470,107,750,53110,7216.1,0,0,1,
+Lee Smolin,physics,mid,Lee_Smolin,Q437263,60,320,19540,4868.6,3,0,1,
+Peter Woit,physics,mid,Peter_Woit,Q1710099,12,108,859,1355.4,0,0,0,
+Garrett Lisi,physics,edge,Garrett_Lisi,Q2600403,,,,14.2,0,0,0,
+Paul Samuelson,soc,elite,Paul_Samuelson,Q102454,87,645,61365,10351.9,11,4,12,Prize in Economic Sciences in Memory of Alfred Nobel / National Medal of Science / Guggenheim Fellowship / Honorary Fellow of the Royal Society
+Joseph Stiglitz,soc,elite,Joseph_Stiglitz,Q18430,167,1515,171228,18273.0,26,2,10,Prize in Economic Sciences in Memory of Alfred Nobel / Guggenheim Fellowship
+Gary Becker,soc,elite,Gary_Becker,Q191020,81,389,110407,6217.4,13,2,9,Prize in Economic Sciences in Memory of Alfred Nobel / National Medal of Science
+Milton Friedman,soc,elite,Milton_Friedman,Q47426,64,379,68373,61360.4,11,2,9,Prize in Economic Sciences in Memory of Alfred Nobel / National Medal of Science
+Esther Duflo,soc,elite,Esther_Duflo,Q434509,102,416,76283,18891.4,26,2,5,Prize in Economic Sciences in Memory of Alfred Nobel / MacArthur Fellows Program
+Amos Tversky,soc,elite,Amos_Tversky,Q474333,101,228,242446,8266.2,7,2,3,Guggenheim Fellowship / MacArthur Fellows Program
+Daniel Kahneman,soc,elite,Daniel_Kahneman,Q233950,136,378,306732,32499.5,24,1,8,Prize in Economic Sciences in Memory of Alfred Nobel
+Paul Krugman,soc,elite,Paul_Krugman,Q131112,110,597,86946,29742.2,18,1,3,Prize in Economic Sciences in Memory of Alfred Nobel
+Steven Pinker,soc,elite,Steven_Pinker,Q212730,77,381,46030,34751.8,13,0,4,
+Nassim Taleb,soc,edge,Nassim_Nicholas_Taleb,Q333521,33,167,8755,37649.7,0,0,0,

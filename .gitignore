@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 构建产物（可由 scripts/build.sh 重新生成）
+/output/
+
+# 发布包（可由 scripts/release.sh 重新生成；投递用，不入版本）
+/release/
+
+# 本地草稿
+/_temp/
+
+# 凭据（永不入库）
+.env
+*zenodo_token*
+*.token

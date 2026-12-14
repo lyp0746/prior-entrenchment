@@ -1,0 +1,34 @@
+<h2 class="chapter">附录 C　自我更正台账</h2>
+
+<p class="lead">本附录照录《编码手册》§10 的十三条更正，一条不改：<b>左栏原写法一律留着，右栏写现写法，第三栏写触发证据。</b>台账是 append-only 的（只追加，不改旧行）；本表按条号排，手册原文里第 11 条位于第 10 条之前，属原表次序，此处不动。</p>
+
+<table class="nat">
+<caption class="cap"><b>表 C.1　十三条自我更正（append-only）：原写法、现写法、触发证据</b></caption>
+<thead><tr><th class="l">编号</th><th class="l">原写法</th><th class="l">现写法</th><th class="l">触发证据</th></tr></thead><tbody>
+<tr><td class="l">1</td><td class="l"><code>A_in</code> 用 <code>h</code> 指数</td><td class="l">改用「顶级奖＋院士数」，<code>h</code> 降级为产出量指标</td><td class="l">同批 107 人 <code>rho(h,hon)</code> 仅 +0.40；<code>h</code> 惩罚「少而精」：纳什 h=21／浏览 114,104，艾姆斯 h=160／浏览 1,065</td></tr>
+<tr><td class="l">2</td><td class="l">生命科学存在强倒挂（<code>rho</code>=−0.72）</td><td class="l">该结论撤回：是 <code>h</code> 指标造成的假象</td><td class="l">换 <code>hon</code> 后生命科学 <code>rho</code> 降至 −0.007（n=21）</td></tr>
+<tr><td class="l">3</td><td class="l"><code>Δt</code> 只有一个口径</td><td class="l">拆为 <code>Δt₁</code>／<code>Δt₂</code>／<code>Δt₃</code></td><td class="l">三口径量级差一个数量级（5–32 年 vs 75–121 年）；同案跨区与区内口径相差 46 年</td></tr>
+<tr><td class="l">4</td><td class="l">「越不是剖面研究者越能终身产出」</td><td class="l">改为「剖面性不指向终身产出；在边界上是否持续工作，才是那一栏的读数」（手册原句所用动词本书正文避用）；旧词回收，旧句留档（第 2 章 2.9）</td><td class="l">桑格：剖面但开边，六十五岁干净收尾（非终身产出）；埃利昂：剖面但开边，做到去世前</td></tr>
+<tr><td class="l">5</td><td class="l">倒挂＝误认</td><td class="l"><b>倒挂不是充分条件</b>：<code>h</code> 低可能是「少而精」</td><td class="l">纳什（h=21，浏览 114,104）为反例</td></tr>
+<tr><td class="l">6</td><td class="l">「倒挂度」可作禁区指标（手选 108 人中社科 −0.83、临床 −0.57）</td><td class="l">撤回：大样本（784 人）不复现</td><td class="l">工作领域 P101 分层抽样 784 人，8 学科 × 三层：社科 +0.13、临床 +0.06</td></tr>
+<tr><td class="l">7</td><td class="l">总体 <code>rho</code> 可报</td><td class="l">不可报：总体 +0.20 是分层假象</td><td class="l">分层内 <code>rho</code>：elite −0.07／mid −0.00／edge −0.02；<code>n_top</code> 与 <code>pv</code> 同受 sitelinks 驱动</td></tr>
+<tr><td class="l">8</td><td class="l">残差 #2 可用组浏览中位 10,490</td><td class="l">v2 口径 11,393（<code>h</code> 非空 100 人）；排尺 7 人中位 15,208</td><td class="l">2026-12-14 <code>dataset_n108_v2.csv</code> 复算（append，不改旧行）</td></tr>
+<tr><td class="l">9</td><td class="l"><code>rho(h, hon)</code> = +0.40（n=107）</td><td class="l">v2 口径 +0.35（n=101）；两者同向</td><td class="l">2026-12-14 复算（append）</td></tr>
+<tr><td class="l">10</td><td class="l">784 人读数：总体 +0.20／elite −0.07／mid −0.00／edge −0.02</td><td class="l">二次抽样（2026-12-14）+0.19／−0.07／−0.05／−0.02（n=783）</td><td class="l">Wikidata 为活库，奖项计数与浏览会动；同方向、漂移 ≤0.05。文件 <code>data/pool_v2.json</code>＋<code>pool_v2_summary.csv</code></td></tr>
+<tr><td class="l">11</td><td class="l">硬国家奖 30 人／其中同行奖=0 16 人／对照 14 人（第 19 章引）</td><td class="l">去重后 728 人：硬国家奖 25 人（3.4%）／其中同行奖=0 14 人（56%）／两者兼有 11 人；全样本同行奖=0 占 43.7%</td><td class="l">原数出自未落盘的临时脚本（关键词表更宽，含文学奖与地区奖）；定义收紧后复算：<code>analysis/award_types.py</code> → <code>pool_v2_awards_clean.csv</code>。第 19 章的 30/16/14 与 19-B 的「12% 对 53%」须改</td></tr>
+<tr><td class="l">12</td><td class="l">「<code>duty</code>=2 三行全部 <code>seal</code>≥1；<code>abs</code>=1 三行全部 <code>seal</code>=0」（第 7 章）；「四十一行」一组计数（全书）</td><td class="l">并表后复算（n 41→60）：<code>duty</code>=2 八行里四行 <code>seal</code>≥1；<code>abs</code>=1 四行里三行 <code>seal</code>=0、一行 <code>seal</code>=1（钱学森）；六类、边界、seal≥1、be≥4、force=1、exo=1 等计数全表重算</td><td class="l">2026-12-14 华人 B 表 20 行并回主表、并补三行（杨光先、张颖清、王清任）；<code>analysis/cases_summary.py</code> → <code>data/cases_summary.json</code></td></tr>
+<tr><td class="l">13</td><td class="l">六十行 × 19 栏；缺栏九项（含 <code>A_out</code>、后继出发人数、边的时点）；否证线三十九条可执行／九条暂不可执行（第 20、21 两章）</td><td class="l">六十行 × 22 栏（第 20–22 栏 <code>A_out</code>／<code>be_years</code>／<code>n_successor</code>，一律 <b>C：人工填，可复核，不许当读数用</b>）；缺栏表由九项减到六项；否证线四十条可执行／两条半可执行（14-B、19-A）／六条暂不可执行（12-B、16-B、17-A、17-B、22-B、23-B）</td><td class="l">2026-12-14 <code>analysis/add_columns.py</code> → <code>data/cases_all.csv</code>、<code>analysis/cases_summary.py</code> → <code>data/cases_summary.json</code>；8-A 由「封边之后的 <code>be</code>」无一栏转为可执行</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>《编码手册》§10 十三条（<b>A</b>：手册原文可核，逐条可与本仓数据复算对账）；<b>左栏一律保留原写法，右栏为现写法。</b></div>
+
+<h3 id="secC-1">C.1　哪些是概念改写，哪些是读数更正</h3>
+
+<p>十三条分三类，三类不许混说。<b>第 1–7 条是概念改写</b>：换尺子、撤回倒挂、拆 <code>Δt</code>、改剖面说、倒挂不是充分条件、撤回倒挂度、总体不可报——它们改的是「这句话该怎么说」。<b>第 8–11 条是读数更正</b>：口径换 v2 后的两个数、二次抽样的四个数、奖项定义收紧后的一串数——它们改的是「这个数是多少」。<b>第 12 条是并表后的全表复算</b>：华人 B 表并回主表、并补三行之后，凡是引用旧一组计数的句子全部改写——它同时是读数更正（数变了）与概念改写（两类读数里有一句从「全部」退成「同向」）。<b>第 13 条是补栏后的复算</b>：十九栏变二十二栏，三栏一律 C（人工填，可复核，不许当读数用），缺栏表 9→6，否证线 39／9 的分布改为 40／2／6。</p>
+
+<p>两类混起来读，读者会把一次概念改写当成一次算错，或者把一次算错当成一次理论修正。<b>本书对两类用同一套格式（左栏旧写法留着），但对它们的处置不同：概念改写只看判据，读数更正只看复算。</b></p>
+
+<h3 id="secC-2">C.2　表外的两样东西</h3>
+
+<p>还有两样东西没有进这张表，但读者应当知道它们在哪儿。<b>其一是第 23 章的慎独三层</b>：它是读法，不是更正；<b>其二是第 2 章 2.9 的旧词回收</b>：词留着，所指换了，它本身就是第 4 条的执行现场。两者都按同一规矩办：旧写法不删，新写法另行落笔。</p>
+
+<p>这条规矩的代价写在明处：<b>本书每一处改动都留下两份痕迹，读者读到的是一份不一致的历史。</b>这是故意的——不一致的历史能被检查，整洁的结论不能。</p>
