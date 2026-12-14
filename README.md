@@ -1,124 +1,106 @@
-# 守墓
+# 守墓 · Grave-Keeping
 
-《守墓：先验固化与真善美的排序》 / *Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty*
+**先验固化与真善美的排序**
 
-作者：李毅芃｜版本：2026-12-14｜许可：CC BY 4.0（见 `LICENSE`）
+*Prior Entrenchment and the Order of Truth, Goodness, and Beauty*
 
-> 本仓属作者同一母题的系列之外的一册，尚未并入合集。系列件数、页数与 DOI 以
-> `_zenodo/registry.json` 与 `release/MANIFEST.txt` 为准——**正文与说明里不写死这些数**。
+> **系列**：论外第十三册（系列之外的第十三册；不入合集、不占九书席位）
+> **版本**：2026-12-14　·　6 部分 / 24 章 / 24 图 / 136 表 / 204 节 / 190,826 汉字
+> **付印**：印刷版 372 页 A4　·　电阅版 557 页 B5　·　EPUB 3 / 网页版 / Markdown / 单文件工作台齐备
+> **许可**：正文与图 CC BY 4.0（见 `LICENSE`）　·　**DOI**：**未发布**（暂无 DOI；见下「引用」）
+> **工作台**：`assets/prior-entrenchment-station.html`（单文件、零外链、断网可用）
 
 ---
 
-## 1 这本书做什么
+## 中文
 
-年龄不是解释项，只是先验固化的代理。本书把「科学是年轻人的游戏」拆成可核的机制：
-**强先验 · 单峰 · 封边 · 退场**。
+这本书不主张「科学是年轻人的游戏」，也不把它反过来写成一句励志话。全书六部分、二十四章，做三件事。
 
-- 核心判据一条：**行动集是否扩张**（别人能不能做以前做不到的事）。
-- 核心因变量一个：**退场方式**（六类：开边·终身／开边·收尾／越界·孤立／封边·沉默／单边封边·假性高原／元封边·长尾）。
-- 核心命题两句：**单峰不致命，封边才致命**；**权力不是封边的原因，权力是封边之后仍能看上去在产出的原因**。
-- 排序：**真 → 善 → 美**，顺序不可调换。
+**第一，把年龄还原成代理。** 「科学是年轻人的游戏」是这一门学问里最便宜的一句话——它只要一个出生年就能画一条曲线。本书把这条曲线拆开：封边者十四行全部落在 4、5a、5b 三行之内；`be`≥4 的十一人里没有一个封边。**单峰不致命，封边才致命。**
 
-结论强度不超过证据强度：**A** 一手可核／**B** 稳定公开估计／**C** 稀疏·构造·思辨。
-不报比例（六十例是类型表不是抽样）、不报 p 值、不报检验量、不做因果断言。
+**第二，把「凭什么说一件事做对了」排成有序的一串。** 真＝别人能不能从那出发（面对现实、描述现实、干预现实，判据落在第三段）；善＝真的有人从那出发（学生、工具、讲座三条通道）；美＝出发的人一代代走下去，还在那里（经历时间＋后人还能用）。**顺序不可调换**；把美排在真前、把善排在真前、把美排在善前，各有一行样本对得上。
 
-## 2 书的结构
+**第三，把封边的集体形态与它的权力面写成可核的量。** 守墓靠教材、考试与资格、师承与评审三个装置维持，它量的是建制化滞后的年数（三个 Δt 不可混算：3–14 年／5–32 年／75–121 年，跨区与区内两个口径差 46 年），不量某个人的 `seal`。权力有两个成分、缺一不可：**单方定义权**与**代价转移**；**权力不是封边的原因，权力是封边之后仍能看上去在产出的原因。** 禁区＝低真·低善·高美，而高美由权力授予；它的可测指纹是同一个指标的反向剪刀。
 
-六部分二十四章（章号与节号已冻结，改动只在重排窗口内整体做）：
+**材料。** 一张六十行的手工档案（**类型表，不是抽样**），共 22 栏：入类 42、留白 6（在世）、边界 12（不入六类）；`seal`≥1 十四行；`force`=1 九行且与 `harm` 9/9 同现；`exo`=1 十行（A 截断 8／B 障碍 2）；`cap` 全为 0——**这个零是空栏，不是好消息**。另有两个计量集（108 人两把尺子、784 人分层抽样）：层内 ρ 近零，名气不能代替学术位置。2026-12-14 补三栏（`A_out`、`be_years`、`n_successor`），**一律 C：人工填，可复核，不许当读数用**；缺栏表由九项降到六项。
 
-| 部分 | 章 | 写什么 |
+**不做什么。** 不报比例（六十例是类型表不是抽样）、不报 p 值、不报检验量、**不做因果断言**——一律写方向、相容、不排除。不宣称「必然」「注定」，不写禁词（清单见 `_series/spec/voice.md`）与因果四词。不把 C 级写成定理；结论强度不超过证据强度。在世的六行不编退场方式；被外生截断的八行不入六类；`cap`=2 出编码而非豁免。作者是本书唯一拥有单方定义权的人——按《编码手册》§9.2，他不能拿自己当证据。
+
+## English
+
+This is not a claim that "science is a young man's game", nor the cheerful inverse of it. Six parts, twenty-four chapters, three moves.
+
+**First, reduce age to a proxy.** "Science is a young man's game" is the cheapest sentence in the field: one birth year buys you a curve. The book takes the curve apart. All fourteen sealed rows fall in three of the six classes; none of the eleven rows with more than three boundary-opening events (`be`≥4) is sealed. **A single peak is not fatal; sealing is.**
+
+**Second, order the answers to "what makes a piece of work right".** Truth is whether someone else can start from it (confront, describe, intervene — the criterion sits in the third); goodness is that someone actually does (students, tools, lectures); beauty is that those who start keep walking for generations and are still there (time plus still usable). **The order cannot be swapped** — beauty before truth, goodness before truth, beauty before goodness each have a sample row.
+
+**Third, make the collective form of sealing and its power face measurable.** Grave-keeping is held in place by three devices (textbooks, examinations and credentials, lineage and peer review). Its reading is a span of institutional lag, not a person's `seal`; the three deltas of time must not be mixed (3–14, 5–32, 75–121 years, and two conventions of the same case differ by 46 years). Power has two ingredients, neither dispensable: **unilateral definition rights** and **cost transfer**. **Power is not the cause of sealing; it is the reason sealing can still look productive.** A forbidden zone is low truth, low goodness, high beauty, with the high beauty granted by power; its measurable fingerprint is the reverse pair of scissors on one indicator.
+
+**Material.** One sixty-row hand-coded archive (**a type table, not a sample**), 22 columns: 42 in the six classes, 6 open (living), 12 at the boundary; 14 sealed; 9 rows with `force`=1 and `harm`=1 in 9 of 9; 10 rows with `exo`=1 (8 truncated, 2 obstructed); `cap` all zero — **that zero is an empty cell, not good news**. Two measurement sets (108 individuals, 784 stratified) give within-stratum correlations near zero: fame does not stand in for scholarly position. Three columns added on 2026-12-14 are graded C, human-filled, re-checkable, not to be used as readings; the missing-column table dropped from nine items to six.
+
+**What it does not do.** No proportions, no p-values, no test statistics, **no causal claims** — direction, compatibility and non-exclusion only. No banned words, no four causal words. C-grade claims are never written as theorems; conclusion strength never exceeds evidence strength. The six living rows are left blank rather than assigned an exit; the eight exogenously truncated rows enter neither the six classes nor the sealing judgement; `cap`=2 issues a code rather than an exemption. The author is the one person with unilateral definition rights over this book — by the codebook's §9.2 he cannot serve as his own evidence.
+
+---
+
+## 结构 / Structure
+
+| 部分 | 章 | 内容 |
 |---|---|---|
-| 一　问题：年龄只是代理 | 1–3 | 年龄是代理；峰与边分开；取法与残差 |
-| 二　排序：真导出善，善导出美 | 4–6 | 真（面对现实）；善（交出去的手）；美（时间留下的秩序） |
-| 三　个人：封边 | 7–11 | 强先验；单边封边（seal=1）；元封边（seal=2）；六种走法；本领缺失那一格不该由尺子量 |
-| 四　共同体：守墓 | 12–15 | 守墓的三个装置；三个 Δt；评价体系；断代（exo_type=A） |
-| 五　权力：越界图谱 | 16–19、20 | 定义权与账单；四个尺度；越界图谱（作者本人在图上）；禁区；空格 |
-| 六　可见性：干预与慎独 | 21–24 | 否证与残差；四种干预；慎独；火光 |
+| 一 问题：年龄只是代理 | 1—3 | 年龄是代理；峰与边分开；取法与残差（＋3.10 合看） |
+| 二 排序：真导出善，善导出美 | 4—6 | 真（面对现实）；善（交出去的手）；美（时间留下的秩序）（＋6.9 合看） |
+| 三 个人：封边 | 7—11 | 强先验；单边封边（seal=1）；元封边（seal=2）；六种走法；本领缺失那一格不该由尺子量（＋11.9 合看） |
+| 四 共同体：守墓 | 12—15 | 守墓的三个装置；三个 Δt；评价体系；断代（exo_type=A）（＋15.9 合看） |
+| 五 权力：越界图谱 | 16—20 | 定义权与账单；四个尺度；越界图谱（作者本人在图上）；禁区；空格（＋20.9 合看） |
+| 六 可见性：干预与慎独 | 21—24 | 否证与残差；四种干预；慎独；火光（＋24.10 合看） |
 
-- 每章八段：主提问框 → 场景 → 导论 → 机制 → 表／图 → 反例 → 本章小结 → 一句话带走。
-- 前置四件（题记、导论、术语与符号、路线图）；附录 A–F 六件（判据与编码手册摘要／数据与复现／自我更正台账／越界图谱名录／工具与清单／残差登记）；后置五件。
-- 每章末尾写「本章否证线」；二十四章共四十八条，收成一张总表（第 21 章表 21.1）。
-- 六部分各有一节「合看」（续号，放在该部分末章之末），把该部读数合起来看。
-- 目录源：`source/parts.json`（章节与节标题的唯一来源）；单章源：`source/chNN.html`。
+前置 4 件（题记、导论、术语与符号、路线图）；附录 A—F（判据与编码手册摘要、数据与复现、自我更正台账、越界图谱名录、工具与清单、残差登记）；后置 5 件（结论、参考文献与来源、阅读指南、本系列、后记）。每章八段：主提问框 → 场景 → 导论 → 机制 → 表／图 → 反例 → 本章小结 → 一句话带走；每章末尾写「本章否证线」，全书 48 条（40 可执行／2 半可执行／6 因缺栏暂不可执行），收成第 21 章表 21.1。六部分各有一节「合看」（续号，不改既有节号）。
 
-## 3 真实数据（指针，不写死计数）
+## 四道校次 / Checks
 
-| 文件 | 是什么 |
+```bash
+PY="/d/0_Code/Iris Series/.venv/Scripts/python.exe"
+bash scripts/validate.sh                        # 五项全过
+"$PY" _series/lint/lint.py --item prior-entrenchment   # ok / warn 2
+"$PY" _series/tools/epub_audit.py | grep prior         # 24 0 24 0 0 ok
+bash scripts/build.sh                           # 印刷版 372 页；电阅版 557 页；EPUB 4.2 MB；Markdown 40 件
+```
+
+| 校次 | 实测 |
 |---|---|
-| `data/cases_all.csv` | 六十行手工档案，类型表非抽样；逐栏定义见 `docs/codebook.md` §2.1–§2.2 与附录 A.2 |
-| `data/cases_summary.json` | 由 `analysis/cases_summary.py` 一次算出的全部计数（与正文数字对账的唯一来源） |
-| `data/rows_qid.json` | 108 人计量集（`h`、`pv`、`n_awards`、`n_member`、`n_top`…） |
-| `data/pool_v2.json` | 784 人分层抽样（工作领域 × 三层；只报层内） |
-| `data/pool_v2_awards*.csv` | 奖项按手册 §2.1 的定义收紧后的命中表 |
-| `data/dataset_n108_v2.csv` | 108 人两把尺子（v2 口径） |
+| `scripts/validate.sh` | 五项全过：字数断言（24 章 173,881 汉字，逐章 6,556–8,819）／禁词五词 0、因果四词 0、「显著」0／图链 24 张 PNG 无断引用、0 SVG、0 内联／204 节连号且与 `parts.json` 一致／`cases_summary.json` 与主表现算一致（n=60、列=22、入类 42、留白 6、边界 12） |
+| `_series/lint/lint.py` | 本仓 **ok / warn 2**：仅「同名小节」两条（三条判断句 ×21、本章否证线（写死）×22）——每章固定收尾体例，改名会破章节骨架，**决定保留** |
+| `_series/tools/epub_audit.py` | `prior-entrenchment 24 0 24 0 0 ok`（0 SVG／0 内联／0 缺引用；PNG 头正确且 ≥2 KB） |
+| `scripts/build.sh` | `output/book.pdf` 372 页（书签 38、索引 32 条）；`output/book-ereader.pdf` 557 页；`output/book.epub` 4.2 MB；Markdown 40 件 |
+| `scripts/release.sh` | `release/`：主文件 6 件＋Markdown 目录与 zip＋README／校对清单／CHANGELOG＋`MANIFEST.txt`＋`SHA256SUMS`（76 文件，逐条校验 0 错） |
+
+逐项现值见 `校对清单.md`；版本流水见 `versions/CHANGELOG.md`。
+
+## 复现
+
+```bash
+"$PY" analysis/add_columns.py      # 补三栏 A_out／be_years／n_successor（幂等：已有值不覆盖）
+"$PY" analysis/cases_summary.py    # 主表 → data/cases_summary.json（一次算出全部计数）
+"$PY" analysis/make_figures.py     # 二十四张图（PNG）重绘
+"$PY" analysis/award_types.py      # 奖项按《编码手册》§2.1 收紧：pool_v2_awards*.csv
+```
+
+| 入口 | 是什么 |
+|---|---|
+| `data/cases_all.csv` | 六十行 × 22 栏的手工档案（类型表，不是抽样）；逐栏定义见 `docs/codebook.md` §2.1–§2.2 与附录 A.2 |
+| `data/cases_summary.json` | 由 `analysis/cases_summary.py` 一次算出的全部计数：与正文数字对账的唯一来源（`validate.sh` 第 5 项核它） |
+| `data/rows_qid.json` / `data/dataset_n108_v2.csv` | 108 人两把尺子（`A_out` 取 `pv` 的源） |
+| `data/pool_v2.json` / `pool_v2_summary*.csv` | 784 人分层抽样；总体读数不可报，只报层内 |
+| `data/pool_v2_awards*.csv` / `pool_v2_summary_2.json` | 去重 728 人的奖项结构（硬国家奖 25、同行奖=0 14、全样本 43.7%） |
 | `data/rw_summary.json` | 撤稿库四分计数（不端／诚实勘误／程序说明／重叠） |
 | `data/textbooks.json` | 教材清单（首版年按 C 读） |
+| `docs/codebook.md` | 编码手册：判据、取值、编码六步、自我更正台账 §10（13 条，append-only）、尚缺清单 §11 |
 
-**六十行档案的二十余栏里，有三栏是 2026-12-14 补的**：`A_out`（外行注意力，月均浏览原始数）、
-`be_years`（开边事件的年份）、`n_successor`（后继出发人数）。**三栏一律 C：人工填，可复核，不许当读数用**
-——「无」「未定」「未计」都是没填到，不是零。口径与取值逐条写在第 21 章 21.4、附录 A.2 与 `docs/codebook.md` §2.1。
+改一行档案 → 跑 `cases_summary.py` → 跑 `make_figures.py` → 跑 `scripts/validate.sh`。工作台用 `"$PY" _series/tools/make_station.py prior-entrenchment` 重建，再用 `"$PY" _series/tools/publish_viz.py` 分发（分发后交付目录才是新页）。
 
-编码手册：`docs/codebook.md`（判据、取值、编码六步、自我更正台账 §10、尚缺清单 §11）。
+## 引用 / Cite
 
-## 4 怎么重建
+引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-14 稿）。**本书尚未发布，暂无 DOI**；发布后概念 DOI 与版本 DOI 写入 `CITATION.cff` 与 `_zenodo/registry.json`（当前只在 `unpublished` 留一行占位），本 README 与 `.zenodo.json` 同时回填。
 
-流水线：**source → build → QA → release**。任何一步失败都不进入下一步。
+李毅芃（2026）。*守墓：先验固化与真善美的排序*。独立出版。许可 CC BY 4.0。
 
-```bash
-PY="/d/0_Code/Iris Series/.venv/Scripts/python.exe"      # .env.build 里也写了这一行
-
-bash scripts/build.sh        # 印刷版 PDF → 电子阅读版 PDF → EPUB 3 → Markdown
-bash scripts/validate.sh     # 字数断言 · 禁词 · 图链 · 节号连号 · cases_summary 与正文一致
-bash scripts/release.sh      # release/：主文件 + MANIFEST.txt + SHA256SUMS
-```
-
-单步（薄壳，引擎在 `../_series/tools/bookkit/`；改版式请改引擎，不改各仓脚本）：
-
-```bash
-"$PY" build_book.py --pdf
-"$PY" build_book.py --ereader --pdf
-"$PY" build_epub.py
-"$PY" build_markdown.py
-```
-
-全系列校阅与 EPUB 体检（在工作区根跑）：
-
-```bash
-"$PY" _series/lint/lint.py --item prior-entrenchment
-"$PY" _series/tools/epub_audit.py
-```
-
-## 5 怎么复算
-
-```bash
-"$PY" analysis/add_columns.py        # 补三栏 A_out / be_years / n_successor（幂等：已有值不覆盖）
-"$PY" analysis/cases_summary.py      # 主表 → data/cases_summary.json（一次算出全部计数）
-"$PY" analysis/make_figures.py       # 二十四张图（PNG）重绘
-```
-
-- 换一个编码员／改一行档案：改 `data/cases_all.csv` → 跑 `cases_summary.py` → 跑 `make_figures.py` → 跑 `scripts/validate.sh`。
-- `scripts/validate.sh` 会核对：章数与逐章字数、禁词五词与因果四词、图链与 PNG、节号连号并与 `parts.json` 一致、
-  `cases_summary.json` 与主表现算一致、正文里的关键数字锚点还在。
-
-## 6 纪律（写死在仓里）
-
-1. `source/` 是唯一正文来源；`output/`、`release/` 是派生产物，永不手改。
-2. 编号冻结：已发布的章号、节号、附录字母，只在重排窗口内整体改；新节用续号并登记 `parts.json`。
-3. 禁止词（必然／注定／不可避免／无法消除／死路）与因果四词（导致／决定／证明／必然）零出现；不写「显著」，不报 p 值。
-4. 自我更正 append-only：`docs/codebook.md` §10 与附录 C 只追加、不改旧行（左栏旧写法一律留着）。
-5. 在世的六行不编退场方式；`exo_type=A` 不入六类；`cap=2` 出编码而非豁免（本样本零行）。
-6. 凭据不入库：Zenodo token 放 `~/.zenodo_token` 或 `ZENODO_TOKEN`；仓库里不出现 token。
-
-## 7 目录
-
-```
-source/        书源（chNN.html · front_* · appendix_* · back_* · parts.json · book.json）
-data/          数据（档案、计量集、汇总）
-analysis/      脚本（add_columns.py · cases_summary.py · make_figures.py · award_types.py）
-assets/        图（charts/*.png）与样式（css/）
-docs/          编码手册 codebook.md
-scripts/       build.sh · validate.sh · release.sh
-versions/      CHANGELOG.md（版本流水，日期即版本）
-interactive/   工作台素材
-校对清单.md     逐项现值与判据
-```
+Li Yipeng (2026). *Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty*. Independently published. CC BY 4.0.
