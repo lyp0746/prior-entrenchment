@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-14 稿；研究纲领（《带代价的判定：五条》的现实化），尚未发布，DOI 待预留后回填（见 _zenodo/registry.json）。"
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-14 稿；研究纲领（《带代价的判定：五条》的现实化）。版本 DOI 10.5281/zenodo.25203645，概念 DOI 10.5281/zenodo.25203644。"
 type: book
 title: "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty"
 abstract: >-
@@ -41,6 +41,13 @@ preferred-citation:
   date-released: "2026-12-14"
   version: "2026-12-14"
   license: CC-BY-4.0
+  identifiers:
+    - type: doi
+      value: "10.5281/zenodo.25203644"
+      description: "概念 DOI（Concept DOI）"
+    - type: doi
+      value: "10.5281/zenodo.25203645"
+      description: "版本 DOI（Version DOI，2026-12-14）"
 references:
   - type: book
     title: "真空球：把理想一条条抽掉，看真实世界先塌在哪里——四轴、四开关与七区的反向分类 / The Vacuum Sphere"

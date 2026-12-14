@@ -99,7 +99,7 @@ bash scripts/build.sh                           # 印刷版 372 页；电阅版 
 
 ## 引用 / Cite
 
-引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-14 稿）。**本书尚未发布，暂无 DOI**；发布后概念 DOI 与版本 DOI 写入 `CITATION.cff` 与 `_zenodo/registry.json`（当前只在 `unpublished` 留一行占位），本 README 与 `.zenodo.json` 同时回填。
+引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-14 稿）。已发布 2026-12-14：概念 DOI `10.5281/zenodo.25203644`，版本 DOI `10.5281/zenodo.25203645`（见 `CITATION.cff` 与 `_zenodo/registry.json`）。
 
 李毅芃（2026）。*守墓：先验固化与真善美的排序*。独立出版。许可 CC BY 4.0。
 

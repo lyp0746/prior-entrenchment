@@ -136,7 +136,7 @@
    "scheme": "custom"
   }
  ],
- "notes": "研究纲领（《带代价的判定：五条》的现实化）；系列之外的第十三册，与《真空球》同类，不进合集。六部分二十四章；附录 A–F 共 6 件；图 24 张（PNG）。本版 2026-12-14，未发布；DOI 待预留。时间线：全系列以 2026 年为叙事时间线；公开记录不可核的条目按 C 级读。 概念 DOI 待预留：related_identifiers 的 isVersionOf 一项是占位（10.5281/zenodo.PENDING），预留后回填，不发布前不改动。",
+ "notes": "研究纲领（《带代价的判定：五条》的现实化）；系列之外的第十三册，与《真空球》同类，不进合集。已发布 2026-12-14：版本 DOI 10.5281/zenodo.25203645，概念 DOI 10.5281/zenodo.25203644。六部分二十四章；附录 A–F 共 6 件；图 24 张（PNG）。时间线：全系列以 2026 年为叙事时间线；公开记录不可核的条目按 C 级读。",
  "license": "CC-BY-4.0",
  "upload_type": "publication",
  "publication_type": "book",
@@ -158,7 +158,7 @@
    "scheme": "url"
   },
   {
-   "identifier": "10.5281/zenodo.PENDING",
+   "identifier": "10.5281/zenodo.25203644",
    "relation": "isVersionOf",
    "resource_type": "publication",
    "scheme": "doi"

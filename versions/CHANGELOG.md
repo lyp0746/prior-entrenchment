@@ -158,3 +158,11 @@
 - `source/book.json` 的 `abstract` 195 → 520 字。
 - `scripts/release.sh` 加 `assets/svg/cover.svg → release/prior-entrenchment-cover.svg`。
 - 重建：印刷版 373 页（+1 封面页）／电子阅读版；release 重发 12 件（含 cover.svg）；GitHub tag `2026-12-14` 重打（旧 release 与 tag 已删）。
+
+## 2026-12-15　Zenodo 发布（2026-12-14 版）
+
+- 首次发布：记录 25203645；版本 DOI `10.5281/zenodo.25203645`，概念 DOI `10.5281/zenodo.25203644`。
+- 上传 15 件（去重了 2 个中文名副本：守墓.html＝prior-entrenchment-station.html、校对清单.md＝proofreading-checklist.md）。
+- 元数据：rights cc-by-4.0、subjects 12、related_identifiers 5（isVersionOf → 概念 DOI）；`*` 0；version 2026-12-14。
+- 脚本：`_zenodo/publish_prior_entrenchment.py`（照 publish_graph_fracture.py）；发布记录 `_zenodo/published_prior-entrenchment-2026-12-14.json`。
+- 回填：`.zenodo.json`（isVersionOf 换概念 DOI）、`CITATION.cff`（identifiers）、`README.md`、`_zenodo/registry.json` 与 `REGISTRY.md`。
