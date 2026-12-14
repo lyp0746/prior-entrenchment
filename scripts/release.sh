@@ -21,6 +21,9 @@ copy output/book.epub         "$REL/$BASE.epub"
 copy output/book.html         "$REL/$BASE.html"
 copy output/book-ereader.html "$REL/$BASE-ereader.html"
 copy output/markdown/book.md  "$REL/$BASE.md"
+# 工作台（单文件）：ASCII 名（GitHub 资产用）与中文名（交付目录用）同源两份
+copy assets/$BASE-station.html "$REL/$BASE-station.html"
+copy assets/$BASE-station.html "$REL/守墓.html"
 
 if [ -d output/markdown ]; then
   mkdir -p "$REL/$BASE-markdown"; cp -r output/markdown/. "$REL/$BASE-markdown/"
@@ -37,6 +40,7 @@ fi
 
 copy README.md         "$REL/README.md"
 copy 校对清单.md        "$REL/校对清单.md"
+copy 校对清单.md        "$REL/proofreading-checklist.md"   # ASCII 名：GitHub 资产用（与中文名同源）
 copy versions/CHANGELOG.md "$REL/CHANGELOG.md"
 
 # 页数：从 PDF 里数（不手抄）
@@ -72,8 +76,10 @@ $BASE.epub          EPUB 3（24 张 PNG，无 SVG／无内联）
 $BASE.html          网页版（单文件，图已 base64 内联）
 $BASE.md            合并 Markdown
 $BASE-markdown/     分文件 Markdown
+$BASE-station.html  单文件工作台（读／图／沙盘／裁决／问；断网可用）
 README.md           书的结构、怎么重建、怎么复算
 校对清单.md          逐项现值与判据
+proofreading-checklist.md  同上（ASCII 名，GitHub 资产用）
 CHANGELOG.md        版本流水（versions/CHANGELOG.md 副本）
 MANIFEST.txt        本清单
 SHA256SUMS          逐文件 SHA256

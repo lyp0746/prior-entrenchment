@@ -138,3 +138,16 @@
 - **六部分各一节「合看」（续号，不改既有节号）**：3.10、6.9、11.9、15.9、20.9、24.10，各 392–527 汉字（≤800）；`parts.json` 六章 sections 各增一条。正文节数 198 → **204**。
 - **四张图改为可复算的实数据图**：图 21-1（三档＋按部分实数两幅）、图 22-1（四格实数：be／seal／force×harm／duty）、图 23-1（十四行封边者按 force 的 7／7 两栏与行名）、图 24-1（本书实物实数：章／节／表／图／否证线／档案行与栏／更正／残差）；四张图注均标等级（读数 A、分类 C）。
 - 字数：正文 169,828 → **173,881**（24 章逐章 6,556–8,819）；附录 8,594；全书合计 190,826 汉字。
+
+## 2026-12-14　归类改正：守墓＝《带代价的判定：五条》的现实化（研究纲领）
+
+- **归类六处**（不改章号与节号，不动论证）：
+  1. 交付目录：`论外·第十三册/守墓….pdf` → `研究纲领（1本）/`，目录改名 `研究纲领（2本）`，`论外·第十三册/` 删空（交付目录侧，不入仓）。
+  2. `作品总目录.html`：删「论外·第十三册（1 件）」小节，守墓卡片并入「研究纲领（2 件）」；题头改为「…两部研究纲领（《真空球》《守墓》）、一件论外·连接件（《隔验》）…」。
+  3. `AGENTS.md` §1：论外 5→4（粗码、裂图、真空球〔同时为研究纲领〕、隔验）；新增一行「研究纲领（2 件）：真空球、守墓（《带代价的判定：五条》的现实化）」；项目符号句同步。
+  4. `source/back_series.html`：小标题「二　论外三册与连接件」→「二　论外与研究纲领」；正文「本书为论外第十三册」→「本书为《带代价的判定：五条》的现实化（研究纲领），与《真空球》同类：同样不入合集、不入 registry」。
+  5. `README.md` 题头系列行 → 研究纲领（《带代价的判定：五条》的现实化；与《真空球》同类）；`.zenodo.json` 的 `notes` 与 `description` 中西尾段同步。
+  6. `_zenodo/registry.json` 的 `unpublished` 行：类「论外（未入册）」→「研究纲领（未发布）」，补「归属」一句。
+- **Zenodo 元信息（本地，不发布）**：`creators` 改 `person_or_org` 格式；补 RDM 字段 `rights`（cc-by-4.0）、`languages`（zho／eng）、`resource_type`（publication-book）；`related_identifiers` 2 → 5 条（isSupplementedBy GitHub／isPartOf series-workspace／isVersionOf 概念 DOI 占位 `10.5281/zenodo.PENDING`／references `PROGRAM.md`／references 真空球 10.5281/zenodo.24977558）；`keywords` 38 → **68**；`subjects` 10 → **12**。`CITATION.cff` 补 `preferred-citation` 与两条 `references`（真空球＋PROGRAM.md）。
+- `scripts/release.sh`：release/ 增 `prior-entrenchment-station.html`（ASCII，GitHub 资产用）与 `守墓.html`（中文名，交付目录同源），并入 MANIFEST 与 SHA256SUMS。
+- 重建与校验：`release.sh` → 印刷版 372 页、电阅版 557 页；`validate.sh` 五项全过；`lint --item prior-entrenchment` ok / warn 2（体例两条）。

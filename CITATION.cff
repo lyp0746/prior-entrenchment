@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-14 稿；尚未发布，DOI 待预留后回填（见 _zenodo/registry.json）。"
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-14 稿；研究纲领（《带代价的判定：五条》的现实化），尚未发布，DOI 待预留后回填（见 _zenodo/registry.json）。"
 type: book
 title: "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty"
 abstract: >-
@@ -30,3 +30,31 @@ keywords:
   - "否证线"
   - "证据等级"
   - "可复现"
+  - "研究纲领"
+  - "programme"
+preferred-citation:
+  type: book
+  title: "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty"
+  authors:
+    - family-names: "李"
+      given-names: "毅芃"
+  date-released: "2026-12-14"
+  version: "2026-12-14"
+  license: CC-BY-4.0
+references:
+  - type: book
+    title: "真空球：把理想一条条抽掉，看真实世界先塌在哪里——四轴、四开关与七区的反向分类 / The Vacuum Sphere"
+    authors:
+      - family-names: "李"
+        given-names: "毅芃"
+    date-released: "2026-12-08"
+    version: "2026-12-08"
+    doi: "10.5281/zenodo.24977558"
+    notes: "同类研究纲领（系列之外的第十二册）；本书与它共用「只给方向与可改的把手、不做因果断言」的写法。"
+  - type: generic
+    title: "带代价的判定：五条（_series/spec/PROGRAM.md）"
+    authors:
+      - family-names: "李"
+        given-names: "毅芃"
+    notes: "本书是这份 C 级方法规程的现实化（研究纲领）；规程本身不属论文序列。"
+    url: "https://github.com/lyp0746/series-workspace/blob/main/_series/spec/PROGRAM.md"
