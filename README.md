@@ -5,7 +5,7 @@
 *Prior Entrenchment and the Order of Truth, Goodness, and Beauty*
 
 > **系列**：研究纲领——**《带代价的判定：五条》的现实化**（系列之外的第十三册；与《真空球》同类；不入合集、不占九书席位）
-> **版本**：2026-12-14　·　6 部分 / 24 章 / 24 图 / 136 表 / 204 节 / 190,826 汉字
+> **版本**：2026-12-16（v2）　·　7 部分 / 28 章 / 28 图 / 155 表 / 236 节 / 223,351 汉字
 > **付印**：印刷版 372 页 A4　·　电阅版 557 页 B5　·　EPUB 3 / 网页版 / Markdown / 单文件工作台齐备
 > **许可**：正文与图 CC BY 4.0（见 `LICENSE`）　·　**DOI**：**未发布**（暂无 DOI；见下「引用」）
 > **工作台**：`assets/prior-entrenchment-station.html`（单文件、零外链、断网可用）
@@ -14,7 +14,7 @@
 
 ## 中文
 
-这本书不主张「科学是年轻人的游戏」，也不把它反过来写成一句励志话。全书六部分、二十四章，做三件事。
+这本书不主张「科学是年轻人的游戏」，也不把它反过来写成一句励志话。全书七部分、二十八章，做三件事。
 
 **第一，把年龄还原成代理。** 「科学是年轻人的游戏」是这一门学问里最便宜的一句话——它只要一个出生年就能画一条曲线。本书把这条曲线拆开：封边者十四行全部落在 4、5a、5b 三行之内；`be`≥4 的十一人里没有一个封边。**单峰不致命，封边才致命。**
 
@@ -52,6 +52,7 @@ This is not a claim that "science is a young man's game", nor the cheerful inver
 | 四 共同体：守墓 | 12—15 | 守墓的三个装置；三个 Δt；评价体系；断代（exo_type=A）（＋15.9 合看） |
 | 五 权力：越界图谱 | 16—20 | 定义权与账单；四个尺度；越界图谱（作者本人在图上）；禁区；空格（＋20.9 合看） |
 | 六 可见性：干预与慎独 | 21—24 | 否证与残差；四种干预；慎独；火光（＋24.10 合看） |
+| 七 文学与美学：第三领域的下界 | 25—28 | 理论接口（下界 S5、M=1、六核心导出）；中国线；西方线（后现代陷阱）；纲领合拢（终章） |
 
 前置 4 件（题记、导论、术语与符号、路线图）；附录 A—F（判据与编码手册摘要、数据与复现、自我更正台账、越界图谱名录、工具与清单、残差登记）；后置 5 件（结论、参考文献与来源、阅读指南、本系列、后记）。每章八段：主提问框 → 场景 → 导论 → 机制 → 表／图 → 反例 → 本章小结 → 一句话带走；每章末尾写「本章否证线」，全书 48 条（40 可执行／2 半可执行／6 因缺栏暂不可执行），收成第 21 章表 21.1。六部分各有一节「合看」（续号，不改既有节号）。
 
@@ -61,16 +62,16 @@ This is not a claim that "science is a young man's game", nor the cheerful inver
 PY="/d/0_Code/Iris Series/.venv/Scripts/python.exe"
 bash scripts/validate.sh                        # 五项全过
 "$PY" _series/lint/lint.py --item prior-entrenchment   # ok / warn 2
-"$PY" _series/tools/epub_audit.py | grep prior         # 24 0 24 0 0 ok
-bash scripts/build.sh                           # 印刷版 372 页；电阅版 557 页；EPUB 4.2 MB；Markdown 40 件
+"$PY" _series/tools/epub_audit.py | grep prior         # 29 0 29 0 0 ok
+bash scripts/build.sh                           # 印刷版 431 页；电阅版 661 页；EPUB 5.1 MB；Markdown 44 件
 ```
 
 | 校次 | 实测 |
 |---|---|
-| `scripts/validate.sh` | 五项全过：字数断言（24 章 173,881 汉字，逐章 6,556–8,819）／禁词五词 0、因果四词 0、「显著」0／图链 24 张 PNG 无断引用、0 SVG、0 内联／204 节连号且与 `parts.json` 一致／`cases_summary.json` 与主表现算一致（n=60、列=22、入类 42、留白 6、边界 12） |
-| `_series/lint/lint.py` | 本仓 **ok / warn 2**：仅「同名小节」两条（三条判断句 ×21、本章否证线（写死）×22）——每章固定收尾体例，改名会破章节骨架，**决定保留** |
-| `_series/tools/epub_audit.py` | `prior-entrenchment 24 0 24 0 0 ok`（0 SVG／0 内联／0 缺引用；PNG 头正确且 ≥2 KB） |
-| `scripts/build.sh` | `output/book.pdf` 372 页（书签 38、索引 32 条）；`output/book-ereader.pdf` 557 页；`output/book.epub` 4.2 MB；Markdown 40 件 |
+| `scripts/validate.sh` | 五项全过：字数断言（28 章 204,311 汉字，逐章 6,507–8,921）／禁词五词 0、因果四词 0、「显著」0／图链 28 张 PNG 无断引用、0 SVG、0 内联／236 节连号且与 `parts.json` 一致／`cases_summary.json` 与主表现算一致（n=60、列=22、入类 42、留白 6、边界 12） |
+| `_series/lint/lint.py` | 本仓 **ok / warn 2**：仅「同名小节」两条（三条判断句 ×24、本章否证线（写死）×24）——每章固定收尾体例，改名会破章节骨架，保留 |
+| `_series/tools/epub_audit.py` | `prior-entrenchment 29 0 29 0 0 ok`（0 SVG／0 内联／0 缺引用；PNG 头正确且 ≥2 KB） |
+| `scripts/build.sh` | `output/book.pdf` 431 页；`output/book-ereader.pdf` 661 页；`output/book.epub` 5.1 MB；Markdown 44 件 |
 | `scripts/release.sh` | `release/`：主文件 6 件＋Markdown 目录与 zip＋README／校对清单／CHANGELOG＋`MANIFEST.txt`＋`SHA256SUMS`（76 文件，逐条校验 0 错） |
 
 逐项现值见 `校对清单.md`；版本流水见 `versions/CHANGELOG.md`。
@@ -93,13 +94,14 @@ bash scripts/build.sh                           # 印刷版 372 页；电阅版 
 | `data/pool_v2_awards*.csv` / `pool_v2_summary_2.json` | 去重 728 人的奖项结构（硬国家奖 25、同行奖=0 14、全样本 43.7%） |
 | `data/rw_summary.json` | 撤稿库四分计数（不端／诚实勘误／程序说明／重叠） |
 | `data/textbooks.json` | 教材清单（首版年按 C 读） |
-| `docs/codebook.md` | 编码手册：判据、取值、编码六步、自我更正台账 §10（13 条，append-only）、尚缺清单 §11 |
+| `docs/codebook.md` | 编码手册：判据、取值、编码六步、自我更正台账 §10（14 条，append-only）、尚缺清单 §11（含 2026-12-16 一行：六核心 6/6） |
+| `data/works.csv` | 作品层编码（46 行 × 9 栏，C；每行 fact 为 B）；复算 `analysis/works_summary.py` → `data/works_summary.json` |
 
 改一行档案 → 跑 `cases_summary.py` → 跑 `make_figures.py` → 跑 `scripts/validate.sh`。工作台用 `"$PY" _series/tools/make_station.py prior-entrenchment` 重建，再用 `"$PY" _series/tools/publish_viz.py` 分发（分发后交付目录才是新页）。
 
 ## 引用 / Cite
 
-引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-14 稿）。已发布 2026-12-14：概念 DOI `10.5281/zenodo.25203644`，版本 DOI `10.5281/zenodo.25203645`（见 `CITATION.cff` 与 `_zenodo/registry.json`）。
+引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-16 稿，v2）。v1 已发布 2026-12-14（版本 DOI `10.5281/zenodo.25203645`，概念 DOI `10.5281/zenodo.25203644`）；v2 由新版本发布，概念 DOI 不变，版本 DOI 见记录页与 `_zenodo/registry.json`。
 
 李毅芃（2026）。*守墓：先验固化与真善美的排序*。独立出版。许可 CC BY 4.0。
 

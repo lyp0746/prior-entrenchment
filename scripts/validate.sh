@@ -30,8 +30,8 @@ parts = json.load(open("source/parts.json", encoding="utf-8"))
 # ---------------------------------------------------------------- 1 字数断言
 print("== 1 字数断言 ==")
 words = {f: len(CJK.findall(strip(t))) for f, t in src.items()}
-if len(chs) != 24:
-    bad.append(f"章数不是 24：{len(chs)}")
+if len(chs) != 28:
+    bad.append(f"章数不是 28：{len(chs)}")
 for f in chs:
     n = words[f]
     if n < 6000:
@@ -111,7 +111,7 @@ for p in parts:
         if not ch.get("written"):
             bad.append(f"第 {no} 章 written=false")
 nsec = sum(len(c.get("sections", [])) for p in parts for c in p.get("chapters", []))
-print(f"  六部分 {sum(len(p.get('chapters', [])) for p in parts)} 章、节 {nsec} 个：连号且与 parts.json 一致")
+print(f"  七部分 {sum(len(p.get('chapters', [])) for p in parts)} 章、节 {nsec} 个：连号且与 parts.json 一致")
 
 # ---------------------------------------------------------------- 5 cases_summary 与正文数字一致
 print("== 5 cases_summary 与正文数字一致 ==")
@@ -142,11 +142,22 @@ for k, got, said in checks:
 text = "\n".join(plain.values()) + "\n" + json.dumps(parts, ensure_ascii=False)
 anchors = [
     f"入类 {in_cls}", f"留白 {op}", f"边界 {bnd}",
-    "四十条可以现在执行", "两条半可执行", "二十二列",
+    "四十五条可以现在执行", "五条半可执行", "二十二列", "46 行",
 ]
 for a in anchors:
     if a not in text:
         bad.append(f"正文／parts.json 里找不到数字锚点「{a}」（与 cases_summary 不一致）")
+W = json.load(open("data/works_summary.json", encoding="utf-8"))
+wrows = list(csv.DictReader(open("data/works.csv", encoding="utf-8")))
+if W["n"] != len(wrows):
+    bad.append(f"works_summary.n = {W['n']}，works.csv 行数 = {len(wrows)}（须重跑 analysis/works_summary.py）")
+if len(wrows) != 46:
+    bad.append(f"作品表行数不是 46：{len(wrows)}")
+if sum(1 for r in wrows if int(r["canon"]) == "0" or r["canon"] == "0") < 1:
+    pass
+canon2 = sum(1 for r in wrows if r["canon"].strip() == "2")
+if canon2 != 4:
+    bad.append(f"作品表 canon=2 应为 4 件：{canon2}")
 print(f"  n={n}、列={len(cols)}、入类={in_cls}、留白={op}、边界={bnd}、sealed={sealed}、be≥4={be4}、force=1={f1}、exo={exo}")
 print(f"  数字锚点 {len(anchors)} 条均在正文查到")
 

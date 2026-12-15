@@ -73,7 +73,7 @@ cat > "$REL/MANIFEST.txt" <<EOF
 ========================================
 $BASE-print.pdf     印刷版 PDF（页数 $PAGES）
 $BASE-ereader.pdf   电子阅读版 PDF（B5，页数 $PAGES_B5）
-$BASE.epub          EPUB 3（24 张 PNG，无 SVG／无内联）
+$BASE.epub          EPUB 3（28 张 PNG＋封面，无 SVG／无内联）
 $BASE.html          网页版（单文件，图已 base64 内联）
 $BASE.md            合并 Markdown
 $BASE-markdown/     分文件 Markdown
@@ -87,7 +87,7 @@ SHA256SUMS          逐文件 SHA256
 
 页面数为构建期实数（上列 print PDF），不手抄。
 不含：analysis/ 脚本的一份拷贝（脚本在仓库里）、data/ 原始数据、source/ 源文件、*.py。
-数据与脚本入口：analysis/{add_columns.py, cases_summary.py, make_figures.py}；数据 data/{cases_all.csv, cases_summary.json}。
+数据与脚本入口：analysis/{add_columns.py, cases_summary.py, works_summary.py, make_figures.py}；数据 data/{cases_all.csv, cases_summary.json, works.csv, works_summary.json}。
 EOF
 
 # 清单自检：目录里未列出的文件补进 MANIFEST（清单与实物不许不一致）

@@ -28,14 +28,14 @@
 <tr><td class="l">4</td><td class="l">图链缺失</td><td class="l">0；路径书根相对 <code>assets/charts/</code></td></tr>
 <tr><td class="l">5</td><td class="l">内联 SVG</td><td class="l">0（EPUB 前须 PNG）</td></tr>
 <tr><td class="l">6</td><td class="l">悬空章／节引用</td><td class="l">0；手册引用统一前缀《编码手册》</td></tr>
-<tr><td class="l">7</td><td class="l">章节号与节号</td><td class="l">24 章连号；各章节号连号无空号</td></tr>
+<tr><td class="l">7</td><td class="l">章节号与节号</td><td class="l">28 章连号；各章节号连号无空号</td></tr>
 <tr><td class="l">8</td><td class="l">汉字数</td><td class="l">每章 ≥6,000（目标 6,500–7,500）</td></tr>
 <tr><td class="l">9</td><td class="l">正文出现的研究过程</td><td class="l">0（过程只进附录与台账）</td></tr>
 <tr><td class="l">10</td><td class="l">附录单节字数</td><td class="l">≤1,200 字（正文段，不含表）</td></tr>
 <tr><td class="l">11</td><td class="l">标签闭合</td><td class="l">0 错（栈比对）</td></tr>
 <tr><td class="l">12</td><td class="l">重复段落（≥80 字）</td><td class="l">0（跨文件）</td></tr>
 </tbody></table>
-<div class="datasrc"><b>数据来源：</b>本仓 <code>校对清单.md</code>（<b>A</b>：文件可核）；禁词与因果词表取《系列文风》（<code>_series/spec/voice.md</code>）与《编码手册》§0.2。第 7–8 项的现值为「24 章」「每章 6,000 字以上」。</div>
+<div class="datasrc"><b>数据来源：</b>本仓 <code>校对清单.md</code>（<b>A</b>：文件可核）；禁词与因果词表取《系列文风》（<code>_series/spec/voice.md</code>）与《编码手册》§0.2。第 7–8 项的现值为「28 章」「每章 6,000 字以上」。</div>
 
 <h3 id="secE-3">E.3　交付清单</h3>
 
@@ -56,3 +56,20 @@
 <p><b>其二，表 21.2 那种「残差四项」的表式。</b>偏差方向、量级、已采取的减法、复现条件，四栏缺一不可；估不出来的量级写明「未估」，<b>不许写一个看起来专业的区间</b>。</p>
 
 <p><b>其三，台账的左栏。</b>凡改动，旧写法不删、新写法另起一行、第三条写触发证据。<b>这三样都不需要这本书的结论，任何一份研究都能用。</b></p>
+
+<h3 id="secE-5">E.5　与《真空球》的术语对照</h3>
+
+<p>第七部与《真空球》《区分的语言》共用五个词；同名不同物要先对照，否则跨书引用时会互相借尺度。<b>对照只做「指哪一个」，不做「等于」；每对都给出原文位置。</b></p>
+
+<table class="nat">
+<caption class="cap"><b>表 E.5　本书与《真空球》的五对术语：各指什么、在哪一格、别混成什么</b></caption>
+<thead><tr><th class="l">本书词</th><th class="l">《真空球》词</th><th class="l">各指什么（一句）</th><th class="l">原文位置</th><th class="l">别混成</th></tr></thead><tbody>
+<tr><td class="l"><code>seal</code>（封边级别 0／1／2）</td><td class="l">S4b 锁定迟滞</td><td class="l">本书：一个人面对已独立复现结果的认不认（<code>seal</code>=1 单边、2 元封边）；《真空球》：<span class="s">ρ</span>&gt;1、<span class="s">θ</span>&gt;θ*、A=1 时的锁定区</td><td class="l">《编码手册》§3.2；《真空球》·ZONES.md S4b</td><td class="l">把 <code>seal</code> 当 S4b（前者按一生判，后者按系统状态判）</td></tr>
+<tr><td class="l"><code>be</code>（开边事件数）</td><td class="l">行动集扩张</td><td class="l">同一条判据的两种写法：别人能不能做以前做不到的事</td><td class="l">《编码手册》§3.1；第 3 章</td><td class="l">把 <code>be</code> 当产出量（<code>be</code> 不是篇数）</td></tr>
+<tr><td class="l"><code>duty</code>＋<code>abs</code>（俗务类型与被吸收）</td><td class="l"><span class="s">ρ</span>（反身增益）</td><td class="l">本书：俗务两型在码率上同向、在开边上反向，且看是否被配偶或他人吸收；《真空球》：码→世界→码的环增益，阈值 1</td><td class="l">《编码手册》§3.5；《真空球》§1.5、§2.1</td><td class="l">把 <code>duty</code> 当 <span class="s">ρ</span> 的代理（<span class="s">ρ</span> 是反馈增益，俗务是时间分配）</td></tr>
+<tr><td class="l">真／善／美（有序）</td><td class="l">上界／中段／下界（S1／S2—S4／S5）</td><td class="l">本书：一条判据在三个时间尺度上的三次读数，顺序不可调换；《真空球》：可不可比的坐标，S5 为下界（M=1）</td><td class="l">第 6 章 §6.3；《真空球》§2.4、第 3 章 §3.1—§3.2</td><td class="l">把真善美对成上中下界（两者量的是不同的东西；上下不是高低）</td></tr>
+<tr><td class="l"><code>Δt</code>（三个时间差）</td><td class="l"><span class="s">θ</span>（快慢比）</td><td class="l">本书：<code>Δt₁</code> 3–14 年、<code>Δt₂</code> 5–32 年、<code>Δt₃</code> 75–121 年，计的是建制化滞后；《真空球》：<span class="s">τ</span><sub>slow</sub>／<span class="s">τ</span><sub>fast</sub>，阈值 <span class="s">θ</span>*</td><td class="l">《编码手册》§5.2；《真空球》§1.5、§2.1</td><td class="l">把 <code>Δt</code> 当 <span class="s">θ</span>（前者是年数，后者是比值）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>左两列为两书原文（<b>B</b>：可逐条回查）；「各指什么」与「别混成」为本书读法（<b>C</b>）。<b>本表只做对照，不做换算：同名不同物的一律不合算。</b>另补一条：本书与《真空球》都用 <span class="s">R</span>，但前者（本书第 25 章）借《区分的语言》第 18 章的谱各向异性 <span class="s">R(G)=λ<sub>n</sub>/λ<sub>2</sub></span>，与基模型的反身映射 <span class="s">R</span> 同名不同物（第 28 章 §28.1 已注）。</div>
+
+<p><b>一句总纪律：</b>跨书引用只借「位置」与「判据」，不借「量」。<b>指着同一个词不等于量同一件事</b>；凡要合用两个词，先在表 E.5 找一行，找不到就写 N/A。</p>

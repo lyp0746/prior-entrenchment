@@ -848,12 +848,12 @@ def fig20_1():
 # ---------------------------------------------------------------- 图 21-1 ~ 24-1
 
 def fig21_1():
-    """图 21-1　左：四十八条否证线 24×2 的三档落位；右：按部分的条数（实数，可复算）。"""
+    """图 21-1　左：五十六条否证线 28×2 的三档落位；右：按部分的条数（实数，可复算）。"""
     RED = {("12", "B"), ("16", "B"), ("17", "A"), ("17", "B"), ("22", "B"), ("23", "B")}
-    AMBER = {("14", "B"), ("19", "A")}
+    AMBER = {("14", "B"), ("19", "A"), ("27", "A"), ("28", "A"), ("28", "B")}
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(14.4, 5.6), dpi=160,
                                  gridspec_kw={"width_ratios": [3.4, 1]})
-    for i in range(24):
+    for i in range(28):
         ch = str(i + 1)
         for j, sfx in enumerate(("A", "B")):
             k = (ch, sfx)
@@ -866,20 +866,21 @@ def fig21_1():
             ax.add_patch(plt.Rectangle((i - .44, 1 - j - .38), .88, .76,
                                        facecolor=fc, edgecolor=ec, lw=.9))
             ax.text(i, 1 - j, f"{ch}-{sfx}", ha="center", va="center", fontsize=6.0, color=tc)
-    ax.set_xlim(-0.7, 23.7); ax.set_ylim(-0.75, 1.75)
-    ax.set_xticks(range(24))
-    ax.set_xticklabels([str(i + 1) for i in range(24)], fontsize=7.6)
+    ax.set_xlim(-0.7, 27.7); ax.set_ylim(-0.75, 1.75)
+    ax.set_xticks(range(28))
+    ax.set_xticklabels([str(i + 1) for i in range(28)], fontsize=6.8)
     ax.set_yticks([1, 0]); ax.set_yticklabels(["A 线", "B 线"], fontsize=9)
     ax.set_xlabel("章", fontsize=9.5)
-    ax.set_title("图 21-1　四十八条否证线：24 章 × 2 条\n灰＝可执行 40；浅黄＝半可执行 2（14-B、19-A）；红＝因缺栏不可执行 6",
-                 fontsize=10.0)
+    ax.set_title("图 21-1　五十六条否证线：28 章 × 2 条\n灰＝可执行 45；浅黄＝半可执行 5（14-B、19-A、27-A、28-A、28-B）；红＝因缺栏不可执行 6",
+                 fontsize=9.6)
     for sp in ax.spines.values():
         sp.set_visible(False)
     ax.tick_params(length=0)
 
     # 右幅：按部分的实数（由上面的分类直接点算，可复算）
     parts = [("一\n1–3 章", 1, 3), ("二\n4–6 章", 4, 6), ("三\n7–11 章", 7, 11),
-             ("四\n12–15 章", 12, 15), ("五\n16–20 章", 16, 20), ("六\n21–24 章", 21, 24)]
+             ("四\n12–15 章", 12, 15), ("五\n16–20 章", 16, 20), ("六\n21–24 章", 21, 24),
+             ("七\n25–28 章", 25, 28)]
     ys = range(len(parts))
     ex, am, no = [], [], []
     for _, a, b in parts:
@@ -901,7 +902,7 @@ def fig21_1():
         bx.text(ex[i] + am[i] + no[i] + 0.2, i, f"{ex[i]}/{am[i]}/{no[i]}", va="center", fontsize=7.6)
     bx.set_yticks(list(ys)); bx.set_yticklabels([p[0] for p in parts], fontsize=7.8)
     bx.invert_yaxis()
-    bx.set_xlim(0, 14)
+    bx.set_xlim(0, 15)
     bx.set_xlabel("条数（实/半/不可）", fontsize=8.8)
     bx.set_title("右　按部分：实数点算", fontsize=9.6)
     bx.legend(fontsize=7, loc="lower right", frameon=False)
@@ -1030,7 +1031,7 @@ def fig24_1():
     items = [
         ("章", len(chs)), ("节", n_sec), ("表", n_tab), ("图", n_fig),
         ("否证线", n_line), ("档案行", len(rows)),
-        ("档案栏", len(rows[0].keys())), ("自我更正（《编码手册》§10）", 13),
+        ("档案栏", len(rows[0].keys())), ("自我更正（《编码手册》§10）", 14),
         ("残差（§8）", 3),
     ]
     labels = [a for a, _ in items]
@@ -1045,13 +1046,198 @@ def fig24_1():
     ax.set_xlim(0, max(vals) + 24)
     ax.set_xlabel("件数（逐项可复算）", fontsize=9.5)
     ax.set_title("图 24-1　能交出去的东西：本书自己的实物与实数\n"
-                 "留过程（桑格 35 本笔记，1944–1983，A）· 留否证线（48 条：40 可执行／2 半／6 不可执行）· 留回归条件（附录 F：五种）",
+                 "留过程（桑格 35 本笔记，1944–1983，A）· 留否证线（56 条：45 可执行／5 半／6 不可执行）· 留回归条件（附录 F：五种）",
                  fontsize=10.2)
     ax.grid(alpha=.15, ls=":", axis="x")
     fig.text(0.5, 0.01, "复算：章／节／表／图／否证线由 source/ 点算；档案行与栏由 data/cases_all.csv 点算（A）；"
              "「三件交接物」的划分为本书构造（C）。", ha="center", fontsize=8.2, color="#555")
     plt.tight_layout(rect=(0, 0.04, 1, 1))
     out = os.path.join(ROOT, "assets", "charts", "fig24_1.png")
+    plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
+
+
+# ------------------------------------------------------------------ 第七部（ch25–ch28）四图
+
+def _works():
+    return list(csv.DictReader(open(os.path.join(ROOT, "data", "works.csv"), encoding="utf-8")))
+
+
+def _year_of(era):
+    """把 era 字段粗转成公元年（只用于排时间轴，C：示意）。"""
+    s = era.replace("—", "-").replace("–", "-").strip()
+    if "前" in s:
+        digits = "".join(ch for ch in s.split("前")[1] if ch.isdigit())
+        if "世纪" in s:
+            c = int(digits[:1]) if digits else 6
+            return -(c * 100)
+        return -int(digits or 500)
+    if "世纪" in s:
+        d = "".join(ch for ch in s if ch.isdigit())
+        c = int(d[:2]) if len(d) >= 2 else int(d or 10)
+        return c * 100 - 50
+    head = s.split("-")[0]
+    d = "".join(ch for ch in head if ch.isdigit())
+    if not d:
+        return 1900
+    return int(d[:4])
+
+
+def fig25_1():
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(12.6, 5.6), dpi=160,
+                                   gridspec_kw={"width_ratios": [1.25, 1]})
+    # 左：七区阶梯（自上而下 S0→S5）
+    zones = [
+        ("S0　真空球形鸡", "怎么切都一样", "#718096"),
+        ("S1　上界（统计力学）", "κ>1 · 容量击穿", "#2b6cb0"),
+        ("S2　选择", "σ>1（约定区）", "#38a169"),
+        ("S3　反身", "ρ>1、θ≤θ*", "#d69e2e"),
+        ("S4a　反馈迟滞", "ρ>1、θ>θ*、A=0（可互换）", "#dd6b20"),
+        ("S4b　锁定迟滞", "ρ>1、θ>θ*、A=1（不可互换）", "#dd6b20"),
+        ("S5　下界（文学／美学）", "M=1 · 并列 · 无共同量度", "#c53030"),
+    ]
+    n = len(zones)
+    for i, (name, sig, col) in enumerate(zones):
+        y = n - 1 - i
+        ax.add_patch(plt.Rectangle((0.06, y - 0.34), 0.80, 0.68, fc="#f7fafc",
+                                   ec=col, lw=1.6))
+        ax.text(0.09, y + 0.12, name, fontsize=9.6, fontweight="bold", va="center")
+        ax.text(0.09, y - 0.18, sig, fontsize=8.0, va="center", color="#4a5568")
+    ax.annotate("上界", xy=(0.02, n - 1.7), xytext=(0.02, n - 1.7), fontsize=8.6,
+                color="#2b6cb0", ha="center", va="center")
+    ax.annotate("下界", xy=(0.02, 0.2), xytext=(0.02, 0.2), fontsize=8.6,
+                color="#c53030", ha="center", va="center")
+    ax.text(0.5, -0.95, "本书四站：人层封边 seal（第8—10章）→ 共同体守墓·Δt（第12—14章）\n"
+                        "→ 作品层范本 canon（第26—27章）→ 下界 S5 并列（第25章）",
+            fontsize=8.2, ha="center", color="#2d3748")
+    ax.text(0.5, -1.55, "上下是可不可比，不是高低（《真空球》第3章 §3.1–3.2）",
+            fontsize=7.8, ha="center", color="#555")
+    ax.set_xlim(0, 0.94); ax.set_ylim(-1.9, n - 0.2); ax.axis("off")
+    ax.set_title("左：七区的阶梯（《真空球》§2.3／第3章）", fontsize=9.6)
+
+    # 右：六分量 → 六核心（表 25.2 的图）
+    pairs = [("Π　切法", "看见", "S"), ("K　容量与预算", "记住", "S"),
+             ("T　时间算子", "跟上", "S"), ("π　选择压力", "选择", "S"),
+             ("M　语义层", "讲述", "S"), ("R　反身映射", "临界", "C")]
+    for i, (left, right, src) in enumerate(pairs):
+        y = len(pairs) - 1 - i
+        col = "#c53030" if src == "C" else "#2b6cb0"
+        ax2.text(0.02, y, left, fontsize=9.2, va="center")
+        ax2.annotate("", xy=(0.42, y), xytext=(0.31, y),
+                     arrowprops=dict(arrowstyle="->", color=col, lw=1.6))
+        ax2.text(0.46, y, right, fontsize=10.6, va="center", fontweight="bold", color=col)
+        ax2.text(0.70, y, ("基模型 S" if src == "S" else "本书构造 C"), fontsize=7.6,
+                 va="center", color="#555")
+    ax2.text(0.02, -1.05, "去掉 X（可观察状态）后剩六个分量；对应为本书读法（C）。\n"
+                          "前五对可回查《真空球》THEORY §1；第六对（临界—R）是本书构造，不写成定理。",
+             fontsize=7.8, color="#444")
+    ax2.set_xlim(0, 1); ax2.set_ylim(-1.5, len(pairs) - 0.2); ax2.axis("off")
+    ax2.set_title("右：六分量 → 六核心（表 25.2）", fontsize=9.6)
+
+    fig.text(0.5, 0.01, "等级：左幅为《真空球》原文（B／C，转引）；右幅前五对为转引（C，本书读法），第六对为本书构造（C）。",
+             ha="center", fontsize=8.0, color="#555")
+    plt.tight_layout(rect=(0, 0.04, 1, 1))
+    out = os.path.join(ROOT, "assets", "charts", "fig25_1.png")
+    plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
+
+
+def _timeline(ax, rows, title):
+    cmap = {"0": "#38a169", "1": "#dd6b20", "2": "#c53030"}
+    for r in rows:
+        x = _year_of(r["era"])
+        y = int(r["be"]) + (0.12 if r["canon"] == "2" else 0)
+        ax.scatter(x, y, s=46 + 60 * int(r["canon"]), c=cmap[r["canon"]],
+                   edgecolors="black", linewidths=.5, alpha=.9, zorder=3)
+        ax.annotate(r["work"], (x, y), fontsize=6.4, xytext=(3, 3),
+                    textcoords="offset points", color="#2d3748")
+    ax.set_xlabel("公元年（粗转，仅排先后，C）", fontsize=8.6)
+    ax.set_ylabel("作品层开边 be（C）", fontsize=8.6)
+    ax.set_yticks([0, 1, 2]); ax.set_ylim(-0.4, 2.75)
+    ax.grid(alpha=.18, ls=":", axis="both")
+    ax.set_title(title, fontsize=9.6)
+
+
+def fig26_1():
+    rows = [r for r in _works() if r["line"] == "中"]
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(12.6, 5.4), dpi=160,
+                                   gridspec_kw={"width_ratios": [1.7, 1]})
+    _timeline(ax, rows, "左：中国线十四件（作品层编码，data/works.csv，C；事实 B）")
+    from collections import Counter
+    c = Counter(r["canon"] for r in rows)
+    labs = ["canon=0\n未定本", "canon=1\n成范本", "canon=2\n唯一格式"]
+    vals = [c.get("0", 0), c.get("1", 0), c.get("2", 0)]
+    cols = ["#38a169", "#dd6b20", "#c53030"]
+    ax2.bar(labs, vals, color=cols, edgecolor="black", linewidth=.5)
+    for i, v in enumerate(vals):
+        ax2.text(i, v + 0.1, str(v), ha="center", fontsize=9)
+    ax2.set_ylabel("件数", fontsize=8.6)
+    ax2.set_title("右：十四件的作品层封边（canon）", fontsize=9.6)
+    ax2.grid(alpha=.15, ls=":", axis="y")
+    fig.text(0.5, 0.01, "等级：作品层编码为本书构造（C，人工判）；每件事实为可核记录（B）。十四件只作类型示例，不作抽样。",
+             ha="center", fontsize=8.0, color="#555")
+    plt.tight_layout(rect=(0, 0.04, 1, 1))
+    out = os.path.join(ROOT, "assets", "charts", "fig26_1.png")
+    plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
+
+
+def fig27_1():
+    rows = [r for r in _works() if r["line"] in ("西", "类型", "合流")]
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(12.6, 5.4), dpi=160,
+                                   gridspec_kw={"width_ratios": [1.7, 1]})
+    _timeline(ax, rows, "左：西方线二十件＋类型八件＋合流四件（data/works.csv，C；事实 B）")
+    from collections import Counter
+    groups = [("西", "#2b6cb0"), ("类型", "#805ad5"), ("合流", "#718096")]
+    bottoms = [0, 0, 0]
+    keys = ["0", "1", "2"]
+    for gi, (ln, _) in enumerate(groups):
+        c = Counter(r["canon"] for r in rows if r["line"] == ln)
+        for k, col in zip(keys, ["#38a169", "#dd6b20", "#c53030"]):
+            ax2.bar(gi, c.get(k, 0), bottom=bottoms[gi], color=col,
+                    edgecolor="black", linewidth=.4, label=k if gi == 0 else None)
+            bottoms[gi] += c.get(k, 0)
+    ax2.set_xticks(range(3)); ax2.set_xticklabels(["西 20", "类型 8", "合流 4"], fontsize=8.8)
+    ax2.set_ylabel("件数", fontsize=8.6)
+    ax2.legend(title="canon", fontsize=7.4, title_fontsize=7.6)
+    ax2.set_title("右：三条线各自的作品层封边", fontsize=9.6)
+    ax2.grid(alpha=.15, ls=":", axis="y")
+    fig.text(0.5, 0.01, "等级：作品层编码为本书构造（C，人工判）；每件事实为可核记录（B）。三线只作类型示例，不作抽样。",
+             ha="center", fontsize=8.0, color="#555")
+    plt.tight_layout(rect=(0, 0.04, 1, 1))
+    out = os.path.join(ROOT, "assets", "charts", "fig27_1.png")
+    plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
+
+
+def fig28_1():
+    fig, ax = plt.subplots(figsize=(12.2, 5.8), dpi=160)
+    ax.set_xlim(0, 10); ax.set_ylim(0, 6); ax.axis("off")
+    # 三阶段环
+    stage = ["一、旧范式固化\n余威犹在", "二、后起之秀\n漫长抗争（中间相）", "三、权威消亡\n新派全盛", "四、新派也\n开始固化"]
+    pos = [(1.4, 4.4), (4.2, 4.9), (7.0, 4.4), (8.9, 2.4)]
+    for i, ((x, y), lab) in enumerate(zip(pos, stage)):
+        ax.text(x, y, lab, fontsize=9.2, ha="center", va="center",
+                bbox=dict(boxstyle="round,pad=0.45", fc="#edf2f7", ec="#4a5568", lw=1))
+    arrows = [((2.4, 4.65), (3.3, 4.8)), ((5.4, 4.8), (6.0, 4.65)),
+              ((7.6, 4.0), (8.6, 3.1))]
+    for a, b in arrows:
+        ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="->", color="#4a5568", lw=1.4))
+    ax.text(9.05, 3.55, "循环 ↓ 回到第一格", fontsize=8.0, color="#555")
+
+    # 两临界点
+    ax.annotate("", xy=(1.3, 2.2), xytext=(1.3, 3.6), arrowprops=dict(arrowstyle="->", color="#c53030", lw=1.4))
+    ax.text(1.5, 2.85, "β1：临界点一（旧范式开始松动）", fontsize=8.4, color="#c53030")
+    ax.annotate("", xy=(6.4, 2.2), xytext=(6.4, 3.6), arrowprops=dict(arrowstyle="->", color="#c53030", lw=1.4))
+    ax.text(6.6, 2.85, "β2：临界点二（新派全盛）", fontsize=8.4, color="#c53030")
+    ax.plot([1.3, 6.4], [2.2, 2.2], color="#c53030", lw=2)
+    ax.text(3.85, 1.85, "中间相：一段，不是一个点（β2/β1 = λ_n/λ_2，命题 18.1）",
+            fontsize=9.0, ha="center", color="#c53030")
+
+    # 六量×一序
+    ax.text(0.3, 0.95, "六量（基模型六分量 → 六核心）：Π 看见｜K 记住｜T 跟上｜π 选择｜M 讲述｜R 临界",
+            fontsize=8.8, color="#2d3748")
+    ax.text(0.3, 0.45, "一序（《守墓》给的是序，不是给六量分三维）：真 → 善 → 美　（同一把尺在三个时间尺度上的读数）",
+            fontsize=8.8, color="#2d3748")
+    ax.text(0.3, 5.55, "图：两临界点之间的一段 · 三阶段循环 · 六量 × 一序（本书构造 C，不写成定理）",
+            fontsize=9.4, fontweight="bold")
+    out = os.path.join(ROOT, "assets", "charts", "fig28_1.png")
     plt.savefig(out, dpi=200); plt.close(fig); print("saved", out)
 
 
@@ -1079,3 +1265,7 @@ if __name__ == "__main__":
     fig22_1()
     fig23_1()
     fig24_1()
+    fig25_1()
+    fig26_1()
+    fig27_1()
+    fig28_1()

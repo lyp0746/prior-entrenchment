@@ -116,3 +116,20 @@
 <p><b>为什么这两道办法要写在「判据」的附录里，而不是写在正文。</b>因为它们是编码的防错，不是结论的一部分。正文只写结论；<b>谁判的、判的时候两方说了什么、分歧有没有留档——那是附录的事</b>（《编码手册》§0.1）。</p>
 
 <p><b>两法各挡一种错。</b>对抗性文本挡的是「编码员只找支持结论的那段文本」；同行投票挡的是「同一个人两次判都有同一个盲区」。<b>两法都不挡「取人时就已经挑好了」——那一条归残差（附录 F R-1）。</b></p>
+
+<h3 id="secA-8">A.8　作品层字段（与两处登记）</h3>
+
+<p>人层二十二栏之外，本书另有作品层九栏（<code>data/works.csv</code>，46 行；编码为 <b>C</b>，每行 <code>fact</code> 为可核事实 <b>B</b>）。<b>两把量法不混算</b>：人层的单位是一个人的一生，作品层的单位是一件作品从被开出到被定本的那一段（第 25 章 §25.5、第 28 章 §28.5）。</p>
+
+<table class="nat">
+<caption class="cap"><b>表 A.8　作品层九栏：代号、取值与判据</b></caption>
+<thead><tr><th class="l">栏</th><th class="l">取值</th><th class="l">判据</th></tr></thead><tbody>
+<tr><td class="l"><code>wid</code>／<code>work</code>／<code>line</code>／<code>era</code></td><td class="l">编号（W01—W46）／作品名／线（中·西·类型·合流）／期</td><td class="l">公开记录（B）</td></tr>
+<tr><td class="l"><code>be</code></td><td class="l">0／1／2</td><td class="l">作品层开边：别人能不能做以前做不到的事（同 §3.1 一把尺）</td></tr>
+<tr><td class="l"><code>canon</code></td><td class="l">0 未定本／1 入范本（选本·教本）／2 定为唯一合法形式或唯一读法</td><td class="l">看教本目录、选本目录、考纲；「唯一」是 2 的必要条件</td></tr>
+<tr><td class="l"><code>dev</code></td><td class="l">选本／教材／考试／学院／出版／奖项／—（可多值，用＋连）</td><td class="l">靠哪个装置定在那里；无装置写「—」</td></tr>
+<tr><td class="l"><code>fact</code>／<code>grade</code></td><td class="l">一句可核事实／等级</td><td class="l">逐行标 <b>B</b>（公开记录）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>作品层九栏为本书构造（<b>C</b>）；判据同《编码手册》§3.1 与第 13 章 §13.5；复算 <code>analysis/works_summary.py</code> → <code>data/works_summary.json</code>。</div>
+
+<p><b>两处登记（本节另记两条，供后查）：</b>一，<b>六核心与基模型六分量：6/6</b>（2026-12-16，第 25 章 §25.4 补出「临界↔R」论证，C；前五对为转引读法，第六对为本书构造，不写成定理）；此前 5/6 的讨论只在提示词里，无正文实体。二，<b>「第三领域」只作坐标名、不作实体</b>：《真空球》第 34 章表 34.3 第 3 条已停用该词（B）；本部标题沿用，正文只在 25.1 作坐标义使用。</p>
