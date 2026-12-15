@@ -10,6 +10,7 @@ BASE="${BASE:-prior-entrenchment}"
 
 echo "== 构建最新产物 =="
 bash scripts/build.sh >/dev/null
+"$PY" scripts/write_readme_numbers.py
 
 REL="$ROOT/release"
 rm -rf "$REL"; mkdir -p "$REL"

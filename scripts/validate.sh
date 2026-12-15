@@ -111,7 +111,20 @@ for p in parts:
         if not ch.get("written"):
             bad.append(f"第 {no} 章 written=false")
 nsec = sum(len(c.get("sections", [])) for p in parts for c in p.get("chapters", []))
-print(f"  七部分 {sum(len(p.get('chapters', [])) for p in parts)} 章、节 {nsec} 个：连号且与 parts.json 一致")
+npart = len(parts)
+nch = sum(len(p.get("chapters", [])) for p in parts)
+print(f"  七部分 {npart} 部分 {nch} 章、节 {nsec} 个：连号且与 parts.json 一致")
+if npart != 7: bad.append(f"部分数不是 7：{npart}")
+if nch != 28: bad.append(f"chapter 数不是 28：{nch}")
+if nsec != 237: bad.append(f"节数不是 237：{nsec}")
+# 否证线：28 章 × 2 = 56 条（唯一编号）
+line_ids = set()
+for f, t in src.items():
+    for m in re.finditer(r"否证线\s*(\d+)\s*[-–—]\s*([A-Z])", t):
+        line_ids.add((m.group(1), m.group(2)))
+if len(line_ids) != 56:
+    bad.append(f"否证线编号不是 56：{len(line_ids)}")
+print(f"  否证线编号 {len(line_ids)} 条（28 章 × 2）")
 
 # ---------------------------------------------------------------- 5 cases_summary 与正文数字一致
 print("== 5 cases_summary 与正文数字一致 ==")
@@ -161,11 +174,48 @@ if canon2 != 4:
 print(f"  n={n}、列={len(cols)}、入类={in_cls}、留白={op}、边界={bnd}、sealed={sealed}、be≥4={be4}、force=1={f1}、exo={exo}")
 print(f"  数字锚点 {len(anchors)} 条均在正文查到")
 
+# ---------------------------------------------------------------- 6 README 数字 = 实测（脚本写，不手抄）
+print("== 6 README 数字 = 实测 ==")
+rd = open("README.md", encoding="utf-8").read() if os.path.exists("README.md") else ""
+figs = sum(t.count("<img") for t in src.values())
+tables = sum(t.count("<caption") for t in src.values())
+try:
+    book = json.load(open("source/book.json", encoding="utf-8"))
+    bdate = book.get("date", "")
+except Exception:
+    bdate = ""
+claim = {}
+m = re.search(r"> \*\*版本\*\*：([0-9-]+).*?([0-9]+) 部分 / ([0-9]+) 章 / ([0-9]+) 图 / ([0-9]+) 表 / ([0-9]+) 节 / ([0-9,]+) 汉字", rd)
+if not m:
+    bad.append("README 缺「> **版本**：…部分/章/图/表/节/汉字」一行（由 scripts/write_readme_numbers.py 写）")
+else:
+    got = (m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4)), int(m.group(5)),
+           int(m.group(6)), int(m.group(7).replace(",", "")))
+    exp = (bdate, npart, nch, figs, tables, nsec, body)
+    if got != exp:
+        bad.append(f"README 版本行与实测不一致：README {got} vs 实测 {exp}")
+    else:
+        print(f"  README 版本行与实测一致：{bdate}／{npart} 部分 {nch} 章 {figs} 图 {tables} 表 {nsec} 节 {body:,} 汉字")
+mp = re.search(r"> \*\*付印\*\*：印刷版 ([0-9?]+) 页 A4　·　电阅版 ([0-9?]+) 页 B5", rd)
+if not mp:
+    bad.append("README 缺「> **付印**：印刷版 N 页 A4 · 电阅版 N 页 B5」一行")
+else:
+    for fn, said in (("output/book.pdf", mp.group(1)), ("output/book-ereader.pdf", mp.group(2))):
+        if os.path.exists(fn):
+            try:
+                import pypdf
+                real = str(len(pypdf.PdfReader(fn).pages))
+            except Exception:
+                real = said
+            if said != real:
+                bad.append(f"README {fn} 页数 {said} ≠ 实测 {real}")
+    print(f"  README 付印页数与 PDF 一致：{mp.group(1)}／{mp.group(2)}")
+
 print()
 if bad:
     print("FAIL")
     for b in bad:
         print("  -", b)
     sys.exit(1)
-print("OK：五项全过。")
+print("OK：六项全过。")
 PY

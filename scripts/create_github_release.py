@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""守墓 v3（tag 2026-12-17）GitHub release：全仓只留一个 tag／一个 release，13 件 ASCII 资产。"""
+"""守墓 2026-12-19 GitHub release：全仓只留一个 tag／一个 release，13 件 ASCII 资产。"""
 import os, subprocess, sys
 import requests
 
@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GIT = os.environ.get("GIT_BIN", r"D:\Git\cmd\git.exe")
 REPO = "lyp0746/prior-entrenchment"
 BOOK = "守墓"
-DATE = "2026-12-17"
+DATE = "2026-12-19"
 ASSETS = [
     ("release/prior-entrenchment-print.pdf", "prior-entrenchment-print.pdf"),
     ("release/prior-entrenchment-ereader.pdf", "prior-entrenchment-ereader.pdf"),
@@ -45,11 +45,24 @@ def api(tok, method, url, extra_headers=None, **kw):
 def main():
     tag = DATE
     base = f"https://api.github.com/repos/{REPO}"
-    body = ("《守墓》v3 发布包（2026-12-17）。第 4 章补「梦」一段；七处旧数字更正；"
-            "发布包只留读者 13 件（新增 RELEASE-NOTES.md）。七部分 28 章；否证线 56 条；印刷版 433 页。"
+    body = ("《守墓》2026-12-19 发布包。第 22 章新增 22.10「拒绝麻木的三条路径：痛苦、好奇与敬畏、自觉悲悯」"
+            "（组织层容许反对者；否证线并入 22-B）；25.3 增「三家参照」框；题眼：前二十九件＝中庸、本书＝慎独；"
+            "14.4 宗派化机制；17、28.2、1 章各补。七部分 28 章；正文 206,467 汉字；节 237；否证线 56；"
+            "印刷版 438 页 A4／电阅版 657 页 B5。读者资产 13 件（不含 CHANGELOG、校对清单、CITATION.cff）。"
             "本仓只保留这一个 tag 与这一个 release。\n\n"
-            "概念 DOI：10.5281/zenodo.25203644；本版版本 DOI：10.5281/zenodo.25244434。")
+            "概念 DOI：10.5281/zenodo.25203644；本版版本 DOI：10.5281/zenodo.25248823。")
     tok = get_token()
+    # 删掉其它 release（只留最新一个）
+    for page in (1, 2):
+        rl = api(tok, "GET", f"{base}/releases", params={"per_page": 100, "page": page})
+        if rl.status_code != 200:
+            break
+        for rel0 in rl.json():
+            if rel0.get("tag_name") != tag:
+                d0 = api(tok, "DELETE", f"{base}/releases/{rel0['id']}")
+                print("[del release]", rel0.get("tag_name"), d0.status_code)
+        if len(rl.json()) < 100:
+            break
     r = api(tok, "GET", f"{base}/releases/tags/{tag}")
     if r.status_code == 200:
         rel = r.json(); print("[reuse]", tag, rel["id"])

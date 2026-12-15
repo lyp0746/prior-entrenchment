@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-17 稿（v3）；研究纲领（《带代价的判定：五条》的现实化）。版本 DOI 10.5281/zenodo.25244434，概念 DOI 10.5281/zenodo.25203644。"
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-19 稿；研究纲领（《带代价的判定：五条》的现实化）。版本 DOI 10.5281/zenodo.25248823，概念 DOI 10.5281/zenodo.25203644。"
 type: book
 title: "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty"
 abstract: >-
@@ -15,8 +15,8 @@ authors:
     alias: "Li Yipeng"
     email: "1610369302@qq.com"
     affiliation: "独立研究者 / Independent Researcher"
-date-released: "2026-12-17"
-version: "2026-12-17"
+date-released: "2026-12-19"
+version: "2026-12-19"
 url: https://github.com/lyp0746/prior-entrenchment
 license: CC-BY-4.0
 keywords:
@@ -43,31 +43,34 @@ preferred-citation:
   authors:
     - family-names: "李"
       given-names: "毅芃"
-  date-released: "2026-12-17"
-  version: "2026-12-17"
+  date-released: "2026-12-19"
+  version: "2026-12-19"
   license: CC-BY-4.0
   identifiers:
     - type: doi
       value: "10.5281/zenodo.25203644"
       description: "概念 DOI（Concept DOI）"
     - type: doi
+      value: "10.5281/zenodo.25248823"
+      description: "版本 DOI（Version DOI，2026-12-19）"
+    - type: doi
       value: "10.5281/zenodo.25244434"
-      description: "版本 DOI（Version DOI，2026-12-17，v3）"
+      description: "上一版版本 DOI（Version DOI，2026-12-17）"
     - type: doi
       value: "10.5281/zenodo.25241926"
-      description: "上一版版本 DOI（Version DOI，2026-12-16，v2）"
+      description: "上一版版本 DOI（Version DOI，2026-12-16）"
     - type: doi
       value: "10.5281/zenodo.25203645"
-      description: "上一版版本 DOI（Version DOI，2026-12-14，v1）"
+      description: "上一版版本 DOI（Version DOI，2026-12-14）"
 references:
   - type: book
     title: "真空球：把理想一条条抽掉，看真实世界先塌在哪里——四轴、四开关与七区的反向分类 / The Vacuum Sphere"
     authors:
       - family-names: "李"
         given-names: "毅芃"
-    date-released: "2026-12-08"
-    version: "2026-12-08"
-    doi: "10.5281/zenodo.24977558"
+    date-released: "2026-12-18"
+    version: "2026-12-18"
+    doi: "10.5281/zenodo.25246410"
     notes: "同类研究纲领（系列之外的第十二册）；本书与它共用「只给方向与可改的把手、不做因果断言」的写法。"
   - type: generic
     title: "带代价的判定：五条（_series/spec/PROGRAM.md）"
