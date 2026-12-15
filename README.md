@@ -63,7 +63,7 @@ PY="/d/0_Code/Iris Series/.venv/Scripts/python.exe"
 bash scripts/validate.sh                        # 五项全过
 "$PY" _series/lint/lint.py --item prior-entrenchment   # ok / warn 2
 "$PY" _series/tools/epub_audit.py | grep prior         # 29 0 29 0 0 ok
-bash scripts/build.sh                           # 印刷版 431 页；电阅版 661 页；EPUB 5.1 MB；Markdown 44 件
+bash scripts/build.sh                           # 印刷版 433 页；电阅版 651 页；EPUB 5.1 MB；Markdown 44 件
 ```
 
 | 校次 | 实测 |
@@ -71,7 +71,7 @@ bash scripts/build.sh                           # 印刷版 431 页；电阅版 
 | `scripts/validate.sh` | 五项全过：字数断言（28 章 204,311 汉字，逐章 6,507–8,921）／禁词五词 0、因果四词 0、「显著」0／图链 28 张 PNG 无断引用、0 SVG、0 内联／236 节连号且与 `parts.json` 一致／`cases_summary.json` 与主表现算一致（n=60、列=22、入类 42、留白 6、边界 12） |
 | `_series/lint/lint.py` | 本仓 **ok / warn 2**：仅「同名小节」两条（三条判断句 ×24、本章否证线（写死）×24）——每章固定收尾体例，改名会破章节骨架，保留 |
 | `_series/tools/epub_audit.py` | `prior-entrenchment 29 0 29 0 0 ok`（0 SVG／0 内联／0 缺引用；PNG 头正确且 ≥2 KB） |
-| `scripts/build.sh` | `output/book.pdf` 431 页；`output/book-ereader.pdf` 661 页；`output/book.epub` 5.1 MB；Markdown 44 件 |
+| `scripts/build.sh` | `output/book.pdf` 433 页；`output/book-ereader.pdf` 651 页；`output/book.epub` 5.1 MB；Markdown 44 件 |
 | `scripts/release.sh` | `release/`：主文件 6 件＋Markdown 目录与 zip＋README／校对清单／CHANGELOG＋`MANIFEST.txt`＋`SHA256SUMS`（76 文件，逐条校验 0 错） |
 
 逐项现值见 `校对清单.md`；版本流水见 `versions/CHANGELOG.md`。
