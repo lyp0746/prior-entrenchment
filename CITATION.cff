@@ -43,16 +43,19 @@ preferred-citation:
   authors:
     - family-names: "李"
       given-names: "毅芃"
-  date-released: "2026-12-14"
-  version: "2026-12-14"
+  date-released: "2026-12-16"
+  version: "2026-12-16"
   license: CC-BY-4.0
   identifiers:
     - type: doi
       value: "10.5281/zenodo.25203644"
       description: "概念 DOI（Concept DOI）"
     - type: doi
+      value: "10.5281/zenodo.25241926"
+      description: "版本 DOI（Version DOI，2026-12-16，v2）"
+    - type: doi
       value: "10.5281/zenodo.25203645"
-      description: "版本 DOI（Version DOI，2026-12-14）"
+      description: "上一版版本 DOI（Version DOI，2026-12-14，v1）"
 references:
   - type: book
     title: "真空球：把理想一条条抽掉，看真实世界先塌在哪里——四轴、四开关与七区的反向分类 / The Vacuum Sphere"
