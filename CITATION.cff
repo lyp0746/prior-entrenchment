@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-16 稿（v2）；研究纲领（《带代价的判定：五条》的现实化）。版本 DOI 见记录页，概念 DOI 10.5281/zenodo.25203644。"
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-17 稿（v3）；研究纲领（《带代价的判定：五条》的现实化）。版本 DOI 10.5281/zenodo.25244434，概念 DOI 10.5281/zenodo.25203644。"
 type: book
 title: "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty"
 abstract: >-
@@ -15,8 +15,8 @@ authors:
     alias: "Li Yipeng"
     email: "1610369302@qq.com"
     affiliation: "独立研究者 / Independent Researcher"
-date-released: "2026-12-16"
-version: "2026-12-16"
+date-released: "2026-12-17"
+version: "2026-12-17"
 url: https://github.com/lyp0746/prior-entrenchment
 license: CC-BY-4.0
 keywords:
@@ -43,16 +43,19 @@ preferred-citation:
   authors:
     - family-names: "李"
       given-names: "毅芃"
-  date-released: "2026-12-16"
-  version: "2026-12-16"
+  date-released: "2026-12-17"
+  version: "2026-12-17"
   license: CC-BY-4.0
   identifiers:
     - type: doi
       value: "10.5281/zenodo.25203644"
       description: "概念 DOI（Concept DOI）"
     - type: doi
+      value: "10.5281/zenodo.25244434"
+      description: "版本 DOI（Version DOI，2026-12-17，v3）"
+    - type: doi
       value: "10.5281/zenodo.25241926"
-      description: "版本 DOI（Version DOI，2026-12-16，v2）"
+      description: "上一版版本 DOI（Version DOI，2026-12-16，v2）"
     - type: doi
       value: "10.5281/zenodo.25203645"
       description: "上一版版本 DOI（Version DOI，2026-12-14，v1）"

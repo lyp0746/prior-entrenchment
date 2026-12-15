@@ -5,9 +5,9 @@
 *Prior Entrenchment and the Order of Truth, Goodness, and Beauty*
 
 > **系列**：研究纲领——**《带代价的判定：五条》的现实化**（系列之外的第十三册；与《真空球》同类；不入合集、不占九书席位）
-> **版本**：2026-12-16（v2）　·　7 部分 / 28 章 / 28 图 / 155 表 / 236 节 / 223,351 汉字
-> **付印**：印刷版 372 页 A4　·　电阅版 557 页 B5　·　EPUB 3 / 网页版 / Markdown / 单文件工作台齐备
-> **许可**：正文与图 CC BY 4.0（见 `LICENSE`）　·　**DOI**：**未发布**（暂无 DOI；见下「引用」）
+> **版本**：2026-12-17（v3）　·　7 部分 / 28 章 / 28 图 / 155 表 / 236 节 / 223,655 汉字
+> **付印**：印刷版 433 页 A4　·　电阅版 652 页 B5　·　EPUB 3 / 网页版 / Markdown / 单文件工作台齐备
+> **许可**：正文与图 CC BY 4.0（见 `LICENSE`）　·　**DOI**：概念 `10.5281/zenodo.25203644`　·　本版（v3）`10.5281/zenodo.25244434`
 > **工作台**：`assets/prior-entrenchment-station.html`（单文件、零外链、断网可用）
 
 ---
@@ -28,7 +28,7 @@
 
 ## English
 
-This is not a claim that "science is a young man's game", nor the cheerful inverse of it. Six parts, twenty-four chapters, three moves.
+This is not a claim that "science is a young man's game", nor the cheerful inverse of it. Seven parts, twenty-eight chapters, three moves.
 
 **First, reduce age to a proxy.** "Science is a young man's game" is the cheapest sentence in the field: one birth year buys you a curve. The book takes the curve apart. All fourteen sealed rows fall in three of the six classes; none of the eleven rows with more than three boundary-opening events (`be`≥4) is sealed. **A single peak is not fatal; sealing is.**
 
@@ -54,7 +54,7 @@ This is not a claim that "science is a young man's game", nor the cheerful inver
 | 六 可见性：干预与慎独 | 21—24 | 否证与残差；四种干预；慎独；火光（＋24.10 合看） |
 | 七 文学与美学：第三领域的下界 | 25—28 | 理论接口（下界 S5、M=1、六核心导出）；中国线；西方线（后现代陷阱）；纲领合拢（终章） |
 
-前置 4 件（题记、导论、术语与符号、路线图）；附录 A—F（判据与编码手册摘要、数据与复现、自我更正台账、越界图谱名录、工具与清单、残差登记）；后置 5 件（结论、参考文献与来源、阅读指南、本系列、后记）。每章八段：主提问框 → 场景 → 导论 → 机制 → 表／图 → 反例 → 本章小结 → 一句话带走；每章末尾写「本章否证线」，全书 48 条（40 可执行／2 半可执行／6 因缺栏暂不可执行），收成第 21 章表 21.1。六部分各有一节「合看」（续号，不改既有节号）。
+前置 4 件（题记、导论、术语与符号、路线图）；附录 A—F（判据与编码手册摘要、数据与复现、自我更正台账、越界图谱名录、工具与清单、残差登记）；后置 5 件（结论、参考文献与来源、阅读指南、本系列、后记）。每章八段：主提问框 → 场景 → 导论 → 机制 → 表／图 → 反例 → 本章小结 → 一句话带走；每章末尾写「本章否证线」，全书 56 条（45 可执行／5 半可执行／6 因缺栏暂不可执行），收成第 21 章表 21.1。七部分的读数各有一处「合看」（前六部：3.10／6.9／11.9／15.9／20.9／24.10；第七部 §28.3 为全书合看）。
 
 ## 四道校次 / Checks
 
@@ -63,15 +63,15 @@ PY="/d/0_Code/Iris Series/.venv/Scripts/python.exe"
 bash scripts/validate.sh                        # 五项全过
 "$PY" _series/lint/lint.py --item prior-entrenchment   # ok / warn 2
 "$PY" _series/tools/epub_audit.py | grep prior         # 29 0 29 0 0 ok
-bash scripts/build.sh                           # 印刷版 433 页；电阅版 651 页；EPUB 5.1 MB；Markdown 44 件
+bash scripts/build.sh                           # 印刷版 433 页；电阅版 652 页；EPUB 5.1 MB；Markdown 44 件
 ```
 
 | 校次 | 实测 |
 |---|---|
-| `scripts/validate.sh` | 五项全过：字数断言（28 章 204,311 汉字，逐章 6,507–8,921）／禁词五词 0、因果四词 0、「显著」0／图链 28 张 PNG 无断引用、0 SVG、0 内联／236 节连号且与 `parts.json` 一致／`cases_summary.json` 与主表现算一致（n=60、列=22、入类 42、留白 6、边界 12） |
+| `scripts/validate.sh` | 五项全过：字数断言（28 章 204,615 汉字，逐章 6,507–8,921）／禁词五词 0、因果四词 0、「显著」0／图链 28 张 PNG 无断引用、0 SVG、0 内联／236 节连号且与 `parts.json` 一致／`cases_summary.json` 与主表现算一致（n=60、列=22、入类 42、留白 6、边界 12） |
 | `_series/lint/lint.py` | 本仓 **ok / warn 2**：仅「同名小节」两条（三条判断句 ×24、本章否证线（写死）×24）——每章固定收尾体例，改名会破章节骨架，保留 |
 | `_series/tools/epub_audit.py` | `prior-entrenchment 29 0 29 0 0 ok`（0 SVG／0 内联／0 缺引用；PNG 头正确且 ≥2 KB） |
-| `scripts/build.sh` | `output/book.pdf` 433 页；`output/book-ereader.pdf` 651 页；`output/book.epub` 5.1 MB；Markdown 44 件 |
+| `scripts/build.sh` | `output/book.pdf` 433 页；`output/book-ereader.pdf` 652 页；`output/book.epub` 5.1 MB；Markdown 44 件 |
 | `scripts/release.sh` | `release/`：主文件 6 件＋Markdown 目录与 zip＋README／校对清单／CHANGELOG＋`MANIFEST.txt`＋`SHA256SUMS`（76 文件，逐条校验 0 错） |
 
 逐项现值见 `校对清单.md`；版本流水见 `versions/CHANGELOG.md`。
@@ -81,7 +81,7 @@ bash scripts/build.sh                           # 印刷版 433 页；电阅版 
 ```bash
 "$PY" analysis/add_columns.py      # 补三栏 A_out／be_years／n_successor（幂等：已有值不覆盖）
 "$PY" analysis/cases_summary.py    # 主表 → data/cases_summary.json（一次算出全部计数）
-"$PY" analysis/make_figures.py     # 二十四张图（PNG）重绘
+"$PY" analysis/make_figures.py     # 二十八张图（PNG）重绘
 "$PY" analysis/award_types.py      # 奖项按《编码手册》§2.1 收紧：pool_v2_awards*.csv
 ```
 
@@ -101,7 +101,7 @@ bash scripts/build.sh                           # 印刷版 433 页；电阅版 
 
 ## 引用 / Cite
 
-引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-16 稿，v2）。v1 已发布 2026-12-14（版本 DOI `10.5281/zenodo.25203645`，概念 DOI `10.5281/zenodo.25203644`）；v2 已发布 2026-12-16：版本 DOI `10.5281/zenodo.25241926`（记录 25241926），概念 DOI `10.5281/zenodo.25203644` 不变。
+引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-17 稿，v3）。概念 DOI `10.5281/zenodo.25203644` 不变；版本 DOI：v3 `10.5281/zenodo.25244434`，v2 `10.5281/zenodo.25241926`（2026-12-16），v1 `10.5281/zenodo.25203645`（2026-12-14）。
 
 李毅芃（2026）。*守墓：先验固化与真善美的排序*。独立出版。许可 CC BY 4.0。
 

@@ -177,5 +177,12 @@
 - **F 原始素材补 4 缺项**（全仓原本 0 命中）：群体性先验固化→ch17 §17.3（＋ch12 一句）；两个极端的取巧→ch06 §6.4；学术宗派化·禁区→ch14 §14.4（＋ch20 §20.5 接口）；零问责→ch16 §16.2（＋ch22 §22.4）。
 - **G 随机游走扩展**：ch28 §28.6 旁支六域（建筑、音乐、法律、医学教科书、编程语言、开源社区），表 28.4，每条「前提＋一句可核」，一律 C、标「扩展」，不进主线否证线。
 - **新增数据与图**：`data/works.csv`（46 行 × 9 栏，C；每行 fact 为 B）、`analysis/works_summary.py` → `data/works_summary.json`；`assets/charts/fig25_1.png … fig28_1.png`（`analysis/make_figures.py` 追加四个函数）；`fig21_1`／`fig24_1` 按 28 章／56 条线／14 条台账重绘。
-- **H 版本与发布**：`version=2026-12-16`（book.json、CITATION.cff、.zenodo.json）；build（印刷版 433 页、电阅版 651 页、EPUB 5.1 MB、Markdown 44 件）；validate 五项全过；release 12 件 ASCII 资产；新 tag `2026-12-16`；Zenodo 走 `POST /api/records/25203645/versions` 发新版本（概念 DOI 25203644 不变）。
+- **H 版本与发布**：`version=2026-12-16`（book.json、CITATION.cff、.zenodo.json）；build（印刷版 433 页、电阅版 652 页、EPUB 5.1 MB、Markdown 44 件）；validate 五项全过；release 12 件 ASCII 资产；新 tag `2026-12-16`；Zenodo 走 `POST /api/records/25203645/versions` 发新版本（概念 DOI 25203644 不变）。
 - **计数一次洗齐**：七部分 28 章、节 236、表 155、图 28、否证线 56、台账 14、作品层 46；正文 **204,311** 汉字（逐章 6,507–8,921），前置 4,630＋附录 9,982＋后置 4,428，全书 **223,351** 汉字。旧 tag 与旧 Zenodo 记录不动。
+
+## 2026-12-17　v3：补「梦」一段；七处旧数字；发布包只留读者 13 件
+
+- **ch04.html**：4.3 末尾（4.4 之前）补一段「梦」（约 400 字，标 C；凯库勒、门捷列夫两条 B），判据边界：有载体是「真」的必要条件，不是充分条件。不新增节、不改节号；parts.json 不需改。
+- **旧数字七处**：ch23「四十八条否证线」→「五十六条否证线」；front_roadmap「四十八条能死的线」→「五十六条能死的线」；README 页数 372→433／557→651、48 条→56 条（45／5／6）、“六部分各有一节合看”→七部分、「二十四张图」→「二十八张图」；英文 README「Six parts, twenty-four chapters」→「Seven parts, twenty-eight chapters」。
+- **发布包**：`scripts/release.sh` 去掉 CHANGELOG.md／校对清单.md／proofreading-checklist.md／守墓.html；加 `RELEASE-NOTES.md`（读者版，新写）；README 的 DOI 行改回实测与 v3 DOI；release 内 README 页数 433／652。
+- **版本**：version=2026-12-17；GitHub 只留一个 tag（2026-12-17）与一个 release（13 件 ASCII）；Zenodo 由 25241926 发新版本（25244434／10.5281/zenodo.25244434；概念 25203644 不变）。

@@ -21,9 +21,8 @@ copy output/book.epub         "$REL/$BASE.epub"
 copy output/book.html         "$REL/$BASE.html"
 copy output/book-ereader.html "$REL/$BASE-ereader.html"
 copy output/markdown/book.md  "$REL/$BASE.md"
-# 工作台（单文件）：ASCII 名（GitHub 资产用）与中文名（交付目录用）同源两份
+# 工作台（单文件）：ASCII 名（GitHub 资产用）
 copy assets/$BASE-station.html "$REL/$BASE-station.html"
-copy assets/$BASE-station.html "$REL/守墓.html"
 copy assets/svg/cover.svg "$REL/$BASE-cover.svg"
 
 if [ -d output/markdown ]; then
@@ -40,9 +39,7 @@ PY
 fi
 
 copy README.md         "$REL/README.md"
-copy 校对清单.md        "$REL/校对清单.md"
-copy 校对清单.md        "$REL/proofreading-checklist.md"   # ASCII 名：GitHub 资产用（与中文名同源）
-copy versions/CHANGELOG.md "$REL/CHANGELOG.md"
+copy RELEASE-NOTES.md  "$REL/RELEASE-NOTES.md"
 
 # 页数：从 PDF 里数（不手抄）
 PAGES="$("$PY" - <<'PY'
@@ -75,13 +72,14 @@ $BASE-print.pdf     印刷版 PDF（页数 $PAGES）
 $BASE-ereader.pdf   电子阅读版 PDF（B5，页数 $PAGES_B5）
 $BASE.epub          EPUB 3（28 张 PNG＋封面，无 SVG／无内联）
 $BASE.html          网页版（单文件，图已 base64 内联）
+$BASE-ereader.html  电子阅读版 HTML（B5 版式）
 $BASE.md            合并 Markdown
-$BASE-markdown/     分文件 Markdown
+$BASE-markdown/     分文件 Markdown（目录）
+$BASE-markdown.zip  分文件 Markdown（zip）
 $BASE-station.html  单文件工作台（读／图／沙盘／裁决／问；断网可用）
+$BASE-cover.svg     封面（SVG）
 README.md           书的结构、怎么重建、怎么复算
-校对清单.md          逐项现值与判据
-proofreading-checklist.md  同上（ASCII 名，GitHub 资产用）
-CHANGELOG.md        版本流水（versions/CHANGELOG.md 副本）
+RELEASE-NOTES.md    读者版发布说明（本版改了什么、实数、引用）
 MANIFEST.txt        本清单
 SHA256SUMS          逐文件 SHA256
 
