@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-19 稿；研究纲领（《带代价的判定：五条》的现实化）。版本 DOI 10.5281/zenodo.25248823，概念 DOI 10.5281/zenodo.25203644。"
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-12-21 本地修订稿（Zenodo 快照 2026-12-19）；研究纲领（《带代价的判定：五条》的现实化）。版本 DOI 10.5281/zenodo.25248823，概念 DOI 10.5281/zenodo.25203644。"
 type: book
 title: "守墓：先验固化与真善美的排序 / Grave-Keeping: Prior Entrenchment and the Order of Truth, Goodness, and Beauty"
 abstract: >-
@@ -15,8 +15,8 @@ authors:
     alias: "Li Yipeng"
     email: "1610369302@qq.com"
     affiliation: "独立研究者 / Independent Researcher"
-date-released: "2026-12-19"
-version: "2026-12-19"
+date-released: "2026-12-21"
+version: "2026-12-21"
 url: https://github.com/lyp0746/prior-entrenchment
 license: CC-BY-4.0
 keywords:
@@ -43,8 +43,8 @@ preferred-citation:
   authors:
     - family-names: "李"
       given-names: "毅芃"
-  date-released: "2026-12-19"
-  version: "2026-12-19"
+  date-released: "2026-12-21"
+  version: "2026-12-21"
   license: CC-BY-4.0
   identifiers:
     - type: doi

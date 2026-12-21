@@ -5,8 +5,8 @@
 *Prior Entrenchment and the Order of Truth, Goodness, and Beauty*
 
 > **系列**：研究纲领——**《带代价的判定：五条》的现实化**（系列之外的第十三册；与《真空球》同类；不入合集、不占九书席位）
-> **版本**：2026-12-20　·　7 部分 / 28 章 / 28 图 / 155 表 / 237 节 / 206,951 汉字
-> **付印**：印刷版 439 页 A4　·　电阅版 658 页 B5　·　EPUB 3 / 网页版 / Markdown / 单文件工作台齐备
+> **版本**：2026-12-21　·　7 部分 / 28 章 / 28 图 / 155 表 / 237 节 / 206,946 汉字
+> **付印**：印刷版 439 页 A4　·　电阅版 659 页 B5　·　EPUB 3 / 网页版 / Markdown / 单文件工作台齐备
 > **许可**：正文与图 CC BY 4.0（见 `LICENSE`）　·　**DOI**：概念 `10.5281/zenodo.25203644`　·　本版 `10.5281/zenodo.25248823`
 > **工作台**：`assets/prior-entrenchment-station.html`（单文件、零外链、断网可用）
 
@@ -63,16 +63,16 @@ PY="/d/0_Code/Iris Series/.venv/Scripts/python.exe"
 bash scripts/validate.sh                        # 六项全过
 "$PY" _series/lint/lint.py --item prior-entrenchment   # error 0 / warn 0
 "$PY" _series/tools/epub_audit.py | grep prior         # prior-entrenchment 29 0 29 0 0 ok
-bash scripts/build.sh                           # 印刷版 439 页；电阅版 658 页；EPUB 5.0 MB；Markdown 45 件
+bash scripts/build.sh                           # 印刷版 439 页；电阅版 659 页；EPUB 5.0 MB；Markdown 45 件
 ```
 
 | 校次 | 实测 |
 |---|---|
-| `scripts/validate.sh` | 六项全过：字数断言（28 章 206,951 汉字，逐章 6,510–9,002）／禁词五词 0、因果四词 0、「显著」0／图链 28 张 PNG 无断引用、0 SVG、0 内联／237 节连号且与 `parts.json` 一致、部分 7／章 28／否证线 56／README 数字 = 实测／`cases_summary.json` 与主表现算一致 |
+| `scripts/validate.sh` | 六项全过：字数断言（28 章 206,946 汉字，逐章 6,510–9,002）／禁词五词 0、因果四词 0、「显著」0／图链 28 张 PNG 无断引用、0 SVG、0 内联／237 节连号且与 `parts.json` 一致、部分 7／章 28／否证线 56／README 数字 = 实测／`cases_summary.json` 与主表现算一致 |
 | `_series/lint/lint.py` | 本仓 **error 0 / warn 0**：仅「同名小节」两条（三条判断句 ×24、本章否证线（写死）×24）——每章固定收尾体例，保留 |
 | `_series/tools/epub_audit.py` | `prior-entrenchment 29 0 29 0 0 ok`（0 SVG／0 内联／0 缺引用；PNG 头正确且 ≥2 KB） |
-| `scripts/build.sh` | `output/book.pdf` 439 页；`output/book-ereader.pdf` 658 页；`output/book.epub` 5.0 MB；Markdown 45 件 |
-| `scripts/release.sh` | `release/`：读者资产 14 件＋Markdown 目录；`SHA256SUMS` 逐条校验 0 错 |
+| `scripts/build.sh` | `output/book.pdf` 439 页；`output/book-ereader.pdf` 659 页；`output/book.epub` 5.0 MB；Markdown 45 件 |
+| `scripts/release.sh` | `release/`：读者资产 13 件＋Markdown 目录；`SHA256SUMS` 逐条校验 0 错 |
 
 逐项现值见 `校对清单.md`；版本流水见 `versions/CHANGELOG.md`。
 
@@ -101,7 +101,7 @@ bash scripts/build.sh                           # 印刷版 439 页；电阅版 
 
 ## 引用 / Cite
 
-引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-20 稿）。概念 DOI `10.5281/zenodo.25203644` 不变；本版版本 DOI `10.5281/zenodo.25248823`。
+引用格式见 `CITATION.cff`（cff-version 1.2.0；本文件对应 2026-12-21 稿）。概念 DOI `10.5281/zenodo.25203644` 不变；本版版本 DOI `10.5281/zenodo.25248823`。
 
 李毅芃（2026）。*守墓：先验固化与真善美的排序*。独立出版。许可 CC BY 4.0。
 
