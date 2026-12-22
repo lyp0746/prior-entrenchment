@@ -10,7 +10,7 @@ FRONT = [
 ]
 BACK = [
     ('结论','back_conclusion.html','conclusion'),
-    ('附录 A　判据与编码手册','appendix_a.html','apxA'),
+    ('附录 A　判据与编码手册摘要','appendix_a.html','apxA'),
     ('附录 B　数据与复现','appendix_b.html','apxB'),
     ('附录 C　自我更正台账','appendix_c.html','apxC'),
     ('附录 D　越界图谱名录','appendix_d.html','apxD'),
